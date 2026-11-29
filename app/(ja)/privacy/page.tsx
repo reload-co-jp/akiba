@@ -104,6 +104,16 @@ const Page = () => {
         </p>
       </section>
 
+      <section className="about-section" aria-labelledby="privacy-amazon-title">
+        <h2 id="privacy-amazon-title">アフィリエイトプログラムについて</h2>
+        <p>
+          本サービスは、Amazon.co.jpを宣伝しリンクすることによってサイトが紹介料を獲得できる手段を提供することを目的に設定されたアフィリエイトプログラムである、Amazonアソシエイト・プログラムの参加者です。Amazonのアソシエイトとして、アキバLiveは適格販売により収入を得ています。
+        </p>
+        <p>
+          また、楽天アフィリエイトなどのアフィリエイトプログラムにも参加しています。
+        </p>
+      </section>
+
       <section className="about-section" aria-labelledby="privacy-swg-title">
         <h2 id="privacy-swg-title">Google ニュースとの連携</h2>
         <p>

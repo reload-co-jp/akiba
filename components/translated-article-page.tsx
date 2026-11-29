@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import AdsenseDisplayAd from "components/adsense-display-ad"
 import AdsenseInArticleAd from "components/adsense-in-article-ad"
+import { AmazonWorkLinks } from "components/amazon-work-links"
 import { marked } from "marked"
 import { ArticleImagePreview } from "components/article-image-preview"
 import { ArticleVenueMap } from "components/article-venue-map"
@@ -600,6 +601,8 @@ export const createTranslatedArticlePage = (lang: TranslatedLang) => {
               })}
             </div>
           </section>
+
+          <AmazonWorkLinks article={article} lang={lang} />
 
           {relatedArticles.length > 0 && (
             <section
