@@ -1,11 +1,12 @@
 import { getTagById, type Article, type Tag } from "./articles"
 
 /**
- * AmazonアソシエイトのトラッキングID（例: "akibalive-22"）。
- * 未設定の場合はアフィリエイトリンクを表示しない。
+ * AmazonアソシエイトのトラッキングID。
+ * NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG で上書き可能。空文字にするとリンクを表示しない。
  */
-export const amazonAssociateTag =
-  process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG?.trim() ?? ""
+export const amazonAssociateTag = (
+  process.env.NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG ?? "kixixixixi00-22"
+).trim()
 
 export const isAmazonAffiliateEnabled = () => amazonAssociateTag !== ""
 
