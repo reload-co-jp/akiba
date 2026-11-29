@@ -6,6 +6,7 @@ import { notFound } from "next/navigation"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import AdsenseInArticleAd from "components/adsense-in-article-ad"
 import RakutenWidget from "components/rakuten-widget"
+import { AmazonWorkLinks } from "components/amazon-work-links"
 import { marked } from "marked"
 import { ArticleImagePreview } from "components/article-image-preview"
 import { ArticleVenueMap } from "components/article-venue-map"
@@ -788,6 +789,7 @@ const Page = async ({ params }: Props) => {
           </div>
         </section>
 
+        <AmazonWorkLinks article={article} />
         <RakutenWidget />
         {relatedArticles.length > 0 && (
           <section

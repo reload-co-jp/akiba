@@ -15,6 +15,8 @@ export type Tag = {
   nameEn?: string
   /** "work" = 作品・IP・アーティスト。/events/work/[id]/ の対象。 */
   kind?: "work"
+  /** Amazon関連商品検索用キーワード。略称タグなどで name 以外を使いたい場合に指定。 */
+  amazonKeyword?: string
 }
 
 export const getAllTagsData = (): Tag[] => tagsData as Tag[]

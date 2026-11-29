@@ -96,7 +96,8 @@
     "id": 21,
     "name": "SAO",
     "nameEn": "SAO",
-    "kind": "work"
+    "kind": "work",
+    "amazonKeyword": "ソードアート・オンライン"
   },
   {
     "id": 22,
@@ -708,7 +709,8 @@
     "id": 143,
     "name": "リゼロ",
     "nameEn": "Re:Zero",
-    "kind": "work"
+    "kind": "work",
+    "amazonKeyword": "Re:ゼロから始める異世界生活"
   },
   {
     "id": 144,
@@ -1164,7 +1166,8 @@
     "id": 233,
     "name": "青ブタ",
     "nameEn": "Rascal Does Not Dream",
-    "kind": "work"
+    "kind": "work",
+    "amazonKeyword": "青春ブタ野郎"
   },
   {
     "id": 234,

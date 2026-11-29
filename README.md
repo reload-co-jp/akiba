@@ -265,3 +265,5 @@ scripts/      Maintenance scripts
 - Path imports use `baseUrl: "."`, so code can import from `lib/...`.
 - The repository can contain generated article/image updates. Check `git status` before editing shared data files.
 - `SPEC.md` is historical and does not fully match the current implementation. Treat code and this README as current.
+
+`NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG` sets the Amazon Associates tracking ID (e.g. `xxxxx-22`). When set, article pages with work tags (`kind: "work"` in `data/tags.json`) show Amazon.co.jp search links for related merchandise. Use `amazonKeyword` on a tag to override the search keyword. When unset, the links are hidden.
