@@ -2416,7 +2416,11 @@ body {
 }
 
 .spots-hero::after {
-  background: linear-gradient(180deg, rgba(20, 24, 30, 0.1) 20%, rgba(20, 24, 30, 0.78));
+  background: linear-gradient(
+    180deg,
+    rgba(20, 24, 30, 0.1) 20%,
+    rgba(20, 24, 30, 0.78)
+  );
   content: "";
   inset: 0;
   position: absolute;
@@ -2471,7 +2475,9 @@ body {
   gap: 0.125rem;
   padding: 0.75rem 1rem;
   text-decoration: none;
-  transition: border-color 0.2s, transform 0.2s;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
 }
 
 .spots-jump__item:hover {
@@ -2567,7 +2573,9 @@ body {
   height: 100%;
   overflow: hidden;
   text-decoration: none;
-  transition: transform 0.2s, box-shadow 0.2s;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
 }
 
 .spots-card:hover {
@@ -2705,15 +2713,8 @@ body {
   margin: 0 0 0.75rem;
 }
 
-.amazon-work-links__list {
-  display: grid;
-  gap: 0.5rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.amazon-work-links__item {
+.amazon-work-links__item,
+.amazon-work-links__more {
   background-color: #ff9900;
   border-radius: 8px;
   color: #111;
@@ -2725,12 +2726,83 @@ body {
   text-decoration: none;
 }
 
-.amazon-work-links__item:hover {
+.amazon-work-links__item + .amazon-work-links__item {
+  margin-top: 0.5rem;
+}
+
+.amazon-work-links__item:hover,
+.amazon-work-links__more:hover {
   background-color: #f08804;
 }
 
+.amazon-work-links__group + .amazon-work-links__group,
+.amazon-work-links__group + .amazon-work-links__item,
+.amazon-work-links__item + .amazon-work-links__group {
+  margin-top: 1.25rem;
+}
+
+.amazon-work-links__group h3 {
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.amazon-work-links__products {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.amazon-work-links__product {
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  height: 100%;
+  text-decoration: none;
+}
+
+.amazon-work-links__product img {
+  aspect-ratio: 1;
+  background-color: #fff;
+  height: auto;
+  object-fit: contain;
+  width: 100%;
+}
+
+.amazon-work-links__product-title {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  display: -webkit-box;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+.amazon-work-links__product:hover .amazon-work-links__product-title {
+  text-decoration: underline;
+}
+
+.amazon-work-links__product-price {
+  color: #b12704;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.amazon-work-links__more {
+  text-align: center;
+}
+
+.amazon-work-links__note,
 .amazon-work-links__disclosure {
   color: #8a6f63;
   font-size: 0.75rem;
   margin: 0.75rem 0 0;
+}
+
+.amazon-work-links__note + .amazon-work-links__disclosure {
+  margin-top: 0.25rem;
 }

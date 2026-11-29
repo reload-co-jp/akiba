@@ -267,3 +267,5 @@ scripts/      Maintenance scripts
 - `SPEC.md` is historical and does not fully match the current implementation. Treat code and this README as current.
 
 `NEXT_PUBLIC_AMAZON_ASSOCIATE_TAG` overrides the Amazon Associates tracking ID (default: `kixixixixi00-22`). When set, article pages with work tags (`kind: "work"` in `data/tags.json`) show Amazon.co.jp search links for related merchandise. Use `amazonKeyword` on a tag to override the search keyword. Set it to an empty string to hide the links.
+
+`pnpm fetch:amazon-products` searches products for each work tag with the Amazon Creators API and writes them to `tmp/amazon-products.json`. When that file exists at build time, article pages show product cards (image, title, price) instead of a plain search link. It needs `AMAZON_CREATORS_CREDENTIAL_ID` and `AMAZON_CREATORS_CREDENTIAL_SECRET` (credential version 3.3, FE region); without them it does nothing. The deploy workflow runs it before each daily build from the repository secrets of the same names.

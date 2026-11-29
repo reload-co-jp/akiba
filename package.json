@@ -8,6 +8,7 @@
     "dev": "next dev",
     "lint": "eslint",
     "build": "next build",
+    "fetch:amazon-products": "node scripts/fetch-amazon-products.mjs",
     "start": "next start",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",

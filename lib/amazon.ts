@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs"
+import path from "node:path"
 import { getTagById, type Article, type Tag } from "./articles"
 
 /**
@@ -24,3 +26,38 @@ export const getArticleWorkTags = (article: Article): Tag[] =>
   article.tagIds
     .map((tid) => getTagById(tid))
     .filter((tag): tag is Tag => tag?.kind === "work")
+
+export type AmazonProduct = {
+  asin: string
+  title: string
+  url: string
+  image: { url: string; width?: number; height?: number }
+  price?: string
+}
+
+type AmazonProductsCache = {
+  fetchedAt: string
+  products: Record<string, AmazonProduct[]>
+}
+
+// scripts/fetch-amazon-products.mjs がビルド前に書き出すキャッシュ。無ければ検索リンクのみ表示。
+const loadProductsCache = (): AmazonProductsCache | undefined => {
+  try {
+    return JSON.parse(
+      readFileSync(
+        path.join(process.cwd(), "tmp", "amazon-products.json"),
+        "utf8"
+      )
+    ) as AmazonProductsCache
+  } catch {
+    return undefined
+  }
+}
+
+const productsCache = loadProductsCache()
+
+export const getAmazonProductsFetchedAt = (): string | undefined =>
+  productsCache?.fetchedAt
+
+export const getAmazonProducts = (tagId: number): AmazonProduct[] =>
+  productsCache?.products[String(tagId)] ?? []
