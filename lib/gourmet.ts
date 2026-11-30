@@ -1,5 +1,6 @@
 import { absoluteUrl } from "./site"
 import {
+  distanceFromStation,
   getCuisineLabel,
   getGourmetSpots,
   hasDetailPage,
@@ -39,6 +40,22 @@ const NON_MEAL = new Set([
   "cat_cafe",
   "collab_cafe",
   "sweets",
+])
+
+/** Genres where eating alone is the norm — counters, quick turnover. */
+const SOLO_FRIENDLY = new Set([
+  "ramen",
+  "noodle",
+  "soba",
+  "udon",
+  "toshomen",
+  "curry",
+  "beef_bowl",
+  "donburi",
+  "tonkatsu",
+  "kebab",
+  "burger",
+  "gyoza",
 ])
 
 const hasAny = (spot: Spot, keys: Set<string>) =>
@@ -148,6 +165,86 @@ export const gourmetScenes: GourmetScene[] = [
       !hasAny(spot, NIGHTLIFE) &&
       (isOpenAllDay(spot.hours) ||
         parseHourRanges(spot.hours).some(([, e]) => e >= 24 * 60)),
+  },
+  {
+    slug: "dinner",
+    label: "ディナー",
+    title: "秋葉原のディナー・夜ご飯におすすめの店",
+    heading: "秋葉原 ディナー・夜ご飯ガイド",
+    description: (n) =>
+      `秋葉原駅周辺で夜19時〜21時に営業している飲食店${n}件を駅から近い順に紹介。焼肉・居酒屋・寿司・中華・ラーメンなど、買い物やイベント帰りの夕食に使える店を地図と営業時間つきで探せます。`,
+    lead: [
+      "秋葉原の電気街は20時前後に閉まる店が多く、買い物やイベントのあとに夕食の店を探すと選択肢が分かりにくくなりがちです。駅周辺や昭和通り口・岩本町側には、夜まで営業している焼肉店・居酒屋・中華料理店などが集まっています。",
+      "夕食どき（19時〜21時）の営業を確認できた店を、ジャンルと駅からの距離で選べるようにまとめました。",
+    ],
+    criteria:
+      "掲載基準：営業時間に19時〜21時を含む飲食店（カフェ・バー業態を除く。曜日限定を含む）。",
+    faqs: (spots) => [
+      {
+        q: "秋葉原で夜ご飯を食べられる店は何件ありますか？",
+        a: `夜19時〜21時の営業を確認できた秋葉原駅周辺の飲食店を${spots.length}件掲載しています。${HOURS_NOTE}`,
+      },
+      {
+        q: "秋葉原駅から近いディナーの店は？",
+        a: `一覧は秋葉原駅から近い順に並べています。${names(spots)}などが駅から近い店です。`,
+      },
+    ],
+    match: (spot) =>
+      servesMeals(spot) &&
+      parseHourRanges(spot.hours).some(([s, e]) => s <= 19 * 60 && e >= 21 * 60),
+  },
+  {
+    slug: "near-station",
+    label: "駅近",
+    title: "秋葉原駅近くのご飯・飲食店",
+    heading: "秋葉原駅近くのご飯・飲食店ガイド",
+    description: (n) =>
+      `秋葉原駅から直線300m以内（徒歩約5分）の飲食店${n}件を駅から近い順に紹介。待ち合わせや乗り換えの合間、雨の日にもすぐ入れるラーメン・定食・居酒屋などを地図つきで探せます。`,
+    lead: [
+      "秋葉原駅は電気街口・中央改札口・昭和通り口の3方向に出口があり、どの改札からも数分で入れる飲食店が集まっています。待ち合わせや乗り換えの合間、時間がないときに便利な駅近の店をまとめました。",
+      "距離は秋葉原駅からの直線距離です。実際の徒歩時間は改札口や道順によって変わります。",
+    ],
+    criteria:
+      "掲載基準：秋葉原駅から直線300m以内（徒歩約5分が目安）の飲食店（カフェ・バー業態を除く）。",
+    faqs: (spots) => [
+      {
+        q: "秋葉原駅の近くでご飯を食べられる店は？",
+        a: `秋葉原駅から直線300m以内の飲食店を${spots.length}件掲載しています。${names(spots)}などが駅から特に近い店です。`,
+      },
+      {
+        q: "距離はどこから測っていますか？",
+        a: "秋葉原駅を起点にした直線距離です。改札口や道順によって実際の徒歩時間は変わります。",
+      },
+    ],
+    match: (spot) => {
+      const d = distanceFromStation(spot)
+      return servesMeals(spot) && d != null && d <= 300
+    },
+  },
+  {
+    slug: "solo",
+    label: "一人飯",
+    title: "秋葉原で一人ご飯におすすめの店",
+    heading: "秋葉原 一人飯・おひとりさまご飯ガイド",
+    description: (n) =>
+      `秋葉原駅周辺で一人でも入りやすいラーメン・つけ麺・そば・カレー・牛丼・とんかつなどの店${n}件を駅から近い順に紹介。電気街めぐりの合間にサッと食べられる店を地図と営業時間つきで探せます。`,
+    lead: [
+      "秋葉原は一人で買い物やイベントに来る人が多い街で、カウンター中心のラーメン店や立ち食いそば、カレー店、牛丼店など、一人でも気軽に入れる店がそろっています。",
+      "一人客の利用が多いジャンルの店を、駅からの距離で選べるようにまとめました。",
+    ],
+    criteria:
+      "掲載基準：ラーメン・麺類・そば・うどん・カレー・牛丼・丼もの・とんかつ・ケバブ・ハンバーガー・餃子のいずれかを提供する店。席の形式は店舗によって異なります。",
+    faqs: (spots) => [
+      {
+        q: "秋葉原で一人でも入りやすい店は？",
+        a: `ラーメン・そば・カレー・牛丼など、一人客の多いジャンルの店を${spots.length}件掲載しています。${names(spots)}などが駅から近い店です。`,
+      },
+      {
+        q: "秋葉原で一人飯の定番ジャンルは？",
+        a: "ラーメン・つけ麺の店が特に多く、電気街口側・昭和通り口側のどちらにも点在しています。手早く済ませたいときは立ち食いそばや牛丼、カレーも選択肢になります。",
+      },
+    ],
+    match: (spot) => hasAny(spot, SOLO_FRIENDLY) && !hasAny(spot, NIGHTLIFE),
   },
   {
     slug: "private-room",
