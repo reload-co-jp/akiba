@@ -2860,7 +2860,10 @@
     ],
     "lat": 35.697784,
     "lng": 139.775192,
-    "website": "https://fujiyama-akihabara.owst.jp/"
+    "website": "https://fujiyama-akihabara.owst.jp/",
+    "aliases": [
+      "すし酒場 フジヤマ 秋葉原本店"
+    ]
   },
   {
     "id": 92,
@@ -4022,13 +4025,13 @@
   },
   {
     "id": 141,
-    "name": "伝説のすた丼屋",
+    "name": "伝説のすた丼屋 秋葉原店",
     "slug": "osm-node-1916509737",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのファストフード店",
+    "description": "豚バラ肉をにんにく醤油ダレで炒めてご飯にのせた「すた丼」のチェーン店。秋葉原では外神田3丁目、パーツ通りに近い場所にある。金曜・土曜は23時まで営業し、ボリュームのある丼を手早く食べたいときに使える。",
     "lat": 35.700929,
     "lng": 139.770617,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1916509737",
     "cuisine": [
@@ -4048,7 +4051,10 @@
       "height": 2048,
       "sourceLabel": "Wikimedia Commons (CC BY 2.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%BC%9D%E8%AA%AC%E3%81%AE%E3%81%99%E3%81%9F%E4%B8%BC%E5%B1%8B_(Densetsu_no_Sta-don-ya),_Akihabara_(2010-05-03_16.23.33).jpg"
-    }
+    },
+    "access": "東京メトロ銀座線 末広町駅 徒歩4分 / JR秋葉原駅 電気街口 徒歩6分",
+    "closed": "無休",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 145,
@@ -4080,13 +4086,13 @@
   },
   {
     "id": 146,
-    "name": "モーゼスさんのケバブ",
+    "name": "モーゼスさんのケバブ 秋葉原駅前店",
     "slug": "osm-node-1916530505",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのケバブ店",
+    "description": "秋葉原駅電気街口から徒歩2分、中央通り沿いにあるケバブのテイクアウト店。24時間・年中無休で営業し、深夜や早朝でもケバブサンドなどを買える。食べ歩きや買い物の合間の軽食に使われる。",
     "lat": 35.701697,
     "lng": 139.770411,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1916530505",
     "cuisine": [
@@ -4099,17 +4105,19 @@
     "website": "https://www.moseskebab.shop/",
     "tags": [
       "電気街"
-    ]
+    ],
+    "closed": "無休",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 147,
-    "name": "刀削麺荘 唐家",
+    "name": "刀削麺荘 唐家 秋葉原本店",
     "slug": "osm-node-1916530507",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのファストフード店",
+    "description": "小麦粉の生地を包丁で削り落として茹でる中国山西省の麺「刀削麺」の専門店。秋葉原の外神田3丁目にある本店で、昼から夕方までの営業。木曜は15時で閉店し、月曜は定休日のため注意したい。",
     "lat": 35.702017,
     "lng": 139.770634,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1916530507",
     "website": "https://www.kara-ya.com/",
@@ -4128,7 +4136,11 @@
       "height": 2736,
       "sourceLabel": "Wikimedia Commons (CC BY 2.0)",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%BA%BB%E8%BE%A3%E5%88%80%E5%89%8A%E9%BA%BA_@_%E5%88%80%E5%89%8A%E9%BA%BA%E8%8D%98_%E5%94%90%E5%AE%B6,_%E7%A7%8B%E8%91%89%E5%8E%9F_(M%C4%81l%C4%81_T%C5%8Dsh%C5%8Dmen_@_T%C5%8Dsh%C5%8Dmen-s%C5%8D_Karaya,_Akihabara)_(2013-10-18_17.08.23_by_Guilhem_Vellut).jpg"
-    }
+    },
+    "access": "東京メトロ銀座線 末広町駅 徒歩2分 / JR秋葉原駅 電気街口 徒歩7分",
+    "hours": "11:30〜18:00（木曜は15:00まで）",
+    "closed": "月曜",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 148,
@@ -4161,21 +4173,21 @@
   },
   {
     "id": 149,
-    "name": "田中そば店",
+    "name": "田中そば店 秋葉原店",
     "slug": "osm-node-1916535041",
     "category": "グルメ・カフェ",
-    "description": "喜多方ラーメンをイメージした、あっさり清湯スープの中華そばが看板のラーメン店。足立区の本店に続いて2012年に秋葉原店を開店した。肉そばや辛味噌を使ったメニューもそろう。",
+    "description": "中華そばを中心に、肉そばや山形系の辛味噌ラーメンなどもそろえるラーメン店。秋葉原の外神田3丁目、末広町駅から徒歩3分の第一針谷ビル1Fにある。昼から夜まで通しで営業し、定休日はない。",
     "lat": 35.70233,
     "lng": 139.770648,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1916535041",
     "cuisine": [
       "ramen"
     ],
-    "address": "東京都千代田区外神田3-8-3 第1針谷ビル1F",
+    "address": "東京都千代田区外神田3-8-3 第一針谷ビル1F",
     "addressSource": "gsi-reverse",
-    "access": "東京メトロ末広町駅 徒歩3分",
+    "access": "東京メトロ銀座線 末広町駅 徒歩3分",
     "hours": "11:00〜21:00",
     "image": {
       "src": "/images/spots/tanaka-sobaten-akihabara.jpg",
@@ -4189,7 +4201,8 @@
       "中華そば",
       "電気街"
     ],
-    "lastVerified": "2026-10-16"
+    "lastVerified": "2026-12-01",
+    "closed": "無休"
   },
   {
     "id": 150,
@@ -4249,13 +4262,13 @@
   },
   {
     "id": 152,
-    "name": "肉汁麺ススム",
+    "name": "肉汁麺ススム 秋葉原本店",
     "slug": "osm-node-1916536731",
     "category": "グルメ・カフェ",
-    "description": "秋葉原発祥の肉盛りラーメン店。豚肉の量をレベル1（130g）からレベルMAX（800g）まで選べる看板メニュー「肉汁麺」は登録商標。肉汁つけ麺や肉汁丼もあり、卓上の漬物とニンニクは食べ放題。クレジットカードは使えない。",
+    "description": "店名にもなっている「肉汁麺」を看板にするラーメン店の本店。秋葉原の外神田3丁目、末広町駅から徒歩2分ほどの場所にあり、電気街めぐりの合間に立ち寄りやすい。昼から夜まで通しで営業する。",
     "lat": 35.70246,
     "lng": 139.770504,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1916536731",
     "address": "東京都千代田区外神田三丁目7-12",
@@ -4264,7 +4277,7 @@
     "cuisine": [
       "ramen"
     ],
-    "closed": "年中無休",
+    "closed": "無休",
     "image": {
       "src": "/images/spots/susumu-akihabara.png",
       "alt": "肉汁麺ススムの関連ビジュアル",
@@ -4278,21 +4291,21 @@
       "デカ盛り",
       "電気街"
     ],
-    "access": "東京メトロ末広町駅 3番出口 徒歩2分 / JR秋葉原駅 電気街口 徒歩5分",
-    "lastVerified": "2026-10-16"
+    "access": "東京メトロ銀座線 末広町駅3番出口 徒歩2分 / JR秋葉原駅 電気街口 徒歩5分",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 153,
-    "name": "天想伝 楽",
+    "name": "秋葉原つけ麺 油そば 楽",
     "slug": "osm-node-1916536735",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのラーメン店",
+    "description": "つけ麺と油そばの専門店。秋葉原で10年以上営業を続ける店で、外神田3丁目の神栄ビル1Fにある。末広町駅からすぐの場所にあり、昼から夜21時まで営業する。ラーメン店の多い末広町周辺でつけ麺を選びたいときの候補になる。",
     "lat": 35.702824,
     "lng": 139.770684,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1916536735",
-    "address": "東京都千代田区外神田三丁目8-7",
+    "address": "東京都千代田区外神田3-8-7 神栄ビル1F",
     "website": "http://tenprosper.co.jp/shopinfo_gaku.html",
     "cuisine": [
       "ramen"
@@ -4300,7 +4313,9 @@
     "hours": "11:00〜21:00",
     "tags": [
       "電気街"
-    ]
+    ],
+    "access": "東京メトロ銀座線 末広町駅 徒歩1分 / JR秋葉原駅 電気街口 徒歩9分",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 154,
@@ -4603,13 +4618,13 @@
   },
   {
     "id": 168,
-    "name": "矢まと",
+    "name": "矢まと 秋葉原店",
     "slug": "osm-node-2262375008",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの和食店",
+    "description": "JR秋葉原駅の高架下にある大衆居酒屋。刺身や串焼き、天ぷら、もつ鍋などがそろい、日本酒も用意する。掘りごたつ席の完全個室が多く、仕切りを外すと最大50名まで入れる。平日はランチ営業も行う。",
     "lat": 35.697665,
     "lng": 139.773367,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/2262375008",
     "cuisine": [
@@ -4617,8 +4632,8 @@
     ],
     "address": "東京都千代田区神田佐久間町1-6-1 JR高架下",
     "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 電気街口 徒歩1分",
-    "hours": "月〜金 11:30〜14:30・16:00〜23:00 / 土 11:30〜14:30・15:00〜23:00 / 日 11:30〜14:30・15:00〜22:30",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "hours": "月〜金 11:30〜14:30・16:00〜23:00（L.O.22:30）/ 土 11:30〜23:00",
     "closed": "無休",
     "image": {
       "src": "/images/spots/yamato-kandasakumacho.jpg",
@@ -4628,8 +4643,11 @@
       "copyrightRisk": true
     },
     "tags": [
-      "昭和通り"
-    ]
+      "昭和通り",
+      "個室",
+      "日本酒"
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 169,
@@ -5136,26 +5154,28 @@
   },
   {
     "id": 192,
-    "name": "こまきしょくどう -鎌倉不識庵",
+    "name": "こまきしょくどう 精進料理 鎌倉不識庵",
     "slug": "osm-node-2724689539",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの和食店",
+    "description": "鎌倉の精進料理店が営む食事処。秋葉原駅電気街口から徒歩2分、高架下の商業施設CHABARA内にある。メニューはすべてヴィーガン対応で、ニンニクやネギなどの五葷を使わない。旬のおかず9品が並ぶ「口福定食」が人気。",
     "lat": 35.699642,
     "lng": 139.773211,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/2724689539",
-    "website": "https://konnichiha.net/fushikian/",
+    "website": "https://www.kamakura-komaki.com/",
     "cuisine": [
       "japanese"
     ],
     "address": "東京都千代田区神田練塀町8-2",
     "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 電気街口（北側） 徒歩2分",
-    "hours": "11:00〜20:00（19:30 L.O.）",
+    "access": "JR秋葉原駅 電気街口 徒歩2分（CHABARA内）",
+    "hours": "11:00〜20:00（L.O.19:30）",
     "tags": [
       "岩本町"
-    ]
+    ],
+    "closed": "無休",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 193,
@@ -5688,13 +5708,13 @@
   },
   {
     "id": 214,
-    "name": "ねぎま三ぞう",
+    "name": "居酒屋 ねぎま三ぞう 秋葉原総本店",
     "slug": "osm-node-3364729757",
     "category": "グルメ・カフェ",
-    "description": "秋葉原駅徒歩1分。名物「ねぎま」をはじめ、焼き鳥や煮込みなどをリーズナブルに楽しめる居酒屋。",
+    "description": "店名にもなっている「ねぎま」をはじめとした焼き鳥が中心の居酒屋の総本店。秋葉原駅から徒歩2分ほどの神田松永町にある。夕方16時から深夜0時まで営業し、定休日はない。仕事帰りの一杯や二次会に使いやすい。",
     "lat": 35.699646,
     "lng": 139.774532,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/3364729757",
     "cuisine": [
@@ -5702,9 +5722,9 @@
     ],
     "address": "東京都千代田区神田松永町11-1",
     "addressSource": "gsi-reverse",
-    "access": "秋葉原駅 A3出口 徒歩1分",
-    "hours": "16:00〜24:00",
-    "closed": "なし",
+    "access": "JR秋葉原駅 中央改札口 徒歩2分",
+    "hours": "16:00〜24:00（L.O.23:30）",
+    "closed": "無休",
     "image": {
       "src": "/images/spots/negima-sanzou-kandamatsunagacho.jpg",
       "alt": "ねぎま三ぞうの店内",
@@ -5712,9 +5732,10 @@
       "sourceUrl": "https://ximg.retty.me/crop/s388x388/q80/das/-/retty/img_ebisu/restaurant/100001503455/archive/1860000-5f617cb082b01.jpg",
       "copyrightRisk": true
     },
-    "lastVerified": "2026-08-27",
+    "lastVerified": "2026-12-01",
     "tags": [
-      "岩本町"
+      "岩本町",
+      "焼き鳥"
     ]
   },
   {
@@ -6317,22 +6338,28 @@
   },
   {
     "id": 242,
-    "name": "Hitachino Brewing Lab",
+    "name": "常陸野ブルーイング・ラボ（Hitachino Brewing Lab）",
     "slug": "osm-node-4487838689",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
+    "description": "茨城の木内酒造が手がける常陸野ネストビールの直営店。万世橋の旧駅舎を活用したマーチエキュート神田万世橋の中にあり、店内の醸造設備でつくるビールも楽しめる。秋葉原駅からも歩ける距離で、昼から営業する。",
     "lat": 35.697062,
     "lng": 139.770652,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/4487838689",
     "address": "東京都千代田区神田須田町1-25-4 マーチエキュート神田万世橋N1区画",
     "addressSource": "gsi-reverse",
-    "hours": "月〜土11:00〜23:00（L.O.22:30）/ 日祝11:00〜21:00（L.O.20:30）",
+    "hours": "月〜土 11:00〜23:00（L.O.22:30）/ 日・祝 11:00〜21:00（L.O.20:30）",
     "website": "https://hitachino.cc",
     "tags": [
-      "電気街"
-    ]
+      "電気街",
+      "クラフトビール"
+    ],
+    "access": "JR秋葉原駅 電気街口 徒歩4分（マーチエキュート神田万世橋内）",
+    "cuisine": [
+      "bar"
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 243,
@@ -6780,13 +6807,13 @@
   },
   {
     "id": 262,
-    "name": "嵯峨谷",
+    "name": "蕎麦 冷麦 嵯峨谷 秋葉原店",
     "slug": "osm-node-4960888639",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのそば店",
+    "description": "手頃な価格のそばチェーン「嵯峨谷」の店舗。秋葉原のパーツ通り、ランドプール秋葉原1Fにある。2025年4月に改装し、券売機で食券を買って番号を呼ばれる方式になった。店内には立ち食いスペースもある。",
     "lat": 35.701315,
     "lng": 139.770884,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/4960888639",
     "address": "東京都千代田区外神田三丁目10-7",
@@ -6795,11 +6822,14 @@
       "soba",
       "noodle"
     ],
-    "hours": "平日11:00〜21:30 / 土日祝11:00〜21:00",
+    "hours": "平日 11:00〜21:30 / 土日祝 11:00〜21:00",
     "closed": "元旦",
     "tags": [
-      "電気街"
-    ]
+      "電気街",
+      "パーツ街・ジャンク街"
+    ],
+    "access": "東京メトロ銀座線 末広町駅 徒歩3分 / JR秋葉原駅 電気街口 徒歩5分",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 263,
@@ -7033,13 +7063,13 @@
   },
   {
     "id": 272,
-    "name": "麺屋武蔵",
+    "name": "麺屋武蔵 武仁",
     "slug": "osm-node-4986032742",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの麺類店",
+    "description": "人気ラーメン店「麺屋武蔵」グループの1店。秋葉原駅昭和通り口側、神田佐久間町のアークビル1Fにある。昼から夜22時30分まで通しで営業する。秋葉原の電気街口側には同じグループの「麺屋武蔵 巌虎」もある。",
     "lat": 35.698624,
     "lng": 139.775857,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/4986032742",
     "cuisine": [
@@ -7047,8 +7077,8 @@
     ],
     "address": "東京都千代田区神田佐久間町2-18-5 アークビル1F",
     "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
-    "hours": "11:00〜22:00",
+    "access": "JR秋葉原駅 昭和通り口 徒歩4分 / 都営新宿線 岩本町駅 徒歩5分",
+    "hours": "11:00〜22:30",
     "closed": "無休",
     "image": {
       "src": "/images/spots/menya-musashi-kandasakumacho.jpg",
@@ -7059,7 +7089,8 @@
     },
     "tags": [
       "昭和通り"
-    ]
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 273,
@@ -7207,13 +7238,13 @@
   },
   {
     "id": 278,
-    "name": "日乃屋カレー",
+    "name": "日乃屋カレー 秋葉原店",
     "slug": "osm-node-5009324771",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのインド料理店",
+    "description": "神田カレーグランプリで優勝歴のある「日乃屋カレー」の店舗。甘さの後に辛さが来る和風カレーが特徴。秋葉原駅電気街口から徒歩4分ほどで、昼から夜まで年中無休で営業する。",
     "lat": 35.699122,
     "lng": 139.770351,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/5009324771",
     "cuisine": [
@@ -7222,7 +7253,7 @@
     ],
     "address": "東京都千代田区外神田1-8-11 アキバスタービル1F",
     "addressSource": "gsi-reverse",
-    "access": "秋葉原駅 電気街口（北側） 徒歩3分",
+    "access": "JR秋葉原駅 電気街口 徒歩4分",
     "hours": "11:00〜21:00",
     "closed": "無休",
     "image": {
@@ -7233,7 +7264,8 @@
     },
     "tags": [
       "電気街"
-    ]
+    ],
+    "lastVerified": "2026-12-01"
   },
   {
     "id": 279,
@@ -9689,10 +9721,10 @@
     "name": "虎連坊 秋葉原店",
     "slug": "osm-node-6243154793",
     "category": "グルメ・カフェ",
-    "description": "秋葉原駅電気街口から徒歩1分。日本酒と旨い肴、原始焼きを売りにする居酒屋。",
+    "description": "和食を中心にした居酒屋。秋葉原駅電気街口の正面に近いBiTO AKIBA PLAZAの9Fにある。平日はランチ営業も行い、夜はコース料理で宴会にも対応する。日曜・祝日は定休。",
     "lat": 35.698814,
     "lng": 139.772271,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/6243154793",
     "cuisine": [
@@ -9700,13 +9732,14 @@
     ],
     "address": "東京都千代田区外神田1-18-18 BiTO AKIBA PLAZA 9F",
     "addressSource": "gsi-reverse",
-    "hours": "平日ランチ11:30〜14:30（L.O.14:00）/ 平日・土曜ディナー17:00〜22:00（L.O.21:00）/ 金・祝前日17:00〜23:00（L.O.22:00）",
-    "access": "JR秋葉原駅 電気街口 徒歩1分",
-    "lastVerified": "2026-09-02",
+    "hours": "月〜金 ランチ 11:30〜14:30（L.O.14:00）/ 月〜土 ディナー 17:00〜23:00（L.O.22:00）",
+    "access": "JR秋葉原駅 電気街口 徒歩2分",
+    "lastVerified": "2026-12-01",
     "website": "https://www.dynacjapan.com/brands/torarenbou/shops/akihabara/",
     "tags": [
       "電気街"
-    ]
+    ],
+    "closed": "日曜・祝日"
   },
   {
     "id": 387,
@@ -10796,10 +10829,10 @@
     "name": "個室ダイニング 十勝石狩函館 秋葉原駅前店",
     "slug": "osm-node-9103735465",
     "category": "グルメ・カフェ",
-    "description": "秋葉原駅昭和通り口徒歩1分。北海道料理を中心に、海鮮やジンギスカンなどを楽しめる個室居酒屋。",
+    "description": "個室を中心にした居酒屋。秋葉原駅前のダイニングスクエア秋葉原ビル4Fにあり、最大60名まで個室で利用できる。2時間飲み放題付きのコースを用意し、会社の飲み会や宴会に向く。昼の時間帯はコース予約のみ受け付ける。",
     "lat": 35.697898,
     "lng": 139.774594,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/9103735465",
     "cuisine": [
@@ -10807,7 +10840,7 @@
     ],
     "address": "東京都千代田区神田佐久間町1-16 ダイニングスクエア秋葉原ビル4F",
     "addressSource": "gsi-reverse",
-    "hours": "17:00〜23:30（L.O.22:30、ドリンクL.O.23:00）",
+    "hours": "17:00〜23:30（L.O.22:30）",
     "image": {
       "src": "/images/spots/tokachi-ishikari-hakodate-kandasakumacho.jpg",
       "alt": "十勝石狩函館の海鮮刺身盛り合わせ",
@@ -10815,21 +10848,25 @@
       "sourceUrl": "https://imgfp.hotp.jp/IMGH/03/80/P041880380/P041880380_238.jpg",
       "copyrightRisk": true
     },
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-01",
     "website": "https://tokachiishikarihakodate.dkdining.com/akihabara/",
     "tags": [
-      "昭和通り"
-    ]
+      "昭和通り",
+      "個室",
+      "飲み放題"
+    ],
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "closed": "無休"
   },
   {
     "id": 440,
-    "name": "楽蔵 秋葉原駅前店",
+    "name": "全席個室 楽蔵 秋葉原駅前店",
     "slug": "osm-node-9103735466",
     "category": "グルメ・カフェ",
-    "description": "全席個室の和食居酒屋。お造りや焼き魚、焼き鳥など料理の幅が広く、掘りごたつ席もある。注文はタッチパネル式。昭和通り口すぐのビル3階にある。",
+    "description": "全席個室の居酒屋。秋葉原駅前のダイニングスクエア秋葉原ビル3Fにあり、同じビルには系列の個室居酒屋も入る。飲み放題付きのコースがそろい、周りを気にせず話したい飲み会や歓送迎会に使いやすい。",
     "lat": 35.69797,
     "lng": 139.774568,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/9103735466",
     "cuisine": [
@@ -10849,13 +10886,16 @@
       "個室",
       "和食",
       "宴会",
-      "昭和通り"
+      "昭和通り",
+      "飲み放題"
     ],
     "aliases": [
       "楽蔵"
     ],
     "website": "https://rakuzo.dkdining.com/akihabara/",
-    "lastVerified": "2026-10-16"
+    "lastVerified": "2026-12-01",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "closed": "無休"
   },
   {
     "id": 441,
@@ -13350,34 +13390,6 @@
     ]
   },
   {
-    "id": 545,
-    "name": "すし酒場 フジヤマ 秋葉原本店",
-    "slug": "osm-node-11868525069",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの寿司店",
-    "lat": 35.697764,
-    "lng": 139.775078,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11868525069",
-    "hours": "Mo-Su 16:00-23:00",
-    "website": "https://fujiyama-akihabara.owst.jp",
-    "cuisine": [
-      "sushi"
-    ],
-    "address": "東京都千代田区神田佐久間町一丁目",
-    "addressSource": "gsi-reverse",
-    "image": {
-      "src": "/images/spots/fujiyama-sushizakaba-akihabara.jpg",
-      "alt": "すし酒場 フジヤマ 秋葉原本店の寿司盛り合わせ",
-      "sourceLabel": "すし酒場 フジヤマ 秋葉原本店 公式サイト",
-      "sourceUrl": "https://fujiyama-akihabara.owst.jp"
-    },
-    "tags": [
-      "昭和通り"
-    ]
-  },
-  {
     "id": 546,
     "name": "吉野家",
     "slug": "osm-node-11878410230",
@@ -14758,13 +14770,13 @@
     "name": "どうとんぼり神座 ヨドバシAkiba店",
     "slug": "doutonbori-kamukura-yodobashi-akiba",
     "category": "グルメ・カフェ",
-    "description": "大阪・道頓堀発祥のラーメンチェーン。白菜を使った独自のスープが特徴。",
-    "tier": "B",
+    "description": "大阪・道頓堀発祥のラーメン店「神座」の店舗。秋葉原のヨドバシAkiba1階、自由通路の入口付近にあり、2022年4月に開店した。店外の券売機で食券を買う方式で、店内は34席。買い物ついでに立ち寄れる。",
+    "tier": "A",
     "dataSource": "tabelog",
     "lat": 35.698639,
     "lng": 139.774612,
     "address": "東京都千代田区神田花岡町1-1",
-    "hours": "11:00〜23:00",
+    "hours": "11:00〜23:00（L.O.22:30）",
     "website": "https://kamukura.co.jp/",
     "cuisine": [
       "ramen"
@@ -14775,7 +14787,7 @@
       "チェーン",
       "中央口"
     ],
-    "lastVerified": "2026-08-19",
+    "lastVerified": "2026-12-01",
     "image": {
       "src": "/images/spots/doutonbori-kamukura-yodobashi-akiba.jpg",
       "alt": "どうとんぼり神座 ヨドバシAkiba店の関連ビジュアル",
@@ -14783,7 +14795,8 @@
       "sourceUrl": "https://kamukura.co.jp/",
       "width": 1200,
       "height": 630
-    }
+    },
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分（ヨドバシAkiba 1F）"
   },
   {
     "id": 616,
