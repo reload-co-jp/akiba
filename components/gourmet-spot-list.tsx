@@ -6,6 +6,9 @@ import {
   spotAreas,
   type Spot,
 } from "lib/spots"
+import { GENERIC_DESCRIPTION } from "lib/spot-utils"
+
+export { GENERIC_DESCRIPTION }
 
 /**
  * Renders gourmet spots as a magazine-style feature list: numbered entries
@@ -21,7 +24,6 @@ const PLACEHOLDER_IMAGE = {
   width: 1365,
   height: 768,
 }
-export const GENERIC_DESCRIPTION = /^秋葉原エリアの\S+$/
 const HIDDEN_TAGS = new Set<string>([...spotAreas, "グルメ"])
 const MAX_TAGS = 4
 

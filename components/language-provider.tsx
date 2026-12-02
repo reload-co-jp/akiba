@@ -1,7 +1,7 @@
 "use client"
 
 import { createContext, useContext, useState } from "react"
-import type { Lang } from "lib/articles"
+import type { Lang } from "lib/article-utils"
 
 type LangContextValue = {
   lang: Lang

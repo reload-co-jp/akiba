@@ -3,10 +3,21 @@
 import SensitiveImg from "components/sensitive-img"
 import { useState } from "react"
 import Link from "next/link"
-import { getArticleImage } from "lib/articles"
-import type { Article } from "lib/articles"
+import { getArticleImage } from "lib/article-utils"
+import type { CalendarEvent } from "lib/article-utils"
+import { useStaticJson } from "components/use-static-json"
 
-type Props = { events: Article[]; maxEvents?: number }
+type Props = {
+  events: CalendarEvent[]
+  maxEvents?: number
+  /**
+   * Date range (YYYY-MM-DD) `events` fully covers. Months outside it load
+   * every event from /calendar-events.json. Omit when `events` is complete.
+   */
+  window?: { start: string; end: string }
+}
+
+const NO_EVENTS: CalendarEvent[] = []
 
 const WEEKDAYS = ["月", "火", "水", "木", "金", "土", "日"]
 
@@ -29,7 +40,7 @@ function formatRange(startDate: string, endDate: string) {
   return startDate === endDate ? s : `${s}〜${e}`
 }
 
-export const CalendarView = ({ events, maxEvents }: Props) => {
+export const CalendarView = ({ events: initialEvents, maxEvents, window }: Props) => {
   const now = new Date()
   const [year, setYear] = useState(now.getFullYear())
   const [month, setMonth] = useState(now.getMonth())
@@ -41,6 +52,12 @@ export const CalendarView = ({ events, maxEvents }: Props) => {
 
   const monthStart = toDateStr(year, month, 1)
   const monthEnd = toDateStr(year, month, totalDays)
+
+  const outsideWindow =
+    window != null && (monthStart < window.start || monthEnd > window.end)
+  const allEvents = useStaticJson("/calendar-events.json", outsideWindow, NO_EVENTS)
+  const events = allEvents ?? initialEvents
+  const loading = outsideWindow && !allEvents
 
   const monthEvents = events
     .filter(
@@ -316,6 +333,7 @@ export const CalendarView = ({ events, maxEvents }: Props) => {
               }}
             >
               {listHeading}
+              {loading && "（読み込み中…）"}
             </h2>
             {selectedDate && (
               <button

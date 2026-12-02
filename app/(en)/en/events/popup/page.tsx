@@ -13,6 +13,7 @@ import { Breadcrumb } from "components/breadcrumb"
 import { EventSection } from "components/event-section"
 import { EventCard } from "components/event-card"
 import { EventsMap } from "components/events-map"
+import { toArticleSummary } from "lib/article-utils"
 
 const POPUP_TAG_IDS = [17, 128, 129, 196, 54, 62]
 
@@ -256,7 +257,7 @@ const Page = () => {
         {allPopup.length > 0 && (
           <EventSection id="popup-map-heading" kicker="Map" title="Venue Map">
             <div className="events-page__bottom-map">
-              <EventsMap events={allPopup} />
+              <EventsMap events={allPopup.map(toArticleSummary)} />
             </div>
           </EventSection>
         )}

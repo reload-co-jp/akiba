@@ -4,8 +4,8 @@ import { useEffect, useMemo, useState } from "react"
 import dynamic from "next/dynamic"
 import "leaflet/dist/leaflet.css"
 import type { DivIcon } from "leaflet"
-import type { Article } from "lib/articles"
-import { getArticleImage } from "lib/articles"
+import type { ArticleSummary } from "lib/article-utils"
+import { getArticleImage } from "lib/article-utils"
 import { mapBounds, getVenuePoint, type VenuePoint } from "lib/venue-points"
 
 const MapContainer = dynamic(
@@ -23,22 +23,17 @@ const GsiTileLayer = dynamic(
 )
 
 type Props = {
-  events: Article[]
+  events: ArticleSummary[]
 }
 
 type MapLocation = VenuePoint & {
   key: string
   venue: string
   query: string
-  articles: Article[]
+  articles: ArticleSummary[]
 }
 
 const broadVenuePatterns = ["全国", "対象10店舗", "各店"]
-
-const extractAddress = (content: string): string | undefined => {
-  const addressLine = content.match(/- \*\*住所\*\*: ([^\n]+)/)
-  return addressLine?.[1]?.trim()
-}
 
 const PIN_SIZE = 44
 const PIN_SIZE_ACTIVE = 56
@@ -59,7 +54,7 @@ export const EventsMap = ({ events }: Props) => {
       if (!point) continue
 
       const key = `${venue}-${point.lat}-${point.lng}`
-      const address = extractAddress(article.content)
+      const address = article.address
       const query = address ? `${venue} ${address}` : `${venue} 秋葉原`
       const existing = grouped.get(key)
 

@@ -3,14 +3,23 @@
 import SensitiveImg from "components/sensitive-img"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
-import type { Article } from "lib/articles"
-import { formatDate, getArticleImage, getArticleTagNames, getTagById, getTagColorClass } from "lib/articles"
+import { SpotSearchResults } from "components/spot-search-results"
+import { useStaticJson } from "components/use-static-json"
+import { searchSpots, type SearchableSpot } from "lib/spot-search"
+import type { ArticleSummary } from "lib/article-utils"
+import { formatDate, getArticleImage, getArticleTagNames, getTagById, getTagColorClass } from "lib/article-utils"
 
-export function SearchResults({ articles }: { articles: Article[] }) {
+const NO_ARTICLES: ArticleSummary[] = []
+const NO_SPOTS: SearchableSpot[] = []
+
+export function SearchResults() {
   const searchParams = useSearchParams()
   const q = searchParams.get("q")?.trim() ?? ""
+  const articles = useStaticJson("/article-index.json", q !== "", NO_ARTICLES)
+  const spots = useStaticJson("/spot-search-index.json", q !== "", NO_SPOTS)
+  const loading = q !== "" && (!articles || !spots)
 
-  const results = q
+  const results = q && articles
     ? articles.filter(
         (a) =>
           a.title.includes(q) ||
@@ -23,12 +32,13 @@ export function SearchResults({ articles }: { articles: Article[] }) {
     <>
       {q && (
         <p className="article-filter-status">
-          「{q}」の検索結果: {results.length}件
+          {loading ? `「${q}」を検索中…` : `「${q}」の検索結果: 記事${results.length}件`}
         </p>
       )}
       {!q && <p style={{ color: "#8a6f63" }}>キーワードを入力してください。</p>}
-      {q && results.length === 0 && (
-        <p style={{ color: "#8a6f63" }}>該当する記事が見つかりませんでした。</p>
+      {q && <SpotSearchResults query={q} />}
+      {q && spots && results.length === 0 && searchSpots(spots, q).length === 0 && (
+        <p style={{ color: "#8a6f63" }}>該当する記事・スポットが見つかりませんでした。</p>
       )}
       <ul className="article-list">
         {results.map((article) => {

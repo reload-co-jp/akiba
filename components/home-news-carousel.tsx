@@ -3,10 +3,10 @@
 import SensitiveImg from "components/sensitive-img"
 import { useRef } from "react"
 import Link from "next/link"
-import type { Article } from "lib/articles"
-import { getArticleImage } from "lib/articles"
+import type { ArticleSummary } from "lib/article-utils"
+import { getArticleImage } from "lib/article-utils"
 
-export function HomeNewsCarousel({ articles }: { articles: Article[] }) {
+export function HomeNewsCarousel({ articles }: { articles: ArticleSummary[] }) {
   const trackRef = useRef<HTMLUListElement>(null)
 
   const scrollByCard = (direction: 1 | -1) => {

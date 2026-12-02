@@ -17,6 +17,14 @@ import { absoluteUrl } from "lib/site"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import AdsenseInArticleAd from "components/adsense-in-article-ad"
 import AdsenseDisplayAd from "components/adsense-display-ad"
+import { getPagedScenes } from "lib/gourmet"
+import { getCuisineLabel, getPagedCuisines } from "lib/spots"
+import {
+  getCalendarWindow,
+  isInCalendarWindow,
+  toArticleSummary,
+  toCalendarEvent,
+} from "lib/article-utils"
 
 export const metadata = {
   title: "アキバLive｜秋葉原の最新イベント・コラボ・ニュース",
@@ -42,11 +50,17 @@ export const metadata = {
 
 const RECENT_KEYWORD_WINDOW = 60
 
+/** HomeArticlesFilter shows 12 articles and builds tag chips from the newest 60. */
+const HOME_ARTICLES_WINDOW = 60
+
 const Page = () => {
+  const gourmetScenes = getPagedScenes()
+  const gourmetCuisines = getPagedCuisines().slice(0, 8)
   const articles = getAllArticles()
   const today = new Date().toLocaleDateString("sv-SE", {
     timeZone: "Asia/Tokyo",
   })
+  const calendarWindow = getCalendarWindow(today)
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -118,7 +132,7 @@ const Page = () => {
         アキバLive｜秋葉原の最新イベント・コラボ・ニュース
       </h1>
 
-      <HomeNewsCarousel articles={carouselArticles} />
+      <HomeNewsCarousel articles={carouselArticles.map(toArticleSummary)} />
 
       <div style={{ maxWidth: "480px", margin: "0 auto" }} aria-label="広告">
         <AdsenseInArticleAd />
@@ -216,16 +230,55 @@ const Page = () => {
             </div>
           </section>
 
+          <section
+            className="home-widget"
+            aria-labelledby="home-widget-gourmet"
+          >
+            <div className="home-widget__header">
+              <h2 id="home-widget-gourmet" className="home-widget__title">
+                秋葉原グルメ
+              </h2>
+              <Link href="/spots/gourmet/" className="home-widget__more">
+                もっと見る
+              </Link>
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+              {gourmetScenes.map((scene) => (
+                <Link
+                  key={scene.slug}
+                  href={`/spots/gourmet/scene/${scene.slug}/`}
+                  className="home-keyword-list__item"
+                >
+                  {scene.label}
+                </Link>
+              ))}
+              {gourmetCuisines.map((cuisine) => (
+                <Link
+                  key={cuisine}
+                  href={`/spots/gourmet/${cuisine}/`}
+                  className="home-keyword-list__item"
+                >
+                  {getCuisineLabel(cuisine)}
+                </Link>
+              ))}
+            </div>
+          </section>
+
           <div aria-label="広告">
             <AdsenseDisplayAd small />
           </div>
         </aside>
       </div>
 
-      <HomeArticlesFilter articles={articles} />
+      <HomeArticlesFilter
+        articles={articles.slice(0, HOME_ARTICLES_WINDOW).map(toArticleSummary)}
+      />
 
       <CalendarView
-        events={articles.filter((a) => a.event != null)}
+        events={articles
+          .filter((a) => a.event != null && isInCalendarWindow(a.event, calendarWindow))
+          .map(toCalendarEvent)}
+        window={calendarWindow}
         maxEvents={10}
       />
     </>

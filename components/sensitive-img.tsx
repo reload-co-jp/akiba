@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, type ImgHTMLAttributes, type KeyboardEvent, type MouseEvent } from "react"
-import type { SensitiveImage } from "lib/articles"
+import type { SensitiveImage } from "lib/article-utils"
 
 type Props = ImgHTMLAttributes<HTMLImageElement> & { sensitive?: SensitiveImage }
 

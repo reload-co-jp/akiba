@@ -5,6 +5,7 @@ import Link from "next/link"
 import { getAllMonths, getArticlesByMonth, formatMonth } from "lib/articles"
 import { ArticlesViewToggle } from "components/articles-view-toggle"
 import { absoluteUrl } from "lib/site"
+import { toArticleSummary } from "lib/article-utils"
 
 type Props = {
   params: Promise<{ month: string }>
@@ -81,7 +82,7 @@ const Page = async ({ params }: Props) => {
           </Link>
         </div>
         <Suspense fallback={null}>
-          <ArticlesViewToggle articles={articles} />
+          <ArticlesViewToggle articles={articles.map(toArticleSummary)} />
         </Suspense>
       </section>
     </>
