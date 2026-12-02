@@ -1,87 +1,19 @@
 import articlesData from "../data/articles.json"
-import tagsData from "../data/tags.json"
-import type { EditorComment } from "./editor-comment"
 import { unique } from "./format"
 
 export * from "./authors"
 export type { EditorComment } from "./editor-comment"
+export * from "./article-utils"
+import {
+  getArticleTagNames,
+  getTagById,
+  type Article,
+  type Lang,
+  type Tag,
+  type TranslatedLang,
+} from "./article-utils"
 
-export type Lang = "ja" | "en" | "zh"
-export type TranslatedLang = Exclude<Lang, "ja">
 
-export type Tag = {
-  id: number
-  name: string
-  nameEn?: string
-  /** "work" = 作品・IP・アーティスト。/events/work/[id]/ の対象。 */
-  kind?: "work"
-  /** Amazon関連商品検索用キーワード。略称タグなどで name 以外を使いたい場合に指定。 */
-  amazonKeyword?: string
-}
-
-export const getAllTagsData = (): Tag[] => tagsData as Tag[]
-
-export const getTagById = (id: number): Tag | undefined =>
-  (tagsData as Tag[]).find((t) => t.id === id)
-
-export const getTagEnName = (tag: Tag): string => tag.nameEn ?? tag.name
-
-const SPECIAL_TAG_COLOR_CLASSES: Record<string, string> = {
-  "アニメ": "tag--anime",
-  "アイドル": "tag--idol",
-  "コラボ": "tag--collab",
-}
-
-export const getTagColorClass = (name: string): string =>
-  SPECIAL_TAG_COLOR_CLASSES[name] ?? ""
-
-export type LocaleContent = {
-  title: string
-  summary: string
-  content: string
-}
-
-export type Article = {
-  id: number
-  title: string
-  seoTitle?: string
-  slug: string
-  summary: string
-  content: string
-  publishedAt: string
-  tagIds: number[]
-  en?: LocaleContent
-  /** 簡体字中国語。 */
-  zh?: LocaleContent
-  image?: {
-    src: string
-    alt: string
-    width?: number
-    height?: number
-    sourceLabel?: string
-    sourceUrl?: string
-    /** AdSenseでアダルト判定された画像。クリックするまでカバー表示する。 */
-    sensitive?: boolean
-  }
-  sources?: {
-    label: string
-    url?: string
-  }[]
-  event?: {
-    venue: string
-    startDate: string
-    endDate: string
-    price: string
-    reservation: boolean
-    performer?: string
-  }
-  authorId?: number
-  /** 編集部コメント。設定時のみ記事詳細ページに表示。 */
-  editorComment?: EditorComment
-}
-
-export const getArticleTagNames = (article: Article): string[] =>
-  article.tagIds.map((id) => getTagById(id)?.name ?? "").filter(Boolean)
 
 export const addAkihabaraSeoTitle = (title: string) => `【秋葉原】${title}`
 
@@ -121,10 +53,6 @@ export const getJapaneseSeoKeywords = (article: Article): string[] => {
 export const getSeoTitle = (article: Article) =>
   addAkihabaraSeoTitle(article.seoTitle ?? article.title)
 
-export const getLocalizedContent = (article: Article, lang: Lang): LocaleContent => {
-  if (lang !== "ja" && article[lang]) return article[lang]
-  return { title: article.title, summary: article.summary, content: article.content }
-}
 
 const englishStopWords = new Set([
   "about",
@@ -253,31 +181,6 @@ export const getEnglishSeoKeywords = (article: Article) => {
   )
 }
 
-export const placeholderImage = {
-  src: "/images/placeholder.jpg",
-  alt: "アキバLiveの記事サムネイル",
-  width: 1024,
-  height: 683,
-}
-
-export type SensitiveImage = {
-  src: string
-  alt: string
-  width?: number
-  height?: number
-}
-
-// sensitive画像はHTML/OGP/フィードに実URLを出さず、クリック時のみ `sensitive` から表示する
-export const getArticleImage = (
-  article: Article,
-): SensitiveImage & { sensitive?: SensitiveImage } => {
-  const image = article.image
-  if (!image) return placeholderImage
-  const { src, alt, width, height, sensitive } = image
-  if (sensitive)
-    return { ...placeholderImage, sensitive: { src, alt, width, height } }
-  return { src, alt, width, height }
-}
 
 export const getAllArticles = (): Article[] => {
   return [...articlesData].sort(
@@ -290,7 +193,6 @@ export const getArticleBySlug = (slug: string): Article | undefined => {
   return articlesData.find((a) => a.slug === slug)
 }
 
-export const formatDate = (date: string): string => date.replace(/-/g, ".")
 
 export const getArticlePublishedIso = (article: Article) => {
   if (/^\d{4}-\d{2}-\d{2}$/.test(article.publishedAt)) {

@@ -7,6 +7,7 @@ import { fmtRange } from "lib/format"
 import { EventCard } from "components/event-card"
 import { EventSection } from "components/event-section"
 import { absoluteUrl, siteName } from "lib/site"
+import { toArticleSummary } from "lib/article-utils"
 
 export const metadata = {
   title: "秋葉原イベント情報【開催中一覧】アニメ・ゲーム・コラボカフェ・POPUP",
@@ -162,7 +163,7 @@ const Page = () => {
           </p>
         ) : (
           <div className="events-page__grid">
-            <EventsMap events={events} />
+            <EventsMap events={events.map(toArticleSummary)} />
             <ul className="events-list events-list--grid">
               {events.map((article) => (
                 <EventCard

@@ -8,6 +8,7 @@ import { Breadcrumb } from "components/breadcrumb"
 import { EventSection } from "components/event-section"
 import { EventCard } from "components/event-card"
 import { EventsMap } from "components/events-map"
+import { toArticleSummary } from "lib/article-utils"
 
 const COLLAB_CAFE_TAG_IDS = [81, 57, 131, 82]
 
@@ -351,7 +352,7 @@ const Page = () => {
             title="会場マップ"
           >
             <div className="events-page__bottom-map">
-              <EventsMap events={allCollabCafe} />
+              <EventsMap events={allCollabCafe.map(toArticleSummary)} />
             </div>
           </EventSection>
         )}

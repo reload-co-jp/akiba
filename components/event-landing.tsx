@@ -9,6 +9,7 @@ import { Breadcrumb } from "components/breadcrumb"
 import { EventSection } from "components/event-section"
 import { EventCard } from "components/event-card"
 import { EventsMap } from "components/events-map"
+import { toArticleSummary } from "lib/article-utils"
 
 type Events = ReturnType<typeof getEventsForWork>
 
@@ -183,7 +184,7 @@ export const EventLanding = ({
         {showMap && (
           <EventSection id="map-heading" kicker="Map" title="会場マップ">
             <div className="events-page__bottom-map">
-              <EventsMap events={listed} />
+              <EventsMap events={listed.map(toArticleSummary)} />
             </div>
           </EventSection>
         )}

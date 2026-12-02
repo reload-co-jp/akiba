@@ -1,6 +1,6 @@
 import { jsonLdScript } from "lib/json-ld"
 import { Suspense } from "react"
-import { getAllArticles } from "lib/articles"
+import { getAllArticles, toArticleSummary } from "lib/articles"
 import { ArticlesViewToggle } from "components/articles-view-toggle"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import { absoluteUrl } from "lib/site"
@@ -26,6 +26,9 @@ export const metadata = {
   },
 }
 
+/** Matches ArticlesViewToggle's page size: only page one is in the HTML. */
+const ARTICLES_PER_PAGE = 50
+
 const Page = () => {
   const articles = getAllArticles()
 
@@ -34,8 +37,9 @@ const Page = () => {
     "@type": "ItemList",
     name: "秋葉原 エンタメニュース 記事一覧",
     url: absoluteUrl("/articles/"),
-    numberOfItems: articles.length,
-    itemListElement: articles.map((article, i) => ({
+    // Only the articles rendered on this page; the rest load client-side.
+    numberOfItems: Math.min(articles.length, ARTICLES_PER_PAGE),
+    itemListElement: articles.slice(0, ARTICLES_PER_PAGE).map((article, i) => ({
       "@type": "ListItem",
       position: i + 1,
       name: article.title,
@@ -60,7 +64,10 @@ const Page = () => {
           </h1>
         </div>
         <Suspense fallback={null}>
-          <ArticlesViewToggle articles={articles} />
+          <ArticlesViewToggle
+            articles={articles.slice(0, ARTICLES_PER_PAGE).map(toArticleSummary)}
+            totalCount={articles.length}
+          />
         </Suspense>
         <AdsenseFluidAd />
       </section>

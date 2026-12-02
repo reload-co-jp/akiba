@@ -19,6 +19,12 @@ import AdsenseInArticleAd from "components/adsense-in-article-ad"
 import AdsenseDisplayAd from "components/adsense-display-ad"
 import { getPagedScenes } from "lib/gourmet"
 import { getCuisineLabel, getPagedCuisines } from "lib/spots"
+import {
+  getCalendarWindow,
+  isInCalendarWindow,
+  toArticleSummary,
+  toCalendarEvent,
+} from "lib/article-utils"
 
 export const metadata = {
   title: "アキバLive｜秋葉原の最新イベント・コラボ・ニュース",
@@ -44,6 +50,9 @@ export const metadata = {
 
 const RECENT_KEYWORD_WINDOW = 60
 
+/** HomeArticlesFilter shows 12 articles and builds tag chips from the newest 60. */
+const HOME_ARTICLES_WINDOW = 60
+
 const Page = () => {
   const gourmetScenes = getPagedScenes()
   const gourmetCuisines = getPagedCuisines().slice(0, 8)
@@ -51,6 +60,7 @@ const Page = () => {
   const today = new Date().toLocaleDateString("sv-SE", {
     timeZone: "Asia/Tokyo",
   })
+  const calendarWindow = getCalendarWindow(today)
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -122,7 +132,7 @@ const Page = () => {
         アキバLive｜秋葉原の最新イベント・コラボ・ニュース
       </h1>
 
-      <HomeNewsCarousel articles={carouselArticles} />
+      <HomeNewsCarousel articles={carouselArticles.map(toArticleSummary)} />
 
       <div style={{ maxWidth: "480px", margin: "0 auto" }} aria-label="広告">
         <AdsenseInArticleAd />
@@ -260,10 +270,15 @@ const Page = () => {
         </aside>
       </div>
 
-      <HomeArticlesFilter articles={articles} />
+      <HomeArticlesFilter
+        articles={articles.slice(0, HOME_ARTICLES_WINDOW).map(toArticleSummary)}
+      />
 
       <CalendarView
-        events={articles.filter((a) => a.event != null)}
+        events={articles
+          .filter((a) => a.event != null && isInCalendarWindow(a.event, calendarWindow))
+          .map(toCalendarEvent)}
+        window={calendarWindow}
         maxEvents={10}
       />
     </>

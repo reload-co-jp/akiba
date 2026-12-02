@@ -2,8 +2,10 @@
 
 import Link from "next/link"
 import { useState } from "react"
-import { searchSpots } from "lib/spot-search"
-import { useSpotSearchIndex } from "./spot-search-index"
+import { searchSpots, type SearchableSpot } from "lib/spot-search"
+import { useStaticJson } from "./use-static-json"
+
+const NO_SPOTS: SearchableSpot[] = []
 
 const INITIAL_COUNT = 6
 
@@ -13,7 +15,7 @@ const INITIAL_COUNT = 6
  */
 export function SpotSearchResults({ query }: { query: string }) {
   const [expandedFor, setExpandedFor] = useState("")
-  const spots = useSpotSearchIndex(query !== "")
+  const spots = useStaticJson("/spot-search-index.json", query !== "", NO_SPOTS)
   const results = spots ? searchSpots(spots, query) : []
   if (results.length === 0) return null
 

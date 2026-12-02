@@ -4,22 +4,35 @@ import SensitiveImg from "components/sensitive-img"
 import { useState, Fragment } from "react"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
-import type { Article } from "lib/articles"
+import type { ArticleSummary } from "lib/article-utils"
 import {
   formatDate,
   getArticleImage,
   getArticleTagNames,
-  getLocalizedContent,
+  getLocalizedSummary,
   getTagById,
   getTagColorClass,
-} from "lib/articles"
+} from "lib/article-utils"
 import { useLang } from "./language-provider"
 import AdsenseFluidAd from "./adsense-fluid-ad"
 import { SpotSearchResults } from "./spot-search-results"
+import { useStaticJson } from "./use-static-json"
 
 const ITEMS_PER_PAGE = 50
+const NO_ARTICLES: ArticleSummary[] = []
 
-export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
+export function ArticlesViewToggle({
+  articles: initialArticles,
+  totalCount,
+}: {
+  /**
+   * Articles to show. With `totalCount`, this is only the first page and
+   * the full list is fetched from /article-index.json once the visitor
+   * searches, filters by tag or pages forward.
+   */
+  articles: ArticleSummary[]
+  totalCount?: number
+}) {
   const searchParams = useSearchParams()
   const { lang } = useLang()
   const selectedTag = searchParams.get("tag")
@@ -30,6 +43,15 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
   const [pagination, setPagination] = useState({ filterKey: "", page: 1 })
 
   const q = searchQuery.trim()
+  const isPartial = totalCount != null && totalCount > initialArticles.length
+  const [wantsAll, setWantsAll] = useState(false)
+  const fullIndex = useStaticJson(
+    "/article-index.json",
+    isPartial && (wantsAll || q !== "" || selectedTag != null),
+    NO_ARTICLES,
+  )
+  const articles = isPartial ? (fullIndex ?? initialArticles) : initialArticles
+  const loading = isPartial && !fullIndex && (q !== "" || selectedTag != null)
   const visibleArticles = articles.filter((article) => {
     const tagMatch = selectedTag
       ? article.tagIds.some((id) => getTagById(id)?.name === selectedTag)
@@ -50,7 +72,12 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
       return { filterKey, page: getNextPage(currentPage) }
     })
   }
-  const totalPages = Math.ceil(visibleArticles.length / ITEMS_PER_PAGE)
+  const unfiltered = q === "" && selectedTag == null
+  const totalPages = Math.ceil(
+    (unfiltered && totalCount != null ? totalCount : visibleArticles.length) /
+      ITEMS_PER_PAGE
+  )
+  const pageLoading = isPartial && !fullIndex && page > 1
   const pagedArticles = visibleArticles.slice(
     (page - 1) * ITEMS_PER_PAGE,
     page * ITEMS_PER_PAGE
@@ -82,7 +109,9 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
           {selectedTag && <span>「{selectedTag}」の記事</span>}
           {q && (
             <span>
-              「{q}」の検索結果: 記事{visibleArticles.length}件
+              {loading
+                ? `「${q}」を検索中…`
+                : `「${q}」の検索結果: 記事${visibleArticles.length}件`}
             </span>
           )}
           <Link
@@ -134,11 +163,16 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
           </svg>
         </button>
       </div>
+      {pageLoading && (
+        <p style={{ color: "#8a6f63" }} role="status">
+          記事を読み込み中…
+        </p>
+      )}
       <ul
         className={`article-list${view === "list" ? " article-list--list" : ""}`}
       >
         {pagedArticles.map((article, i) => {
-          const localized = getLocalizedContent(article, lang)
+          const localized = getLocalizedSummary(article, lang)
           const image = getArticleImage(article)
           return (
             <Fragment key={article.id}>
@@ -210,7 +244,10 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
           </span>
           <button
             className="pagination__btn"
-            onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+            onClick={() => {
+              setWantsAll(true)
+              setPage((p) => Math.min(totalPages, p + 1))
+            }}
             disabled={page === totalPages}
             aria-label="次のページ"
           >

@@ -1,6 +1,6 @@
 "use client"
 
-import type { SensitiveImage } from "lib/articles"
+import type { SensitiveImage } from "lib/article-utils"
 import { Fragment, useEffect, useState } from "react"
 import { fmtRange } from "lib/format"
 import { EventCard } from "components/event-card"

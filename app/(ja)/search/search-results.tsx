@@ -4,17 +4,22 @@ import SensitiveImg from "components/sensitive-img"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
 import { SpotSearchResults } from "components/spot-search-results"
-import { searchSpots } from "lib/spot-search"
-import { useSpotSearchIndex } from "components/spot-search-index"
-import type { Article } from "lib/articles"
-import { formatDate, getArticleImage, getArticleTagNames, getTagById, getTagColorClass } from "lib/articles"
+import { useStaticJson } from "components/use-static-json"
+import { searchSpots, type SearchableSpot } from "lib/spot-search"
+import type { ArticleSummary } from "lib/article-utils"
+import { formatDate, getArticleImage, getArticleTagNames, getTagById, getTagColorClass } from "lib/article-utils"
 
-export function SearchResults({ articles }: { articles: Article[] }) {
+const NO_ARTICLES: ArticleSummary[] = []
+const NO_SPOTS: SearchableSpot[] = []
+
+export function SearchResults() {
   const searchParams = useSearchParams()
   const q = searchParams.get("q")?.trim() ?? ""
-  const spots = useSpotSearchIndex(q !== "")
+  const articles = useStaticJson("/article-index.json", q !== "", NO_ARTICLES)
+  const spots = useStaticJson("/spot-search-index.json", q !== "", NO_SPOTS)
+  const loading = q !== "" && (!articles || !spots)
 
-  const results = q
+  const results = q && articles
     ? articles.filter(
         (a) =>
           a.title.includes(q) ||
@@ -27,7 +32,7 @@ export function SearchResults({ articles }: { articles: Article[] }) {
     <>
       {q && (
         <p className="article-filter-status">
-          「{q}」の検索結果: 記事{results.length}件
+          {loading ? `「${q}」を検索中…` : `「${q}」の検索結果: 記事${results.length}件`}
         </p>
       )}
       {!q && <p style={{ color: "#8a6f63" }}>キーワードを入力してください。</p>}

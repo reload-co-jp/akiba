@@ -17,6 +17,7 @@ import { EventCard } from "components/event-card"
 import { EventsMap } from "components/events-map"
 import { TodayVenueFilter } from "components/today-venue-filter"
 import { TodayCategoryFilter } from "components/today-category-filter"
+import { toArticleSummary } from "lib/article-utils"
 
 const CATEGORY_GROUPS: Array<{ id: string; name: string; tagIds: number[] }> = [
   { id: "anime", name: "アニメ・漫画", tagIds: [47, 49, 78, 79, 203] },
@@ -341,7 +342,7 @@ const Page = () => {
             locale="ja"
             mapSlot={
               <div className="events-page__bottom-map">
-                <EventsMap events={ongoingEvents} />
+                <EventsMap events={ongoingEvents.map(toArticleSummary)} />
               </div>
             }
           />

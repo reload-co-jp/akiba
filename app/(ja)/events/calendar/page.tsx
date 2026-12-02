@@ -4,6 +4,11 @@ import { getAllArticles } from "lib/articles"
 import { absoluteUrl } from "lib/site"
 import { Breadcrumb } from "components/breadcrumb"
 import { CalendarView } from "./calendar-view"
+import {
+  getCalendarWindow,
+  isInCalendarWindow,
+  toCalendarEvent,
+} from "lib/article-utils"
 
 const TITLE = "秋葉原のイベントカレンダー｜月別開催スケジュール一覧"
 const DESCRIPTION =
@@ -23,6 +28,9 @@ export const metadata = {
 
 const Page = () => {
   const events = getAllArticles().filter((a) => a.event != null)
+  const calendarWindow = getCalendarWindow(
+    new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }),
+  )
   const pageUrl = absoluteUrl("/events/calendar/")
   const jsonLd = {
     "@context": "https://schema.org",
@@ -46,7 +54,12 @@ const Page = () => {
           { label: "イベントカレンダー" },
         ]}
       />
-      <CalendarView events={events} />
+      <CalendarView
+        events={events
+          .filter((a) => isInCalendarWindow(a.event!, calendarWindow))
+          .map(toCalendarEvent)}
+        window={calendarWindow}
+      />
       <AdsenseDisplayAd />
     </>
   )

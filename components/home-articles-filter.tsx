@@ -3,14 +3,14 @@
 import SensitiveImg from "components/sensitive-img"
 import { Fragment } from "react"
 import Link from "next/link"
-import type { Article } from "lib/articles"
+import type { ArticleSummary } from "lib/article-utils"
 import {
   formatDate,
   getArticleImage,
-  getLocalizedContent,
+  getLocalizedSummary,
   getTagById,
   getTagColorClass,
-} from "lib/articles"
+} from "lib/article-utils"
 import { useLang } from "./language-provider"
 import AdsenseFluidAd from "./adsense-fluid-ad"
 import AdsenseInArticleAd from "./adsense-in-article-ad"
@@ -18,7 +18,7 @@ import AdsenseInArticleAd from "./adsense-in-article-ad"
 const RECENT_TAG_WINDOW = 60
 const IN_LIST_AD_EVERY = 3
 
-export function HomeArticlesFilter({ articles }: { articles: Article[] }) {
+export function HomeArticlesFilter({ articles }: { articles: ArticleSummary[] }) {
   const { lang } = useLang()
   const recentArticles = articles.slice(0, RECENT_TAG_WINDOW)
   const tagCounts = recentArticles.reduce<Record<number, number>>(
@@ -58,7 +58,7 @@ export function HomeArticlesFilter({ articles }: { articles: Article[] }) {
 
       <ul className="article-list">
         {visibleArticles.map((article, index) => {
-          const localized = getLocalizedContent(article, lang)
+          const localized = getLocalizedSummary(article, lang)
           const image = getArticleImage(article)
           return (
             <Fragment key={article.id}>
