@@ -2,7 +2,8 @@
 
 import Link from "next/link"
 import { useState } from "react"
-import { searchSpots, type SearchableSpot } from "lib/spot-search"
+import { searchSpots } from "lib/spot-search"
+import { useSpotSearchIndex } from "./spot-search-index"
 
 const INITIAL_COUNT = 6
 
@@ -10,15 +11,10 @@ const INITIAL_COUNT = 6
  * Spots matching the site-search query, shown above the article results so
  * searching a shop or venue name ("UDX", "ラーメン") finds its page too.
  */
-export function SpotSearchResults({
-  spots,
-  query,
-}: {
-  spots: SearchableSpot[]
-  query: string
-}) {
+export function SpotSearchResults({ query }: { query: string }) {
   const [expandedFor, setExpandedFor] = useState("")
-  const results = searchSpots(spots, query)
+  const spots = useSpotSearchIndex(query !== "")
+  const results = spots ? searchSpots(spots, query) : []
   if (results.length === 0) return null
 
   const expanded = expandedFor === query

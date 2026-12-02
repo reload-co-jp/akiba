@@ -6,7 +6,8 @@ import Link from "next/link"
 import "leaflet/dist/leaflet.css"
 import type { DivIcon } from "leaflet"
 import { mapBounds } from "lib/venue-points"
-import { getCuisineLabel, hasDetailPage, type Spot } from "lib/spots"
+import type { Spot } from "lib/spots"
+import { getCuisineLabel, hasDetailPage } from "lib/spot-utils"
 
 const MapContainer = dynamic(
   () => import("react-leaflet").then((m) => m.MapContainer),

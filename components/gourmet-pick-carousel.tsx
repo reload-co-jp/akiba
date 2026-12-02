@@ -3,7 +3,7 @@
 import { useRef } from "react"
 import Link from "next/link"
 import type { Spot } from "lib/spots"
-import { GENERIC_DESCRIPTION } from "components/gourmet-spot-list"
+import { GENERIC_DESCRIPTION } from "lib/spot-utils"
 
 /** Horizontal scroll-snap carousel of featured shops (all have an image). */
 export const GourmetPickCarousel = ({ spots }: { spots: Spot[] }) => {

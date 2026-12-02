@@ -1,6 +1,5 @@
 import { Suspense } from "react"
 import { getAllArticles } from "lib/articles"
-import { getSearchableSpots } from "lib/spots"
 import { SearchResults } from "./search-results"
 
 export const metadata = {
@@ -20,7 +19,7 @@ const Page = () => {
         <h1 className="home-articles__title">記事・スポットを検索</h1>
       </div>
       <Suspense fallback={null}>
-        <SearchResults articles={articles} spots={getSearchableSpots()} />
+        <SearchResults articles={articles} />
       </Suspense>
     </section>
   )

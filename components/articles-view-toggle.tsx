@@ -16,18 +16,10 @@ import {
 import { useLang } from "./language-provider"
 import AdsenseFluidAd from "./adsense-fluid-ad"
 import { SpotSearchResults } from "./spot-search-results"
-import type { SearchableSpot } from "lib/spot-search"
 
 const ITEMS_PER_PAGE = 50
 
-export function ArticlesViewToggle({
-  articles,
-  spots = [],
-}: {
-  articles: Article[]
-  /** When given, a keyword search also lists matching spot pages. */
-  spots?: SearchableSpot[]
-}) {
+export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
   const searchParams = useSearchParams()
   const { lang } = useLang()
   const selectedTag = searchParams.get("tag")
@@ -102,7 +94,7 @@ export function ArticlesViewToggle({
           </Link>
         </div>
       )}
-      {q && <SpotSearchResults spots={spots} query={q} />}
+      {q && <SpotSearchResults query={q} />}
       <div className="articles-view-toggle">
         <button
           className={`articles-view-toggle__btn${view === "grid" ? " articles-view-toggle__btn--active" : ""}`}

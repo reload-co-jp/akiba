@@ -4,19 +4,15 @@ import SensitiveImg from "components/sensitive-img"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
 import { SpotSearchResults } from "components/spot-search-results"
-import { searchSpots, type SearchableSpot } from "lib/spot-search"
+import { searchSpots } from "lib/spot-search"
+import { useSpotSearchIndex } from "components/spot-search-index"
 import type { Article } from "lib/articles"
 import { formatDate, getArticleImage, getArticleTagNames, getTagById, getTagColorClass } from "lib/articles"
 
-export function SearchResults({
-  articles,
-  spots,
-}: {
-  articles: Article[]
-  spots: SearchableSpot[]
-}) {
+export function SearchResults({ articles }: { articles: Article[] }) {
   const searchParams = useSearchParams()
   const q = searchParams.get("q")?.trim() ?? ""
+  const spots = useSpotSearchIndex(q !== "")
 
   const results = q
     ? articles.filter(
@@ -35,8 +31,8 @@ export function SearchResults({
         </p>
       )}
       {!q && <p style={{ color: "#8a6f63" }}>キーワードを入力してください。</p>}
-      {q && <SpotSearchResults spots={spots} query={q} />}
-      {q && results.length === 0 && searchSpots(spots, q).length === 0 && (
+      {q && <SpotSearchResults query={q} />}
+      {q && spots && results.length === 0 && searchSpots(spots, q).length === 0 && (
         <p style={{ color: "#8a6f63" }}>該当する記事・スポットが見つかりませんでした。</p>
       )}
       <ul className="article-list">
