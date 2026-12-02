@@ -102,6 +102,7 @@ export const venuePoints: Record<string, VenuePoint> = {
   "SOUNDNOTE AKIHABARA": { lat: 35.7019, lng: 139.7783 },
   "秋葉原Galaxy": { lat: 35.702, lng: 139.7714 },
   "秋葉原MOGRA": { lat: 35.702, lng: 139.7749 },
+  "秋葉原ハンドレッドスクエア": { lat: 35.6983, lng: 139.7787 },
   "アキバCOギャラリー": { lat: 35.7017, lng: 139.7716 },
   "神田佐久間町 大洋ビル": { lat: 35.6968, lng: 139.7768 },
   "アニメイト秋葉原店": { lat: 35.6997, lng: 139.7714 },
