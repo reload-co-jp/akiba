@@ -1,6 +1,7 @@
 import spotsData from "../data/spots.json"
 import type { EditorComment } from "./editor-comment"
 import { unique } from "./format"
+import { normalizeQuery, type SearchableSpot } from "./spot-search"
 
 export type SpotCategory = "電気街・PCパーツ" | "アニメ・マンガ・同人" | "ゲーム・フィギュア" | "グルメ・カフェ" | "ショッピング" | "フィギュア・模型" | "イベント・ライブ"
 
@@ -435,3 +436,30 @@ export const getSpotForArticle = (article: {
     return names.some((name) => name.length >= 3 && text.includes(name))
   })
 }
+
+/** Detail-page spots in the shape the client-side site search uses. */
+const toSearchable = (spot: Spot): SearchableSpot => {
+  const cuisines = (spot.cuisine ?? []).map(getCuisineLabel)
+  const image = getSpotImage(spot)
+  return {
+    slug: spot.slug,
+    name: spot.name,
+    category: spot.category,
+    label: cuisines[0] ?? spot.category,
+    ...(spot.access ? { access: spot.access } : {}),
+    image: { src: image.src, alt: image.alt },
+    names: normalizeQuery([spot.name, ...(spot.aliases ?? [])].join("\n")),
+    text: normalizeQuery(
+      [
+        spot.category,
+        ...cuisines,
+        ...(spot.tags ?? []),
+        spot.address ?? "",
+        spot.description,
+      ].join("\n"),
+    ),
+  }
+}
+
+export const getSearchableSpots = (): SearchableSpot[] =>
+  getDetailPageSpots().map(toSearchable)

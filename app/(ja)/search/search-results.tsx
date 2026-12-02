@@ -3,10 +3,18 @@
 import SensitiveImg from "components/sensitive-img"
 import Link from "next/link"
 import { useSearchParams } from "next/navigation"
+import { SpotSearchResults } from "components/spot-search-results"
+import { searchSpots, type SearchableSpot } from "lib/spot-search"
 import type { Article } from "lib/articles"
 import { formatDate, getArticleImage, getArticleTagNames, getTagById, getTagColorClass } from "lib/articles"
 
-export function SearchResults({ articles }: { articles: Article[] }) {
+export function SearchResults({
+  articles,
+  spots,
+}: {
+  articles: Article[]
+  spots: SearchableSpot[]
+}) {
   const searchParams = useSearchParams()
   const q = searchParams.get("q")?.trim() ?? ""
 
@@ -23,12 +31,13 @@ export function SearchResults({ articles }: { articles: Article[] }) {
     <>
       {q && (
         <p className="article-filter-status">
-          「{q}」の検索結果: {results.length}件
+          「{q}」の検索結果: 記事{results.length}件
         </p>
       )}
       {!q && <p style={{ color: "#8a6f63" }}>キーワードを入力してください。</p>}
-      {q && results.length === 0 && (
-        <p style={{ color: "#8a6f63" }}>該当する記事が見つかりませんでした。</p>
+      {q && <SpotSearchResults spots={spots} query={q} />}
+      {q && results.length === 0 && searchSpots(spots, q).length === 0 && (
+        <p style={{ color: "#8a6f63" }}>該当する記事・スポットが見つかりませんでした。</p>
       )}
       <ul className="article-list">
         {results.map((article) => {

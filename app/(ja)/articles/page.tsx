@@ -1,6 +1,7 @@
 import { jsonLdScript } from "lib/json-ld"
 import { Suspense } from "react"
 import { getAllArticles } from "lib/articles"
+import { getSearchableSpots } from "lib/spots"
 import { ArticlesViewToggle } from "components/articles-view-toggle"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import { absoluteUrl } from "lib/site"
@@ -60,7 +61,7 @@ const Page = () => {
           </h1>
         </div>
         <Suspense fallback={null}>
-          <ArticlesViewToggle articles={articles} />
+          <ArticlesViewToggle articles={articles} spots={getSearchableSpots()} />
         </Suspense>
         <AdsenseFluidAd />
       </section>

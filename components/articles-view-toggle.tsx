@@ -15,10 +15,19 @@ import {
 } from "lib/articles"
 import { useLang } from "./language-provider"
 import AdsenseFluidAd from "./adsense-fluid-ad"
+import { SpotSearchResults } from "./spot-search-results"
+import type { SearchableSpot } from "lib/spot-search"
 
 const ITEMS_PER_PAGE = 50
 
-export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
+export function ArticlesViewToggle({
+  articles,
+  spots = [],
+}: {
+  articles: Article[]
+  /** When given, a keyword search also lists matching spot pages. */
+  spots?: SearchableSpot[]
+}) {
   const searchParams = useSearchParams()
   const { lang } = useLang()
   const selectedTag = searchParams.get("tag")
@@ -73,7 +82,7 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
               page: 1,
             })
           }}
-          aria-label="記事を検索"
+          aria-label="記事・スポットを検索"
         />
       </form>
       {(selectedTag || q) && (
@@ -81,7 +90,7 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
           {selectedTag && <span>「{selectedTag}」の記事</span>}
           {q && (
             <span>
-              「{q}」の検索結果: {visibleArticles.length}件
+              「{q}」の検索結果: 記事{visibleArticles.length}件
             </span>
           )}
           <Link
@@ -93,6 +102,7 @@ export function ArticlesViewToggle({ articles }: { articles: Article[] }) {
           </Link>
         </div>
       )}
+      {q && <SpotSearchResults spots={spots} query={q} />}
       <div className="articles-view-toggle">
         <button
           className={`articles-view-toggle__btn${view === "grid" ? " articles-view-toggle__btn--active" : ""}`}

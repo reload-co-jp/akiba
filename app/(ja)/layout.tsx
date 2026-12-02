@@ -187,8 +187,8 @@ const JaLayout = ({ children }: { children: React.ReactNode }) => {
                   type="search"
                   name="q"
                   className="site-header__search-input"
-                  placeholder="キーワードで検索（例：新店舗、イベント、ゲーム）"
-                  aria-label="記事を検索"
+                  placeholder="キーワードで検索（例：新店舗、ラーメン、UDX）"
+                  aria-label="記事・スポットを検索"
                 />
                 <button
                   type="submit"
