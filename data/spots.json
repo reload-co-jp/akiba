@@ -13824,23 +13824,36 @@
   },
   {
     "id": 551,
-    "name": "NOHGA",
+    "name": "PIZZERIA & BAR NOHGA",
     "slug": "osm-node-11961957231",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
+    "description": "ノーガホテル 秋葉原 東京のオールデイダイニング。「スパニッシュイタリアン」をテーマに、ピッツァを中心とした料理とバーを朝から夜まで楽しめる。朝食、ランチ、カフェ、ディナーの4つの時間帯で営業する。末広町駅から徒歩4分、秋葉原駅から徒歩6分。",
     "lat": 35.701066,
     "lng": 139.770563,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/11961957231",
     "cuisine": [
-      "pizza"
+      "pizza",
+      "italian"
     ],
     "address": "東京都千代田区外神田3-10-11",
     "addressSource": "gsi-reverse",
     "tags": [
+      "ピザ",
+      "イタリアン",
+      "モーニング",
+      "バー",
       "電気街"
-    ]
+    ],
+    "website": "https://nohgahotel.com/akihabara/restaurant/",
+    "access": "東京メトロ銀座線 末広町駅 徒歩4分 / JR秋葉原駅 徒歩6分",
+    "hours": "朝食 7:00〜10:00（L.O.9:30） / ランチ 11:30〜15:00 / カフェ 14:30〜17:00 / ディナー 17:30〜23:00（L.O.22:00、日・連休最終日は〜22:00）",
+    "aliases": [
+      "NOHGA",
+      "ピッツェリア＆バー ノーガ"
+    ],
+    "lastVerified": "2026-12-03"
   },
   {
     "id": 552,
