@@ -13,6 +13,7 @@ import {
 import { EventSection } from "components/event-section"
 import { LandingLinks } from "components/event-landing"
 import { getSpotByName } from "lib/spots"
+import { COLLAB_TAG_ID } from "lib/collab"
 import {
   formatDate,
   getAllTags,
@@ -44,6 +45,17 @@ const gourmetTagCuisine: Record<string, string> = {
   メイドカフェ: "maid_cafe",
   中華: "chinese",
   カレー: "curry",
+}
+
+/**
+ * 専用の特集ページがあるテーマタグ。「秋葉原 {テーマ}」検索は特集ページで受け、
+ * タグページは記事アーカイブとして差別化してカニバリを避ける。
+ */
+const themeLandings: Record<number, { href: string; label: string }> = {
+  [COLLAB_TAG_ID]: {
+    href: "/events/collab-cafe/",
+    label: "秋葉原で開催中・開催予定のコラボ一覧",
+  },
 }
 
 const today = () =>
@@ -99,14 +111,19 @@ export const generateMetadata = async ({ params }: Props) => {
   const spot = getSpotByName(tag.name)
   // イベント情報は /events/work/[id]/ に寄せ、タグページは記事一覧として差別化
   const work = getWorkInfo(tag)
-  const title = cuisine
+  const theme = themeLandings[tag.id]
+  const title = theme
+    ? `「${tag.name}」の記事・ニュース一覧（アーカイブ）｜秋葉原`
+    : cuisine
     ? `秋葉原の${tag.name}情報一覧｜新店舗・ニュース`
     : work
       ? `${tag.name}の秋葉原コラボ・ポップアップ・グッズ情報まとめ`
       : hasWorkLanding(tag.id)
       ? `「${tag.name}」の記事・ニュース一覧｜秋葉原`
       : `秋葉原の${tag.name}イベント一覧｜開催中・予定`
-  const description = cuisine
+  const description = theme
+    ? `秋葉原の「${tag.name}」に関する過去記事・ニュース${getArticlesByTagId(tag.id).length}件のアーカイブ。開催中・開催予定の情報は特集ページ「${theme.label}」で確認できます。`
+    : cuisine
     ? `秋葉原エリアの${tag.name}に関する最新ニュース・新店舗情報をまとめて紹介。実際に行けるお店一覧もあわせて確認できます。`
     : work
       ? `${tag.name}の秋葉原でのコラボカフェ、ポップアップストア、グッズ販売、展示などのニュース${work.articles.length}件を掲載。開催中${work.ongoing.length}件・開催予定${work.upcoming.length}件。最新：${work.latest.title.slice(0, 40)}`
@@ -179,6 +196,7 @@ const Page = async ({ params }: Props) => {
   const work = getWorkInfo(tag)
   const activeEvents = work ? [...work.ongoing, ...work.upcoming] : []
   const venueLinks = work ? getVenueLinksFor(work.events) : []
+  const theme = themeLandings[tag.id]
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
@@ -279,6 +297,14 @@ const Page = async ({ params }: Props) => {
               {formatDate(work.latest.publishedAt)}
             </time>
             更新）。
+          </p>
+        )}
+        {theme && (
+          <p className="gourmet-lead">
+            開催中・開催予定の情報は
+            <Link href={theme.href}>{theme.label}</Link>
+            をチェック。このページでは過去分を含む「{tag.name}」の記事
+            {articles.length}件を新しい順に掲載しています。
           </p>
         )}
         {cuisine && (

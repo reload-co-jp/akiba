@@ -72,7 +72,7 @@ export const buildLlmsTxt = (articles = getAllArticles()) => {
     `- Today's events: ${absoluteUrl("/events/today/")}`,
     `- Weekly events: ${absoluteUrl("/events/this-week/")}`,
     `- Pop-up stores: ${absoluteUrl("/events/popup/")}`,
-    `- Collaboration cafes: ${absoluteUrl("/events/collab-cafe/")}`,
+    `- Collaborations & collab cafes in Akihabara: ${absoluteUrl("/events/collab-cafe/")}`,
     `- Sightseeing spots: ${absoluteUrl("/spots/")}`,
     `- RSS: ${absoluteUrl("/rss.xml")}`,
     `- Atom: ${absoluteUrl("/atom.xml")}`,

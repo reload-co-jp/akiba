@@ -9,13 +9,10 @@ import { EventSection } from "components/event-section"
 import { EventCard } from "components/event-card"
 import { EventsMap } from "components/events-map"
 import { toArticleSummary } from "lib/article-utils"
-
-const COLLAB_CAFE_TAG_IDS = [81, 57, 131, 82]
-
-const COLLAB_TAG_ID = 80
+import { isCollab, isCollabCafe } from "lib/collab"
 
 const DESCRIPTION =
-  "秋葉原で開催中・開催予定のコラボカフェとアニメ・ゲームのコラボイベントを一覧で紹介。描き下ろしメニューや来店特典、会場・期間・終了したコラボカフェまで毎日更新でまとめています。"
+  "秋葉原で今やっているコラボを一覧で紹介。アニメ・ゲーム・VTuberのコラボカフェ、コラボPOP UPストア、ショップや飲食店とのコラボキャンペーンを開催中・開催予定にわけ、会場・期間・特典まで毎日更新でまとめています。"
 
 const todayJst = () =>
   new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" })
@@ -26,10 +23,19 @@ const monthLabel = (date: string) => {
 }
 
 export const generateMetadata = () => {
-  const title = `秋葉原のコラボカフェ・コラボイベント情報【${monthLabel(todayJst())}】開催中・予定まとめ`
+  const title = `秋葉原のコラボ情報【${monthLabel(todayJst())}】開催中のコラボカフェ・イベントまとめ`
   return {
     title,
     description: DESCRIPTION,
+    keywords: [
+      "秋葉原 コラボ",
+      "秋葉原 コラボカフェ",
+      "秋葉原 コラボ 今",
+      "秋葉原 コラボ 開催中",
+      "アキバ コラボ",
+      "秋葉原 コラボイベント",
+      "秋葉原 コラボ ポップアップ",
+    ],
     alternates: { canonical: "/events/collab-cafe/" },
     openGraph: {
       title,
@@ -40,7 +46,7 @@ export const generateMetadata = () => {
   }
 }
 
-const FAQ = [
+const STATIC_FAQ = [
   {
     q: "秋葉原でコラボカフェが多い場所はどこですか？",
     a: "アニメイト秋葉原ANNEXのコラボカフェスペースや、GiGOコラボカフェ秋葉原3号館、コラボカフェ本舗 秋葉原店などで定期的にアニメ・ゲームのコラボカフェが開催されています。キュアメイドカフェやめいどりーみん、あっとほぉーむカフェなどメイドカフェとのコラボも多いのが秋葉原の特徴です。",
@@ -51,7 +57,7 @@ const FAQ = [
   },
   {
     q: "コラボカフェ以外の秋葉原のコラボイベントも載っていますか？",
-    a: "はい。POP UPストアや飲食店・カラオケ・商業施設とのコラボなど、秋葉原で開催中・開催予定のコラボイベントも「その他のコラボイベント」としてまとめています。",
+    a: "はい。POP UPストアや飲食店・カラオケ・商業施設とのコラボなど、秋葉原で開催中・開催予定のコラボイベントも「コラボPOP UP・コラボイベント」としてまとめています。",
   },
 ]
 
@@ -59,7 +65,7 @@ const Page = () => {
   const today = todayJst()
 
   const allCollabCafe = getAllArticles().filter(
-    (a) => a.event && a.tagIds.some((tid) => COLLAB_CAFE_TAG_IDS.includes(tid))
+    (a) => a.event && isCollabCafe(a)
   )
 
   const ongoing = allCollabCafe
@@ -78,7 +84,7 @@ const Page = () => {
       (a) =>
         a.event &&
         a.event.endDate >= today &&
-        a.tagIds.includes(COLLAB_TAG_ID) &&
+        isCollab(a) &&
         !allCollabCafe.includes(a)
     )
     .sort((a, b) => a.event!.startDate.localeCompare(b.event!.startDate))
@@ -93,6 +99,22 @@ const Page = () => {
     .slice(0, 6)
 
   const pageUrl = absoluteUrl("/events/collab-cafe/")
+
+  const ongoingOther = otherCollab.filter((a) => a.event!.startDate <= today)
+  const ongoingAll = [...ongoing, ...ongoingOther]
+  const FAQ = [
+    {
+      q: "秋葉原で今やっているコラボは何がありますか？",
+      a:
+        ongoingAll.length > 0
+          ? `${today.replace(/-/g, "/")}時点で、${ongoingAll
+              .slice(0, 3)
+              .map((a) => `『${a.title}』`)
+              .join("、")}など${ongoingAll.length}件のコラボが秋葉原で開催中です（コラボカフェ${ongoing.length}件、その他のコラボイベント${ongoingOther.length}件）。`
+          : `${today.replace(/-/g, "/")}時点で開催中のコラボは掲載していません。開催予定のコラボは${upcoming.length}件です。`,
+    },
+    ...STATIC_FAQ,
+  ]
 
   const jsonLd = [
     {
@@ -197,7 +219,7 @@ const Page = () => {
           items={[
             { label: "ホーム", href: "/" },
             { label: "イベント", href: "/events/" },
-            { label: "コラボカフェ特集" },
+            { label: "秋葉原のコラボ情報" },
           ]}
         />
 
@@ -218,14 +240,14 @@ const Page = () => {
               margin: "0",
             }}
           >
-            秋葉原のコラボカフェ・コラボイベント情報【開催中・予定】
+            秋葉原のコラボ情報｜開催中・開催予定のコラボカフェ・コラボイベント
           </h1>
         </header>
 
         <p className="today-lead">
-          秋葉原ではアニメ・ゲーム・アイドルとのコラボカフェが常時複数開催されています。
-          描き下ろしメニュー・限定グッズ・来店特典など、推しキャラクターと過ごせる期間限定カフェを開催中・開催予定にわけてまとめました。
-          あわせてPOP UPストアや飲食店とのコラボなど、秋葉原のコラボイベントも掲載。{monthLabel(today)}の最新情報を毎日更新しています。
+          秋葉原では、アニメ・ゲーム・VTuberとのコラボカフェやコラボPOP UPストア、ショップ・飲食店とのコラボキャンペーンが常に開催されています。
+          {monthLabel(today)}現在、秋葉原で開催中のコラボは{ongoingAll.length}件（コラボカフェ{ongoing.length}件・その他のコラボ{ongoingOther.length}件）、開催予定のコラボカフェは{upcoming.length}件。
+          描き下ろしメニュー・限定グッズ・来店特典などの情報を毎日更新しています。
         </p>
 
         <EventSection
@@ -289,7 +311,7 @@ const Page = () => {
           <EventSection
             id="other-collab-heading"
             kicker="Collab Events"
-            title={`秋葉原のその他のコラボイベント（${otherCollab.length}件）`}
+            title={`秋葉原のコラボPOP UP・コラボイベント（${otherCollab.length}件）`}
           >
             <ul className="events-list events-list--grid">
               {otherCollab.map((a) => (
@@ -360,7 +382,7 @@ const Page = () => {
         <EventSection
           id="faq-heading"
           kicker="FAQ"
-          title="秋葉原のコラボカフェに関するよくある質問"
+          title="秋葉原のコラボに関するよくある質問"
         >
           <dl>
             {FAQ.map(({ q, a }) => (
@@ -398,6 +420,11 @@ const Page = () => {
             <li>
               <Link href="/events/popup/" className="today-related__link">
                 POPUPストア特集 →
+              </Link>
+            </li>
+            <li>
+              <Link href="/tags/80/" className="today-related__link">
+                コラボ関連の記事・ニュース一覧（過去のコラボも含む） →
               </Link>
             </li>
             <li>
