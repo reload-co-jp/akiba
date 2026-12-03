@@ -3520,29 +3520,6 @@
     "lastVerified": "2026-12-03"
   },
   {
-    "id": 115,
-    "name": "はなまるうどん",
-    "slug": "osm-node-1565011709",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのうどん店",
-    "lat": 35.696177,
-    "lng": 139.770913,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/1565011709",
-    "address": "東京都千代田区神田須田町一丁目7-1 ウィン神田高橋ビル",
-    "hours": "10:00〜22:30（毎日）",
-    "cuisine": [
-      "japanese",
-      "udon"
-    ],
-    "closed": "無休",
-    "website": "https://www.hanamaruudon.com/",
-    "tags": [
-      "電気街"
-    ]
-  },
-  {
     "id": 116,
     "name": "LA TESTADURA",
     "slug": "osm-node-1635279747",
@@ -4548,28 +4525,6 @@
       "プロント"
     ],
     "lastVerified": "2026-12-03"
-  },
-  {
-    "id": 158,
-    "name": "PRONTO",
-    "slug": "osm-node-2010539595",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのカフェ",
-    "lat": 35.700545,
-    "lng": 139.772563,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/2010539595",
-    "cuisine": [
-      "cafe"
-    ],
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDXビル2F",
-    "addressSource": "gsi-reverse",
-    "hours": "8:00〜23:00（L.O.22:00）",
-    "website": "https://shop.pronto.co.jp/detail/9503/",
-    "tags": [
-      "UDX"
-    ]
   },
   {
     "id": 159,
@@ -5611,36 +5566,6 @@
     "lastVerified": "2026-12-03"
   },
   {
-    "id": 202,
-    "name": "タリーズコーヒー",
-    "slug": "osm-node-3263334938",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのカフェ",
-    "lat": 35.700855,
-    "lng": 139.772506,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/3263334938",
-    "address": "東京都千代田区外神田四丁目14-1 秋葉原UDX1",
-    "hours": "月〜金 7:30〜23:00 / 土 8:00〜23:00 / 日 8:00〜22:00",
-    "website": "https://www.tullys.co.jp/",
-    "cuisine": [
-      "cafe"
-    ],
-    "closed": "無休",
-    "tags": [
-      "UDX"
-    ],
-    "image": {
-      "src": "/images/spots/osm-node-3263334938.jpg",
-      "alt": "タリーズコーヒーの外観",
-      "width": 613,
-      "height": 1024,
-      "sourceLabel": "Wikimedia Commons (CC BY 2.0)",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sotokanda_4_street_viewed_from_Tullys_Coffee_Akihabara_UDX_shop_(%E5%A4%96%E5%AF%92%E3%81%84%E3%81%86%E3%81%B2,_%E3%82%BF%E3%83%AA%E3%83%BC%E3%82%BA%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC_%E7%A7%8B%E8%91%89%E5%8E%9FUDX%E5%BA%97,_%E5%A4%96%E7%A5%9E%E7%94%B04)_(2011-06-07_19.00.43_by_yuiseki_aoba).jpg"
-    }
-  },
-  {
     "id": 203,
     "name": "Akiba ICHI",
     "slug": "osm-node-3345148204",
@@ -5687,33 +5612,6 @@
       "alt": "C&Cのカレーセット",
       "sourceLabel": "Retty 投稿写真",
       "sourceUrl": "https://ximg.retty.me/crop/s388x388/q80/das/-/retty/img_repo/2l/01/39294452.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "昭和通り"
-    ]
-  },
-  {
-    "id": 205,
-    "name": "テング酒場",
-    "slug": "osm-node-3364718755",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの居酒屋",
-    "lat": 35.698339,
-    "lng": 139.775131,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/3364718755",
-    "cuisine": [
-      "izakaya"
-    ],
-    "address": "東京都千代田区神田佐久間町一丁目",
-    "addressSource": "gsi-reverse",
-    "image": {
-      "src": "/images/spots/tengu-sakaba-kandasakumacho.jpg",
-      "alt": "テング酒場の焼き鳥盛り合わせ",
-      "sourceLabel": "ホットペッパーグルメ 掲載写真",
-      "sourceUrl": "https://imgfp.hotp.jp/doc/brand_store/images/89/gstr00389_main_360.jpg",
       "copyrightRisk": true
     },
     "tags": [
@@ -11745,28 +11643,6 @@
     ]
   },
   {
-    "id": 455,
-    "name": "餃子の王将 Express",
-    "slug": "osm-node-9372022533",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの中華料理店",
-    "lat": 35.698502,
-    "lng": 139.772197,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/9372022533",
-    "cuisine": [
-      "chinese",
-      "gyoza"
-    ],
-    "address": "東京都千代田区外神田1-17-6 アトレ秋葉原1店1F",
-    "addressSource": "gsi-reverse",
-    "hours": "10:00〜21:30（L.O.21:00）",
-    "tags": [
-      "電気街"
-    ]
-  },
-  {
     "id": 456,
     "name": "丸亀製麺",
     "slug": "osm-node-9418883314",
@@ -13509,27 +13385,6 @@
     "closed": "不定休（秋葉原UDXに準ずる）",
     "tags": [
       "UDX"
-    ]
-  },
-  {
-    "id": 524,
-    "name": "スターバックス",
-    "slug": "osm-node-11411659358",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのカフェ",
-    "lat": 35.6977,
-    "lng": 139.772627,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11411659358",
-    "cuisine": [
-      "cafe"
-    ],
-    "address": "東京都千代田区外神田1-17-6 アトレ秋葉原1",
-    "addressSource": "gsi-reverse",
-    "hours": "7:00〜22:30",
-    "tags": [
-      "電気街"
     ]
   },
   {
