@@ -3438,52 +3438,6 @@
     ]
   },
   {
-    "id": 112,
-    "name": "NIJYU-MARU",
-    "slug": "osm-node-1048849850",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの和食店",
-    "lat": 35.697295,
-    "lng": 139.771468,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/1048849850",
-    "cuisine": [
-      "japanese"
-    ],
-    "address": "東京都千代田区外神田1-16-1 トゥモロービル6F",
-    "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 電気街口 徒歩2分",
-    "hours": "15:00〜翌0:00",
-    "website": "https://nijyumaru-akihabara.owst.jp/",
-    "tags": [
-      "パーツ街・ジャンク街"
-    ]
-  },
-  {
-    "id": 113,
-    "name": "甘太郎",
-    "slug": "osm-node-1048849889",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの和食店",
-    "lat": 35.697238,
-    "lng": 139.771473,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/1048849889",
-    "cuisine": [
-      "japanese"
-    ],
-    "address": "東京都千代田区外神田1-16-1 トゥモロービル7F",
-    "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 電気街口（南側） 徒歩2分",
-    "hours": "月〜木 16:00〜24:00 / 金 16:00〜翌5:00 / 土 15:00〜翌5:00 / 日・祝 15:00〜24:00",
-    "website": "https://map.reins.co.jp/amataro",
-    "tags": [
-      "パーツ街・ジャンク街"
-    ]
-  },
-  {
     "id": 114,
     "name": "北の味紀行と地酒 北海道 秋葉原店",
     "slug": "osm-node-1048849902",
@@ -3696,29 +3650,6 @@
       "ベックスコーヒーショップ"
     ],
     "lastVerified": "2026-12-03"
-  },
-  {
-    "id": 124,
-    "name": "土間土間",
-    "slug": "osm-node-1914973970",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの和食店",
-    "lat": 35.697987,
-    "lng": 139.77242,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/1914973970",
-    "hours": "16:00〜翌16:30",
-    "cuisine": [
-      "japanese"
-    ],
-    "address": "東京都千代田区外神田1-15-9 AKビルディング7F",
-    "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 電気街口 徒歩1分",
-    "website": "https://domadoma-taiyouent.com/akihabara/",
-    "tags": [
-      "電気街"
-    ]
   },
   {
     "id": 125,
@@ -5735,86 +5666,6 @@
       "牛角"
     ],
     "lastVerified": "2026-10-16"
-  },
-  {
-    "id": 210,
-    "name": "白木屋",
-    "slug": "osm-node-3364718768",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの居酒屋",
-    "lat": 35.698394,
-    "lng": 139.775131,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/3364718768",
-    "cuisine": [
-      "izakaya"
-    ],
-    "address": "東京都千代田区神田佐久間町1-24 GATO秋葉原ビル6F",
-    "addressSource": "gsi-reverse",
-    "hours": "17:00〜翌5:00",
-    "closed": "無休",
-    "tags": [
-      "昭和通り"
-    ]
-  },
-  {
-    "id": 211,
-    "name": "笑笑",
-    "slug": "osm-node-3364718769",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの居酒屋",
-    "lat": 35.698371,
-    "lng": 139.775076,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/3364718769",
-    "cuisine": [
-      "izakaya"
-    ],
-    "address": "東京都千代田区神田佐久間町1-24",
-    "addressSource": "gsi-reverse",
-    "hours": "17:00〜翌3:00",
-    "closed": "無休",
-    "image": {
-      "src": "/images/spots/warawara-kandasakumacho.jpg",
-      "alt": "笑笑の店内",
-      "sourceLabel": "ホットペッパーグルメ 掲載写真",
-      "sourceUrl": "https://imgfp.hotp.jp/IMGH/16/27/P045401627/P045401627_69.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "昭和通り"
-    ]
-  },
-  {
-    "id": 212,
-    "name": "金の蔵",
-    "slug": "osm-node-3364718770",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの居酒屋",
-    "lat": 35.69837,
-    "lng": 139.775128,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/3364718770",
-    "cuisine": [
-      "izakaya"
-    ],
-    "address": "東京都千代田区神田佐久間町1-24 ガトー秋葉原ビル2F",
-    "addressSource": "gsi-reverse",
-    "hours": "16:00〜23:30（L.O.22:45、ドリンクL.O.23:00）/ 金・祝前日17:00〜翌5:00",
-    "closed": "無休",
-    "image": {
-      "src": "/images/spots/kinnokura-kandasakumacho.jpg",
-      "alt": "金の蔵の串焼き定食",
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/125238/150x150_square_125238371.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "昭和通り"
-    ]
   },
   {
     "id": 213,
@@ -8084,36 +7935,6 @@
     "tags": [
       "電気街"
     ]
-  },
-  {
-    "id": 302,
-    "name": "焼肉トラジ 秋葉原店",
-    "slug": "osm-node-5057770997",
-    "category": "グルメ・カフェ",
-    "description": "生タン塩で知られる焼肉チェーン「トラジ」の秋葉原店。アキバ・トリム5階にあり、つくばエクスプレス秋葉原駅に直結。ランチ営業もあり、和の落ち着いた雰囲気の店内で会食にも使いやすい。",
-    "lat": 35.697964,
-    "lng": 139.773769,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/5057770997",
-    "cuisine": [
-      "yakiniku"
-    ],
-    "address": "東京都千代田区神田佐久間町1-6-5 アキバ・トリム5F",
-    "addressSource": "gsi-reverse",
-    "access": "JR秋葉原駅 徒歩1分 / 東京メトロ秋葉原駅A1出口 徒歩1分 / TX秋葉原駅 直結",
-    "hours": "ランチ11:00〜15:00（L.O.14:30）/ 平日ディナー17:00〜23:00（L.O.22:30）/ 土日祝15:00〜23:00（L.O.22:30）",
-    "closed": "施設に準じる",
-    "tags": [
-      "焼肉",
-      "牛たん",
-      "ランチ",
-      "昭和通り"
-    ],
-    "aliases": [
-      "トラジ"
-    ],
-    "lastVerified": "2026-10-16"
   },
   {
     "id": 303,
@@ -19348,35 +19169,6 @@
     ]
   },
   {
-    "id": 755,
-    "name": "とんとん亭",
-    "slug": "tontontei-kandasakumacho",
-    "category": "グルメ・カフェ",
-    "description": "昼は定食・弁当、夜は大衆酒場として利用できる秋葉原の老舗的な店舗。日本酒・焼酎・ワインなども扱う。",
-    "address": "東京都千代田区神田佐久間町3-21 横島ビル1F",
-    "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月〜金 11:00〜14:30、17:00〜22:30 / 土 11:00〜13:30",
-    "closed": "日祝定休",
-    "cuisine": [
-      "izakaya"
-    ],
-    "lat": 35.697689,
-    "lng": 139.778488,
-    "image": {
-      "src": "/images/spots/tontontei-kandasakumacho.jpg",
-      "alt": "とんとん亭の店舗写真",
-      "width": 640,
-      "height": 480,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/376708/640x640_rect_4975b60833f0e8e1a5cae57ab40d9c84.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "昭和通り"
-    ]
-  },
-  {
     "id": 756,
     "name": "とり善",
     "slug": "torizen-kandaizumicho",
@@ -19407,26 +19199,6 @@
     ]
   },
   {
-    "id": 757,
-    "name": "トプカ 神田本店",
-    "slug": "topka-kanda-honten",
-    "category": "グルメ・カフェ",
-    "description": "神田・淡路町エリアで長く営業するカレー専門店。インドカレーや欧風カレーに加えて、居酒屋としても掲載されている。",
-    "address": "東京都千代田区神田須田町1-11 竹内ビル1F",
-    "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月〜金 11:00〜15:30、17:30〜22:30 / 土日祝 11:30〜18:00",
-    "cuisine": [
-      "curry",
-      "izakaya"
-    ],
-    "lat": 35.696434,
-    "lng": 139.76918,
-    "tags": [
-      "電気街"
-    ]
-  },
-  {
     "id": 758,
     "name": "居酒屋 古田土",
     "slug": "izakaya-kodota-kanda-suda",
@@ -19442,36 +19214,6 @@
     "lng": 139.769836,
     "tags": [
       "電気街"
-    ]
-  },
-  {
-    "id": 759,
-    "name": "GOEMON",
-    "slug": "goemon-kandasakumacho",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原駅から徒歩2分の居酒屋。洋食や海鮮料理など幅広い料理を提供し、80席を備える店舗。",
-    "address": "東京都千代田区神田佐久間町2-20 翔和秋葉原ビルB1F",
-    "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月〜木 16:00〜24:00 / 金土日祝・祝前日 12:00〜翌4:00",
-    "cuisine": [
-      "izakaya",
-      "seafood",
-      "western"
-    ],
-    "lat": 35.698647,
-    "lng": 139.776443,
-    "image": {
-      "src": "/images/spots/goemon-kandasakumacho.jpg",
-      "alt": "GOEMONの店舗写真",
-      "width": 640,
-      "height": 640,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/125897/640x640_rect_125897259.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "昭和通り"
     ]
   },
   {
