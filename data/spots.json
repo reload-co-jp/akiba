@@ -17614,12 +17614,12 @@
     "name": "新時代 秋葉原電気街口店",
     "slug": "shinjidai-akihabara-denkigai",
     "category": "グルメ・カフェ",
-    "description": "「伝串」を看板とする大衆居酒屋。秋葉原駅電気街口の目の前にあり、低価格の焼き鳥やドリンクを楽しめる。",
+    "description": "揚げ皮串発祥をうたう大衆居酒屋チェーン「新時代」の秋葉原電気街口店。秋葉原駅電気街口の目の前にあり、名物の伝串や伝串ピラミッド、人気の「どる焼き」「プリンセス焼き」を手頃な価格で出す。110席で全席禁煙、喫煙室あり。昼11時から、金土と祝前日は朝5時まで営業する。",
     "address": "東京都千代田区外神田1-16-10",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "11:00〜翌2:00",
+    "lastVerified": "2026-12-03",
+    "hours": "月〜木・日祝 11:00〜翌2:00 / 金・土・祝前日 11:00〜翌5:00",
     "website": "https://shinjidai-akihabaradenkigai.owst.jp/",
     "cuisine": [
       "yakitori",
@@ -17635,8 +17635,15 @@
     "lat": 35.6974,
     "lng": 139.7726,
     "tags": [
+      "焼き鳥",
+      "大衆酒場",
+      "深夜営業",
+      "チェーン",
+      "昼飲み",
       "電気街"
-    ]
+    ],
+    "access": "JR秋葉原駅 電気街口 目の前",
+    "closed": "無休"
   },
   {
     "id": 707,
@@ -18038,11 +18045,11 @@
     "name": "BEEF KITCHEN STAND 秋葉原電気街口店",
     "slug": "beef-kitchen-stand-akihabara-denkigai",
     "category": "グルメ・カフェ",
-    "description": "ビフテキやハンバーグ、煮込みなどの肉料理をリーズナブルに楽しめる肉バル。末広町駅から徒歩1分、秋葉原駅からも徒歩圏内。",
+    "description": "ビフテキやハンバーグ、ポークステーキなど肉料理を手頃に楽しめる肉酒場。末広町駅1番出口から徒歩約3分、アパホテル秋葉原末広町駅前の1階にある。名物のビフテキは50g単位で注文できる。42席で全席禁煙。2時間飲み放題付きコースや食べ飲み放題コースがあり、土日祝は昼から営業する。",
     "address": "東京都千代田区外神田3-15-7 アパホテル秋葉原末広町駅前",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-03",
     "hours": "月〜金・祝前日・祝後日 16:00〜24:00 / 土日祝 12:00〜24:00",
     "website": "https://beef-kitchen-stand-akihabaraeki-denkigaiguchi.com/",
     "cuisine": [
@@ -18061,8 +18068,14 @@
       "copyrightRisk": true
     },
     "tags": [
+      "肉料理",
+      "ステーキ",
+      "飲み放題",
+      "食べ放題",
       "電気街"
-    ]
+    ],
+    "access": "東京メトロ銀座線 末広町駅1番出口 徒歩3分 / JR秋葉原駅 電気街口 徒歩9分",
+    "closed": "無休"
   },
   {
     "id": 723,
@@ -18101,11 +18114,11 @@
     "name": "24時間 餃子酒場 秋葉原2号店",
     "slug": "gyoza-sakaba-akihabara-2",
     "category": "グルメ・カフェ",
-    "description": "焼き餃子を中心とした中華料理と酒を楽しめる24時間営業の居酒屋。大人数にも対応できる85席の店舗。",
+    "description": "手作り餃子を中心にした24時間営業の中華酒場の2号店。日比谷線秋葉原駅1番出口から徒歩1分、秋葉原再開発ビルの1階にある。焼き餃子の盛り合わせや麻婆豆腐を安く出し、2時間・3時間の食べ飲み放題コースもある。最大85名の宴会や貸切に対応し、店内に喫煙室がある。",
     "address": "東京都千代田区神田佐久間町2-22 秋葉原再開発ビル1F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-03",
     "hours": "24時間営業",
     "website": "https://gyouzasakaba-akihabara2.com/",
     "cuisine": [
@@ -18125,8 +18138,15 @@
       "copyrightRisk": true
     },
     "tags": [
+      "餃子",
+      "食べ放題",
+      "飲み放題",
+      "深夜営業",
+      "宴会",
       "昭和通り"
-    ]
+    ],
+    "access": "東京メトロ日比谷線 秋葉原駅1番出口 徒歩1分 / JR秋葉原駅 昭和通り口 徒歩5分",
+    "closed": "無休"
   },
   {
     "id": 725,
@@ -18154,11 +18174,11 @@
     "name": "24時間 餃子酒場 秋葉原店",
     "slug": "gyoza-sakaba-akihabara",
     "category": "グルメ・カフェ",
-    "description": "手作り餃子を中心とした中華料理を提供する24時間営業の居酒屋。餃子の食べ放題・飲み放題にも対応。",
+    "description": "手作り餃子と本格四川麻婆豆腐が看板の24時間営業の中華酒場。秋葉原駅から徒歩約1分、ファーストビル2階にある。オーダー式の食べ飲み放題や飲み放題だけの利用もでき、生ビールや餃子とハイボールのセットも安い。テーブル89席と掘りごたつ60席の計149席で、掘りごたつ席は貸切もできる。",
     "address": "東京都千代田区神田松永町1 ファーストビル2F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-03",
     "hours": "24時間営業",
     "website": "https://gyozasakaba-akihabara.owst.jp/",
     "cuisine": [
@@ -18177,8 +18197,14 @@
     "lng": 139.7752,
     "tags": [
       "飲み放題",
+      "餃子",
+      "食べ放題",
+      "深夜営業",
+      "宴会",
       "岩本町"
-    ]
+    ],
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "closed": "無休"
   },
   {
     "id": 727,
@@ -18217,13 +18243,13 @@
     "name": "神田 つけ蕎麦 わびすけ",
     "slug": "wabisuke-kanda",
     "category": "グルメ・カフェ",
-    "description": "丸鶏と野菜を煮出した特製スープを使ったつけ蕎麦が特徴。夜は厳選した日本酒も楽しめる蕎麦居酒屋として利用できる。",
+    "description": "1995年に新宿で創業し、2010年に神田へ移ったつけ蕎麦の店。丸鶏と野菜を煮出したスープに蕎麦をつける「鶏玉つけ蕎麦」が看板で、昼は大盛り330gでも手頃な価格。夜は名物の手羽先唐揚げなどの一品と日本酒も楽しめる。JR神田駅東口から徒歩5分。",
     "address": "東京都千代田区鍛冶町2-10-4 神田奥野ビル1F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月〜金 11:00〜15:00、17:00〜23:00（L.O.22:00）/ 土 11:00〜15:00",
-    "closed": "日祝定休",
+    "lastVerified": "2026-12-03",
+    "hours": "11:00〜15:00、17:00〜23:00",
+    "closed": "日曜・祝日（土曜夜は不定休）",
     "website": "https://kandawabisuke.com/",
     "cuisine": [
       "soba",
@@ -18239,7 +18265,13 @@
       "sourceLabel": "食べログ 投稿写真",
       "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/73651/640x640_rect_73651899.jpg",
       "copyrightRisk": true
-    }
+    },
+    "access": "JR神田駅 東口 徒歩5分 / JR秋葉原駅 電気街口 徒歩9分",
+    "tags": [
+      "つけ蕎麦",
+      "ランチ",
+      "日本酒"
+    ]
   },
   {
     "id": 729,
@@ -18277,13 +18309,13 @@
     "name": "駿河屋賀兵衛 秋葉原ちゃばら店",
     "slug": "surugaya-kahei-akihabara-chabara",
     "category": "グルメ・カフェ",
-    "description": "全国各地の塩辛や海鮮珍味、日本酒を楽しめる海鮮・日本酒バー。秋葉原駅電気街口から徒歩1分のCHABARA内にある。",
+    "description": "全国の塩辛や海鮮珍味の専門店「駿河屋賀兵衛」の秋葉原店。JR高架下の商業施設CHABARA（ちゃばら）の中にあり、秋葉原駅電気街口から徒歩1分。塩辛や珍味を買えるほか、日本酒と合わせて味わうこともできる。",
     "address": "東京都千代田区神田練塀町8-2 CHABARA内",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月・金・土・日 11:00〜21:00 / 木 11:00〜16:00",
-    "closed": "火水定休",
+    "lastVerified": "2026-12-03",
+    "hours": "11:00〜21:30",
+    "closed": "火曜・水曜・木曜",
     "website": "https://surugayakahei.com/user_data/akihabara_chabara",
     "cuisine": [
       "seafood",
@@ -18301,8 +18333,12 @@
       "copyrightRisk": true
     },
     "tags": [
+      "塩辛",
+      "日本酒",
+      "持ち帰り",
       "岩本町"
-    ]
+    ],
+    "access": "JR秋葉原駅 電気街口 徒歩1分"
   },
   {
     "id": 731,
