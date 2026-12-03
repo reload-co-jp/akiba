@@ -25,7 +25,7 @@ import { toArticleSummary } from "lib/article-utils"
 const CATEGORY_GROUPS: Array<{ id: string; name: string; tagIds: number[] }> = [
   { id: "anime", name: "Anime & Manga", tagIds: [47, 49, 78, 79, 203] },
   { id: "game", name: "Games & Cards", tagIds: [74, 75, 100, 104] },
-  { id: "collab-cafe", name: "Collab Cafe", tagIds: [81, 57, 131, 82] },
+  { id: "collab-cafe", name: "Collabs & Collab Cafes", tagIds: [80, 57, 131, 263] },
   {
     id: "popup",
     name: "Popup & Limited Shops",

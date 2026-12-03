@@ -14,8 +14,8 @@ import { EventSection } from "components/event-section"
 import { EventCard } from "components/event-card"
 import { EventsMap } from "components/events-map"
 import { toArticleSummary } from "lib/article-utils"
+import { isCollabCafe } from "lib/collab"
 
-const COLLAB_CAFE_TAG_IDS = [81, 57, 131, 82]
 
 const EN_LABELS = { venue: "Venue", dates: "Dates", price: "Price" }
 
@@ -52,7 +52,7 @@ const Page = () => {
     (a) =>
       a.event &&
       a.en &&
-      a.tagIds.some((tid) => COLLAB_CAFE_TAG_IDS.includes(tid))
+      isCollabCafe(a)
   )
 
   const ongoing = allCollabCafe.filter(

@@ -244,7 +244,7 @@ const Page = () => {
             </li>
             <li>
               <Link href="/events/collab-cafe/" className="today-related__link">
-                コラボカフェ特集 →
+                秋葉原のコラボ・コラボカフェ特集 →
               </Link>
             </li>
             <li>

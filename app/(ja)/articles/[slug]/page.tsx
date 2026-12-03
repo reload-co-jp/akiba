@@ -34,6 +34,7 @@ import { getSpotForArticle } from "lib/spots"
 import { hasVenueLanding, hasWorkLanding } from "lib/event-landings"
 import { absoluteUrl } from "lib/site"
 import { getVenuePoint } from "lib/venue-points"
+import { isCollab } from "lib/collab"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -609,6 +610,17 @@ const Page = async ({ params }: Props) => {
               <Link href="/events/popup/" style={{ color: "#3f5851" }}>
                 → POPUPストア特集を見る
               </Link>
+              {isCollab(article) && (
+                <>
+                  {" ／ "}
+                  <Link
+                    href="/events/collab-cafe/"
+                    style={{ color: "#3f5851" }}
+                  >
+                    → 秋葉原で開催中のコラボ一覧を見る
+                  </Link>
+                </>
+              )}
             </p>
           </div>
         )}

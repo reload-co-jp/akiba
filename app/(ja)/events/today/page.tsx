@@ -22,7 +22,7 @@ import { toArticleSummary } from "lib/article-utils"
 const CATEGORY_GROUPS: Array<{ id: string; name: string; tagIds: number[] }> = [
   { id: "anime", name: "アニメ・漫画", tagIds: [47, 49, 78, 79, 203] },
   { id: "game", name: "ゲーム・トレカ", tagIds: [74, 75, 100, 104] },
-  { id: "collab-cafe", name: "コラボカフェ", tagIds: [81, 57, 131, 82] },
+  { id: "collab-cafe", name: "コラボ・コラボカフェ", tagIds: [80, 57, 131, 263] },
   {
     id: "popup",
     name: "ポップアップ・限定ショップ",
@@ -536,7 +536,7 @@ const Page = () => {
             </li>
             <li>
               <Link href="/events/collab-cafe/" className="today-related__link">
-                コラボカフェ特集 →
+                秋葉原のコラボ・コラボカフェ特集 →
               </Link>
             </li>
             <li>

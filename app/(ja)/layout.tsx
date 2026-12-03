@@ -243,7 +243,7 @@ const JaLayout = ({ children }: { children: React.ReactNode }) => {
                 今週末のイベント
               </Link>
               <Link href="/events/collab-cafe/" className="site-sidebar__link">
-                コラボカフェ
+                秋葉原のコラボ・コラボカフェ
               </Link>
               <Link href="/events/popup/" className="site-sidebar__link">
                 POPUPストア
@@ -329,7 +329,7 @@ const JaLayout = ({ children }: { children: React.ReactNode }) => {
                     {" / "}
                     <Link href="/events/popup/">POPUPストア</Link>
                     {" / "}
-                    <Link href="/events/collab-cafe/">コラボカフェ</Link>
+                    <Link href="/events/collab-cafe/">コラボ・コラボカフェ</Link>
                     {" / "}
                     <Link href="/articles/month/">月別</Link>
                     {" / "}
