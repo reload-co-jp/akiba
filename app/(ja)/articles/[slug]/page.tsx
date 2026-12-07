@@ -102,10 +102,14 @@ const Page = async ({ params }: Props) => {
   if (!article) notFound()
 
   const contentHtml = await marked(article.content)
-  // 本文は必ず ## 始まり。2つ目の見出し直前に記事内広告を挟む
-  const splitAt = contentHtml.indexOf("<h2", 1)
-  const contentHead = splitAt > 0 ? contentHtml.slice(0, splitAt) : contentHtml
-  const contentTail = splitAt > 0 ? contentHtml.slice(splitAt) : ""
+  // 本文は必ず ## 始まり。2・4・6つ目の見出し直前に記事内広告を挟む
+  const sections = contentHtml.split(/(?=<h2)/)
+  const contentChunks: string[] = []
+  sections.forEach((section, i) => {
+    if (i === 0 || (i % 2 === 1 && contentChunks.length < 4))
+      contentChunks.push(section)
+    else contentChunks[contentChunks.length - 1] += section
+  })
   const relatedArticles = getRelatedArticles(article, "ja")
 
   const author = article.authorId ? getAuthorById(article.authorId) : undefined
@@ -120,12 +124,10 @@ const Page = async ({ params }: Props) => {
           },
         ]
       : []),
-    ...article.tagIds
-      .filter(hasWorkLanding)
-      .map((tid) => ({
-        href: `/events/work/${tid}/`,
-        label: `${getTagById(tid)!.name}のイベント`,
-      })),
+    ...article.tagIds.filter(hasWorkLanding).map((tid) => ({
+      href: `/events/work/${tid}/`,
+      label: `${getTagById(tid)!.name}のイベント`,
+    })),
   ]
   const spotPoint =
     relatedSpot?.lat && relatedSpot.lng
@@ -625,24 +627,22 @@ const Page = async ({ params }: Props) => {
           </div>
         )}
 
-        <div
-          className="article-content"
-          dangerouslySetInnerHTML={{ __html: contentHead }}
-        />
-        {contentTail && (
-          <>
-            <aside
-              aria-label="広告"
-              style={{ maxWidth: "480px", margin: "1.5rem auto" }}
-            >
-              <AdsenseInArticleAd />
-            </aside>
+        {contentChunks.map((chunk, i) => (
+          <Fragment key={i}>
+            {i > 0 && (
+              <aside
+                aria-label="広告"
+                style={{ maxWidth: "480px", margin: "1.5rem auto" }}
+              >
+                <AdsenseInArticleAd />
+              </aside>
+            )}
             <div
               className="article-content"
-              dangerouslySetInnerHTML={{ __html: contentTail }}
+              dangerouslySetInnerHTML={{ __html: chunk }}
             />
-          </>
-        )}
+          </Fragment>
+        ))}
 
         {article.editorComment && (
           <EditorCommentBlock comment={article.editorComment} />
