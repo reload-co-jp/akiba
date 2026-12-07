@@ -22327,5 +22327,73 @@
       "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/671",
       "copyrightRisk": true
     }
+  },
+  {
+    "id": 862,
+    "name": "中華そば 糸",
+    "slug": "chuka-soba-ito",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原駅昭和通り口から徒歩5分ほど、神田松永町の内尾松永ビル1Fにあるラーメン店。2021年2月開業。あっさりした塩味の「白糸中華そば」と、濃口醤油を利かせた「黒糸中華そば」の2種類が看板で、“体にやさしいラーメン”をコンセプトにしている。カウンター8席。",
+    "address": "東京都千代田区神田松永町16 内尾松永ビル1F",
+    "access": "JR秋葉原駅 昭和通り口から徒歩5分",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "hours": "月〜金 11:00〜23:00 / 土日祝 11:00〜20:00",
+    "closed": "無休",
+    "cuisine": [
+      "ramen"
+    ],
+    "tags": [
+      "ラーメン",
+      "塩ラーメン",
+      "中華そば",
+      "岩本町"
+    ],
+    "aliases": [
+      "中華そば糸"
+    ],
+    "lat": 35.699863,
+    "lng": 139.775238,
+    "en": {
+      "name": "Chuka Soba Ito",
+      "description": "A small ramen shop in Kanda-Matsunagacho, about a five-minute walk from the Showa-dori exit of Akihabara Station. Opened in February 2021, it focuses on two bowls: the light salt-based \"Shiroito\" chuka soba and the darker soy-sauce \"Kuroito\". Counter seating for eight.",
+      "access": "5-minute walk from the Showa-dori exit of JR Akihabara Station",
+      "hours": "Mon–Fri 11:00–23:00 / Sat, Sun & holidays 11:00–20:00",
+      "closed": "Open daily"
+    }
+  },
+  {
+    "id": 863,
+    "name": "舎鈴 秋葉原末広町店",
+    "slug": "sharin-akihabara-suehirocho",
+    "category": "グルメ・カフェ",
+    "description": "人気つけ麺店「六厘舎」の姉妹ブランド「舎鈴」の秋葉原店。2025年10月末、末広町駅近くに開店したつけ麺専門店で、濃厚な豚骨魚介のつけ汁と太麺のつけ麺を出す。",
+    "address": "東京都千代田区外神田6-16-11 千住ビル10 1F",
+    "access": "東京メトロ銀座線 末広町駅から徒歩すぐ",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "cuisine": [
+      "ramen"
+    ],
+    "tags": [
+      "ラーメン",
+      "つけ麺",
+      "豚骨魚介",
+      "チェーン",
+      "末広町"
+    ],
+    "aliases": [
+      "舎鈴 秋葉原",
+      "舎鈴 末広町"
+    ],
+    "lat": 35.704601,
+    "lng": 139.771637,
+    "en": {
+      "name": "Sharin Akihabara Suehirocho",
+      "description": "The Akihabara branch of Sharin, a sister brand of the popular tsukemen shop Rokurinsha. Opened at the end of October 2025 near Suehirocho Station, it serves thick noodles with a rich pork-and-seafood dipping broth.",
+      "access": "A short walk from Suehirocho Station (Tokyo Metro Ginza Line)"
+    }
   }
 ]
