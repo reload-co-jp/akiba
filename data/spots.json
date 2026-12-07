@@ -21639,7 +21639,16 @@
     "id": 844,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/don-quijote-akihabara.jpg",
+      "alt": "ドン・キホーテ秋葉原店の外観",
+      "width": 1280,
+      "height": 444,
+      "sourceLabel": "千代田区観光協会 Visit Chiyoda",
+      "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/810",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "シルクハット秋葉原",
@@ -21674,7 +21683,16 @@
     "id": 845,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/silkhat-akihabara.jpg",
+      "alt": "シルクハット秋葉原の外観",
+      "width": 1280,
+      "height": 792,
+      "sourceLabel": "シルクハット公式サイト",
+      "sourceUrl": "https://am.silkhat-entertainment.co.jp/shop/akihabara/",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "ニコライ堂（東京復活大聖堂）",
@@ -21832,7 +21850,16 @@
     "id": 849,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/hey-akihabara.jpg",
+      "alt": "中央通りに面したHeyの店頭",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "タイトー公式サイト",
+      "sourceUrl": "https://www.taito.co.jp/store/00001703",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "タイトーステーション 秋葉原店",
@@ -21867,7 +21894,16 @@
     "id": 850,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/taito-station-akihabara.jpg",
+      "alt": "タイトーステーション 秋葉原店の店頭",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "タイトー公式サイト",
+      "sourceUrl": "https://www.taito.co.jp/store/00001802",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "e☆イヤホン 秋葉原店 本館",
@@ -22090,7 +22126,16 @@
     "id": 856,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/remm-akihabara.jpg",
+      "alt": "レム秋葉原の客室",
+      "width": 728,
+      "height": 728,
+      "sourceLabel": "レム秋葉原公式サイト",
+      "sourceUrl": "https://www.hankyu-hotel.com/hotel/remm/akihabara",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "すえひろの湯 ドーミーイン秋葉原",
@@ -22122,7 +22167,16 @@
     "id": 857,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/dormy-inn-akihabara.jpg",
+      "alt": "すえひろの湯 ドーミーイン秋葉原の外観",
+      "width": 1280,
+      "height": 851,
+      "sourceLabel": "ドーミーイン公式サイト",
+      "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/akihabara/",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "スーパーホテルPremier秋葉原",
@@ -22154,7 +22208,16 @@
     "id": 858,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/super-hotel-premier-akihabara.jpg",
+      "alt": "スーパーホテルPremier秋葉原の外観",
+      "width": 1280,
+      "height": 960,
+      "sourceLabel": "スーパーホテル公式サイト",
+      "sourceUrl": "https://www.superhotel.co.jp/s_hotels/p_akiba/",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "ホテルリソル秋葉原",
@@ -22184,7 +22247,16 @@
     "id": 859,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/hotel-resol-akihabara.jpg",
+      "alt": "ホテルリソル秋葉原の客室",
+      "width": 1200,
+      "height": 901,
+      "sourceLabel": "千代田区観光協会 Visit Chiyoda",
+      "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/901",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "NOHGA HOTEL AKIHABARA TOKYO",
@@ -22245,6 +22317,15 @@
     "id": 861,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/under-railway-hotel-akihabara.jpg",
+      "alt": "高架下に建つUNDER RAILWAY HOTEL AKIHABARAの外観",
+      "width": 800,
+      "height": 533,
+      "sourceLabel": "千代田区観光協会 Visit Chiyoda",
+      "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/671",
+      "copyrightRisk": true
+    }
   }
 ]
