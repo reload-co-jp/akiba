@@ -6,7 +6,7 @@ import { cuisineLabels, getCuisineLabel, hasDetailPage } from "./spot-utils"
 
 export { cuisineLabels, getCuisineLabel }
 
-export type SpotCategory = "電気街・PCパーツ" | "アニメ・マンガ・同人" | "ゲーム・フィギュア" | "グルメ・カフェ" | "ショッピング" | "フィギュア・模型" | "イベント・ライブ"
+export type SpotCategory = "電気街・PCパーツ" | "アニメ・マンガ・同人" | "ゲーム・フィギュア" | "グルメ・カフェ" | "ショッピング" | "フィギュア・模型" | "イベント・ライブ" | "観光・名所"
 
 export type SpotLocalizedContent = {
   name: string

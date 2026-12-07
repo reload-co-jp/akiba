@@ -21559,5 +21559,219 @@
     ],
     "lat": 35.6978,
     "lng": 139.7764
+  },
+  {
+    "name": "神田明神",
+    "slug": "kanda-myojin",
+    "category": "観光・名所",
+    "description": "正式名称は神田神社。神田・日本橋・秋葉原など108町会の総氏神として親しまれ、2年に一度の神田祭は江戸三大祭のひとつに数えられる。秋葉原の電気街から徒歩圏内にあり、IT関連の情報安全守護のお守りや、アニメ作品とのコラボ企画でも知られる。境内には文化交流館EDOCCOや資料館もある。",
+    "address": "東京都千代田区外神田2-16-2",
+    "access": "JR秋葉原駅 電気街口 徒歩7分／JR御茶ノ水駅 聖橋口 徒歩5分／東京メトロ銀座線 末広町駅 徒歩5分",
+    "hours": "境内参拝自由（資料館 9:00〜16:00、最終受付15:45）",
+    "closed": "無休（資料館は木曜休館、臨時休館あり）",
+    "admission": "参拝無料（資料館 大人500円・学生300円・中学生以下無料）",
+    "website": "https://www.kandamyoujin.or.jp/",
+    "lat": 35.70145,
+    "lng": 139.767517,
+    "tags": [
+      "神社",
+      "神田祭",
+      "パワースポット",
+      "末広町",
+      "御茶ノ水"
+    ],
+    "aliases": [
+      "神田神社",
+      "神田明神境内"
+    ],
+    "en": {
+      "name": "Kanda Myojin Shrine",
+      "description": "Officially Kanda Shrine, the guardian shrine of 108 neighborhoods including Kanda, Nihonbashi and Akihabara. Its biennial Kanda Matsuri is one of Edo's three great festivals. A short walk from Akihabara's Electric Town, it is known for IT-safety charms and anime collaborations.",
+      "access": "7-minute walk from JR Akihabara Station (Electric Town exit); 5 minutes from JR Ochanomizu Station (Hijiribashi exit)",
+      "hours": "Grounds open at all times (museum 9:00–16:00)",
+      "closed": "Open year-round (museum closed Thursdays)",
+      "admission": "Free (museum: adults ¥500)"
+    },
+    "id": 843,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "ドン・キホーテ秋葉原店",
+    "slug": "don-quijote-akihabara",
+    "category": "ショッピング",
+    "description": "秋葉原駅電気街口から徒歩約3分の24時間営業ディスカウントストア。食品や日用品に加え、アニメ・マンガ・アイドル・VTuber関連グッズやコスプレ用品の品ぞろえに力を入れている。8階にはAKB48劇場が入る。",
+    "address": "東京都千代田区外神田4-3-3",
+    "access": "JR秋葉原駅 電気街口 徒歩約3分／東京メトロ銀座線 末広町駅 徒歩約3分",
+    "hours": "24時間営業",
+    "closed": "年中無休",
+    "website": "https://www.donki.com/",
+    "lat": 35.700665,
+    "lng": 139.771698,
+    "tags": [
+      "ディスカウントストア",
+      "24時間営業",
+      "コスプレ",
+      "お土産",
+      "電気街"
+    ],
+    "aliases": [
+      "ドン・キホーテ秋葉原",
+      "ドンキ秋葉原",
+      "秋葉原ドンキ"
+    ],
+    "en": {
+      "name": "Don Quijote Akihabara",
+      "description": "A 24-hour discount store about three minutes from Akihabara Station's Electric Town exit, stocking food and daily goods alongside anime, idol, VTuber and cosplay merchandise. The AKB48 Theater is on the 8th floor.",
+      "access": "3-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "Open 24 hours",
+      "closed": "Open year-round"
+    },
+    "id": 844,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "シルクハット秋葉原",
+    "slug": "silkhat-akihabara",
+    "category": "ゲーム・フィギュア",
+    "description": "2025年11月22日にグランドオープンした大型ゲームセンター。秋葉原駅電気街口から徒歩3分、中央通り沿いの白い建物が目印。地下1階には国内最大級の台数をそろえた『機動戦士ガンダム エクストリームバーサス2 インフィニットブースト』コーナーがあり、8階では音楽ゲームの配信スタジオも展開する。",
+    "address": "東京都千代田区外神田1-10-9",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "10:00〜24:00",
+    "closed": "年中無休",
+    "website": "https://am.silkhat-entertainment.co.jp/shop/akihabara/",
+    "lat": 35.698757,
+    "lng": 139.771103,
+    "tags": [
+      "ゲームセンター",
+      "アーケード",
+      "音楽ゲーム",
+      "ガンダム",
+      "電気街"
+    ],
+    "aliases": [
+      "シルクハット 秋葉原",
+      "SILKHAT秋葉原"
+    ],
+    "en": {
+      "name": "Silk Hat Akihabara",
+      "description": "A large arcade that opened on November 22, 2025, in a white building on Chuo-dori three minutes from Akihabara Station. The basement has one of Japan's largest banks of Gundam Extreme Vs. 2 Infinite Boost cabinets.",
+      "access": "3-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "10:00–24:00",
+      "closed": "Open year-round"
+    },
+    "id": 845,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "ニコライ堂（東京復活大聖堂）",
+    "slug": "nikolai-do",
+    "category": "観光・名所",
+    "description": "御茶ノ水駅のすぐそばに建つ日本ハリストス正教会の大聖堂。緑青のドームが印象的なビザンチン様式の建物で、国の重要文化財に指定されている。秋葉原からも歩いて行ける距離で、聖堂内の一部を拝観できる（撮影不可）。",
+    "address": "東京都千代田区神田駿河台4-1-3",
+    "access": "JR御茶ノ水駅 聖橋口 徒歩2分／東京メトロ千代田線 新御茶ノ水駅 B1出口 徒歩2分",
+    "hours": "拝観 13:00〜16:00（10〜3月は15:30まで）",
+    "closed": "月曜、日曜以外の祝日（臨時休止あり）",
+    "admission": "拝観献金 大人300円・中学生100円・小学生以下無料",
+    "website": "https://nikolaido.org/",
+    "lat": 35.698055,
+    "lng": 139.765045,
+    "tags": [
+      "教会",
+      "重要文化財",
+      "建築",
+      "御茶ノ水"
+    ],
+    "aliases": [
+      "ニコライ堂",
+      "東京復活大聖堂"
+    ],
+    "en": {
+      "name": "Nikolai-do (Holy Resurrection Cathedral)",
+      "description": "The Japanese Orthodox Church's cathedral next to Ochanomizu Station, a Byzantine-style building with a green dome and a designated Important Cultural Property. Part of the interior is open to visitors (no photography).",
+      "access": "2-minute walk from JR Ochanomizu Station (Hijiribashi exit)",
+      "hours": "Visiting 13:00–16:00 (until 15:30 Oct–Mar)",
+      "closed": "Mondays and national holidays not falling on Sunday",
+      "admission": "Donation: adults ¥300, junior high ¥100"
+    },
+    "id": 846,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "湯島聖堂",
+    "slug": "yushima-seido",
+    "category": "観光・名所",
+    "description": "江戸幕府の学問所「昌平坂学問所」が置かれた、孔子を祀る史跡。黒塗りの大成殿や世界最大級とされる孔子像があり、学業成就を願う受験生の参拝も多い。神田川を挟んで御茶ノ水駅の向かいにあり、神田明神とあわせて歩いて回れる。",
+    "address": "東京都文京区湯島1-4-25",
+    "access": "JR御茶ノ水駅 聖橋口 徒歩2分／東京メトロ丸ノ内線 御茶ノ水駅 徒歩2分",
+    "hours": "季節により異なる（冬期は16:00まで）",
+    "closed": "夏季（8月13日〜17日）、年末（12月29日〜31日）",
+    "admission": "無料",
+    "website": "https://www.seido.or.jp/",
+    "lat": 35.699715,
+    "lng": 139.766891,
+    "tags": [
+      "史跡",
+      "孔子",
+      "学業成就",
+      "御茶ノ水"
+    ],
+    "aliases": [
+      "湯島聖堂 大成殿"
+    ],
+    "en": {
+      "name": "Yushima Seido",
+      "description": "A historic Confucian temple and the site of the Edo shogunate's academy, with the black-lacquered Taiseiden hall. Popular with students praying for exam success, and an easy walk from Kanda Myojin.",
+      "access": "2-minute walk from JR Ochanomizu Station (Hijiribashi exit)",
+      "hours": "Varies by season (until 16:00 in winter)",
+      "closed": "Aug 13–17 and Dec 29–31",
+      "admission": "Free"
+    },
+    "id": 847,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "秋葉原 中央通り歩行者天国",
+    "slug": "akihabara-pedestrian-paradise",
+    "category": "観光・名所",
+    "description": "日曜日の午後、中央通りの外神田5丁目交差点から万世橋交差点までの約570mが車両通行止めになり、歩行者に開放される。電気街のメインストリートを車道の真ん中から眺められる、秋葉原ならではの光景。悪天候や年末年始、行事などで急に休止になることもある。",
+    "address": "東京都千代田区外神田 中央通り（外神田5丁目交差点〜万世橋交差点）",
+    "access": "JR秋葉原駅 電気街口 徒歩約3分",
+    "hours": "日曜 13:00〜18:00（10〜3月は17:00まで）",
+    "closed": "日曜以外、悪天候時・年末年始（急遽休止あり）",
+    "admission": "無料",
+    "website": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+    "lat": 35.70005,
+    "lng": 139.77125,
+    "tags": [
+      "歩行者天国",
+      "街歩き",
+      "電気街"
+    ],
+    "aliases": [
+      "秋葉原 歩行者天国",
+      "アキバ 歩行者天国",
+      "秋葉原ホコ天"
+    ],
+    "en": {
+      "name": "Akihabara Chuo-dori Pedestrian Paradise",
+      "description": "On Sunday afternoons, about 570m of Chuo-dori from the Sotokanda 5-chome intersection to Mansei Bridge is closed to cars and opened to pedestrians. It may be cancelled in bad weather or over New Year.",
+      "access": "About 3 minutes from JR Akihabara Station (Electric Town exit)",
+      "hours": "Sundays 13:00–18:00 (until 17:00 Oct–Mar)",
+      "closed": "Not held on other days; may be cancelled at short notice"
+    },
+    "id": 848,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
   }
 ]
