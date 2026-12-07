@@ -2756,7 +2756,7 @@
     "id": 88,
     "name": "HOTEL EN-YO",
     "slug": "hotel-en-yo",
-    "category": "ショッピング",
+    "category": "ホテル・宿泊",
     "description": "秋葉原・神田佐久間町のアパートメントホテル。2026年5月18日開業。オフィスビルを転用した全6室の施設で、客室は約60平方メートル、1室最大6名まで滞在できる。ミッドセンチュリーモダン基調の内装で、グループでの秋葉原観光の拠点に向く。秋葉原駅徒歩6分、浅草橋駅徒歩7分。",
     "address": "東京都千代田区神田佐久間町3丁目21-6",
     "access": "JR秋葉原駅 徒歩5分",
@@ -2912,7 +2912,7 @@
     "id": 93,
     "name": "ファーストキャビン秋葉原",
     "slug": "first-cabin-akihabara",
-    "category": "ショッピング",
+    "category": "ホテル・宿泊",
     "description": "コンパクトホテル「ファーストキャビン」の秋葉原店。2021年から休業していたが、設備の一部リニューアルを経て2026年6月1日に再オープンした（旧称ファーストキャビン秋葉原昭和通り）。ロビーラウンジ、大浴場、シャワーブース、男女別フロアを備え、コインランドリーも5台に増設。",
     "address": "東京都千代田区神田佐久間町三丁目38",
     "access": "JR秋葉原駅 昭和通り口 徒歩5分",
@@ -3384,7 +3384,7 @@
     "id": 110,
     "name": "秋葉原ワシントンホテル",
     "slug": "washington-hotel-akihabara",
-    "category": "ショッピング",
+    "category": "ホテル・宿泊",
     "description": "秋葉原駅近くのビジネスホテル。客室窓から秋葉原〜神田間の線路を眺められる「レールビュー」の部屋や、Nゲージのジオラマを備えた鉄道コンセプトルーム「クハネ1304」がある。2026年9月には3階フロントロビーを駅舎風の内装に全面改装し、ジオラマも約14年ぶりにリニューアルした。",
     "address": "東京都千代田区神田佐久間町1-8-3",
     "access": "JR秋葉原駅 徒歩2分",
@@ -21559,5 +21559,773 @@
     ],
     "lat": 35.6978,
     "lng": 139.7764
+  },
+  {
+    "name": "神田明神",
+    "slug": "kanda-myojin",
+    "category": "観光・名所",
+    "description": "正式名称は神田神社。神田・日本橋・秋葉原など108町会の総氏神として親しまれ、2年に一度の神田祭は江戸三大祭のひとつに数えられる。秋葉原の電気街から徒歩圏内にあり、IT関連の情報安全守護のお守りや、アニメ作品とのコラボ企画でも知られる。境内には文化交流館EDOCCOや資料館もある。",
+    "address": "東京都千代田区外神田2-16-2",
+    "access": "JR秋葉原駅 電気街口 徒歩7分／JR御茶ノ水駅 聖橋口 徒歩5分／東京メトロ銀座線 末広町駅 徒歩5分",
+    "hours": "境内参拝自由（資料館 9:00〜16:00、最終受付15:45）",
+    "closed": "無休（資料館は木曜休館、臨時休館あり）",
+    "admission": "参拝無料（資料館 大人500円・学生300円・中学生以下無料）",
+    "website": "https://www.kandamyoujin.or.jp/",
+    "lat": 35.70145,
+    "lng": 139.767517,
+    "tags": [
+      "神社",
+      "神田祭",
+      "パワースポット",
+      "末広町",
+      "御茶ノ水"
+    ],
+    "aliases": [
+      "神田神社",
+      "神田明神境内"
+    ],
+    "en": {
+      "name": "Kanda Myojin Shrine",
+      "description": "Officially Kanda Shrine, the guardian shrine of 108 neighborhoods including Kanda, Nihonbashi and Akihabara. Its biennial Kanda Matsuri is one of Edo's three great festivals. A short walk from Akihabara's Electric Town, it is known for IT-safety charms and anime collaborations.",
+      "access": "7-minute walk from JR Akihabara Station (Electric Town exit); 5 minutes from JR Ochanomizu Station (Hijiribashi exit)",
+      "hours": "Grounds open at all times (museum 9:00–16:00)",
+      "closed": "Open year-round (museum closed Thursdays)",
+      "admission": "Free (museum: adults ¥500)"
+    },
+    "id": 843,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/kanda-myojin.jpg",
+      "alt": "神田明神の境内（斎務所と神楽殿）",
+      "width": 1280,
+      "height": 750,
+      "sourceLabel": "Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saimu-sho_and_Kagura-den_of_Kanda-Myojin,_Soto-Kanda,_Chiyoda,_Tokyo,_Japan,_2024_May.jpg"
+    }
+  },
+  {
+    "name": "ドン・キホーテ秋葉原店",
+    "slug": "don-quijote-akihabara",
+    "category": "ショッピング",
+    "description": "秋葉原駅電気街口から徒歩約3分の24時間営業ディスカウントストア。食品や日用品に加え、アニメ・マンガ・アイドル・VTuber関連グッズやコスプレ用品の品ぞろえに力を入れている。8階にはAKB48劇場が入る。",
+    "address": "東京都千代田区外神田4-3-3",
+    "access": "JR秋葉原駅 電気街口 徒歩約3分／東京メトロ銀座線 末広町駅 徒歩約3分",
+    "hours": "24時間営業",
+    "closed": "年中無休",
+    "website": "https://www.donki.com/",
+    "lat": 35.700665,
+    "lng": 139.771698,
+    "tags": [
+      "ディスカウントストア",
+      "24時間営業",
+      "コスプレ",
+      "お土産",
+      "電気街"
+    ],
+    "aliases": [
+      "ドン・キホーテ秋葉原",
+      "ドンキ秋葉原",
+      "秋葉原ドンキ"
+    ],
+    "en": {
+      "name": "Don Quijote Akihabara",
+      "description": "A 24-hour discount store about three minutes from Akihabara Station's Electric Town exit, stocking food and daily goods alongside anime, idol, VTuber and cosplay merchandise. The AKB48 Theater is on the 8th floor.",
+      "access": "3-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "Open 24 hours",
+      "closed": "Open year-round"
+    },
+    "id": 844,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/don-quijote-akihabara.jpg",
+      "alt": "ドン・キホーテ秋葉原店の外観",
+      "width": 1280,
+      "height": 444,
+      "sourceLabel": "千代田区観光協会 Visit Chiyoda",
+      "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/810",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "シルクハット秋葉原",
+    "slug": "silkhat-akihabara",
+    "category": "ゲーム・フィギュア",
+    "description": "2025年11月22日にグランドオープンした大型ゲームセンター。秋葉原駅電気街口から徒歩3分、中央通り沿いの白い建物が目印。地下1階には国内最大級の台数をそろえた『機動戦士ガンダム エクストリームバーサス2 インフィニットブースト』コーナーがあり、8階では音楽ゲームの配信スタジオも展開する。",
+    "address": "東京都千代田区外神田1-10-9",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "10:00〜24:00",
+    "closed": "年中無休",
+    "website": "https://am.silkhat-entertainment.co.jp/shop/akihabara/",
+    "lat": 35.698757,
+    "lng": 139.771103,
+    "tags": [
+      "ゲームセンター",
+      "アーケード",
+      "音楽ゲーム",
+      "ガンダム",
+      "電気街"
+    ],
+    "aliases": [
+      "シルクハット 秋葉原",
+      "SILKHAT秋葉原"
+    ],
+    "en": {
+      "name": "Silk Hat Akihabara",
+      "description": "A large arcade that opened on November 22, 2025, in a white building on Chuo-dori three minutes from Akihabara Station. The basement has one of Japan's largest banks of Gundam Extreme Vs. 2 Infinite Boost cabinets.",
+      "access": "3-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "10:00–24:00",
+      "closed": "Open year-round"
+    },
+    "id": 845,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/silkhat-akihabara.jpg",
+      "alt": "シルクハット秋葉原の外観",
+      "width": 1280,
+      "height": 792,
+      "sourceLabel": "シルクハット公式サイト",
+      "sourceUrl": "https://am.silkhat-entertainment.co.jp/shop/akihabara/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "ニコライ堂（東京復活大聖堂）",
+    "slug": "nikolai-do",
+    "category": "観光・名所",
+    "description": "御茶ノ水駅のすぐそばに建つ日本ハリストス正教会の大聖堂。緑青のドームが印象的なビザンチン様式の建物で、国の重要文化財に指定されている。秋葉原からも歩いて行ける距離で、聖堂内の一部を拝観できる（撮影不可）。",
+    "address": "東京都千代田区神田駿河台4-1-3",
+    "access": "JR御茶ノ水駅 聖橋口 徒歩2分／東京メトロ千代田線 新御茶ノ水駅 B1出口 徒歩2分",
+    "hours": "拝観 13:00〜16:00（10〜3月は15:30まで）",
+    "closed": "月曜、日曜以外の祝日（臨時休止あり）",
+    "admission": "拝観献金 大人300円・中学生100円・小学生以下無料",
+    "website": "https://nikolaido.org/",
+    "lat": 35.698055,
+    "lng": 139.765045,
+    "tags": [
+      "教会",
+      "重要文化財",
+      "建築",
+      "御茶ノ水"
+    ],
+    "aliases": [
+      "ニコライ堂",
+      "東京復活大聖堂"
+    ],
+    "en": {
+      "name": "Nikolai-do (Holy Resurrection Cathedral)",
+      "description": "The Japanese Orthodox Church's cathedral next to Ochanomizu Station, a Byzantine-style building with a green dome and a designated Important Cultural Property. Part of the interior is open to visitors (no photography).",
+      "access": "2-minute walk from JR Ochanomizu Station (Hijiribashi exit)",
+      "hours": "Visiting 13:00–16:00 (until 15:30 Oct–Mar)",
+      "closed": "Mondays and national holidays not falling on Sunday",
+      "admission": "Donation: adults ¥300, junior high ¥100"
+    },
+    "id": 846,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/nikolai-do.jpg",
+      "alt": "ニコライ堂（東京復活大聖堂）の外観",
+      "width": 1280,
+      "height": 1089,
+      "sourceLabel": "Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Resurrection_Cathedral,_Tokyo,_North_view_20190422_1.jpg"
+    }
+  },
+  {
+    "name": "湯島聖堂",
+    "slug": "yushima-seido",
+    "category": "観光・名所",
+    "description": "江戸幕府の学問所「昌平坂学問所」が置かれた、孔子を祀る史跡。黒塗りの大成殿や世界最大級とされる孔子像があり、学業成就を願う受験生の参拝も多い。神田川を挟んで御茶ノ水駅の向かいにあり、神田明神とあわせて歩いて回れる。",
+    "address": "東京都文京区湯島1-4-25",
+    "access": "JR御茶ノ水駅 聖橋口 徒歩2分／東京メトロ丸ノ内線 御茶ノ水駅 徒歩2分",
+    "hours": "季節により異なる（冬期は16:00まで）",
+    "closed": "夏季（8月13日〜17日）、年末（12月29日〜31日）",
+    "admission": "無料",
+    "website": "https://www.seido.or.jp/",
+    "lat": 35.699715,
+    "lng": 139.766891,
+    "tags": [
+      "史跡",
+      "孔子",
+      "学業成就",
+      "御茶ノ水"
+    ],
+    "aliases": [
+      "湯島聖堂 大成殿"
+    ],
+    "en": {
+      "name": "Yushima Seido",
+      "description": "A historic Confucian temple and the site of the Edo shogunate's academy, with the black-lacquered Taiseiden hall. Popular with students praying for exam success, and an easy walk from Kanda Myojin.",
+      "access": "2-minute walk from JR Ochanomizu Station (Hijiribashi exit)",
+      "hours": "Varies by season (until 16:00 in winter)",
+      "closed": "Aug 13–17 and Dec 29–31",
+      "admission": "Free"
+    },
+    "id": 847,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/yushima-seido.jpg",
+      "alt": "湯島聖堂の石段と大成殿方面",
+      "width": 1280,
+      "height": 960,
+      "sourceLabel": "Wikimedia Commons (CC0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushima_Seido_stone_steps_2024-02-15.jpg"
+    }
+  },
+  {
+    "name": "秋葉原 中央通り歩行者天国",
+    "slug": "akihabara-pedestrian-paradise",
+    "category": "観光・名所",
+    "description": "日曜日の午後、中央通りの外神田5丁目交差点から万世橋交差点までの約570mが車両通行止めになり、歩行者に開放される。電気街のメインストリートを車道の真ん中から眺められる、秋葉原ならではの光景。悪天候や年末年始、行事などで急に休止になることもある。",
+    "address": "東京都千代田区外神田 中央通り（外神田5丁目交差点〜万世橋交差点）",
+    "access": "JR秋葉原駅 電気街口 徒歩約3分",
+    "hours": "日曜 13:00〜18:00（10〜3月は17:00まで）",
+    "closed": "日曜以外、悪天候時・年末年始（急遽休止あり）",
+    "admission": "無料",
+    "website": "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+    "lat": 35.70005,
+    "lng": 139.77125,
+    "tags": [
+      "歩行者天国",
+      "街歩き",
+      "電気街"
+    ],
+    "aliases": [
+      "秋葉原 歩行者天国",
+      "アキバ 歩行者天国",
+      "秋葉原ホコ天"
+    ],
+    "en": {
+      "name": "Akihabara Chuo-dori Pedestrian Paradise",
+      "description": "On Sunday afternoons, about 570m of Chuo-dori from the Sotokanda 5-chome intersection to Mansei Bridge is closed to cars and opened to pedestrians. It may be cancelled in bad weather or over New Year.",
+      "access": "About 3 minutes from JR Akihabara Station (Electric Town exit)",
+      "hours": "Sundays 13:00–18:00 (until 17:00 Oct–Mar)",
+      "closed": "Not held on other days; may be cancelled at short notice"
+    },
+    "id": 848,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "Hey（Hirose Entertainment Yard）",
+    "slug": "hey-akihabara",
+    "category": "ゲーム・フィギュア",
+    "description": "中央通り沿い、廣瀬本社ビルに入るタイトー直営のゲームセンター。店名は「Hirose Entertainment Yard」の頭文字から。シューティングや格闘ゲームなどのレトロゲーム、ビデオゲームの設置台数が多く、アーケードゲーム好きの聖地として知られる。2026年8月には隣接ビルにクレーンゲーム中心の2号店「Hey2」がオープンした。",
+    "address": "東京都千代田区外神田1-10-5 廣瀬本社ビル",
+    "access": "JR秋葉原駅 電気街口 徒歩2分",
+    "hours": "10:00〜23:30",
+    "closed": "年中無休",
+    "website": "https://www.taito.co.jp/store/00001703",
+    "lat": 35.699104,
+    "lng": 139.770859,
+    "tags": [
+      "ゲームセンター",
+      "レトロゲーム",
+      "アーケード",
+      "シューティング",
+      "電気街"
+    ],
+    "aliases": [
+      "秋葉原Hey",
+      "秋葉原 Hey",
+      "Hey 秋葉原"
+    ],
+    "en": {
+      "name": "Hey (Hirose Entertainment Yard)",
+      "description": "A Taito-run arcade on Chuo-dori, famous for its large selection of retro shooters, fighting games and other video games. A crane-game annex, Hey2, opened next door in August 2026.",
+      "access": "2-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "10:00–23:30",
+      "closed": "Open year-round"
+    },
+    "id": 849,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/hey-akihabara.jpg",
+      "alt": "中央通りに面したHeyの店頭",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "タイトー公式サイト",
+      "sourceUrl": "https://www.taito.co.jp/store/00001703",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "タイトーステーション 秋葉原店",
+    "slug": "taito-station-akihabara",
+    "category": "ゲーム・フィギュア",
+    "description": "秋葉原駅電気街口から中央通りを渡った先にある、タイトー直営の大型ゲームセンター。クレーンゲームやプリントシール機、音楽ゲーム、ビデオゲームまで幅広くそろい、フロアごとにジャンルが分かれている。",
+    "address": "東京都千代田区外神田4-2-2",
+    "access": "JR秋葉原駅 電気街口 徒歩4分",
+    "hours": "10:00〜23:30",
+    "closed": "年中無休",
+    "website": "https://www.taito.co.jp/store/00001802",
+    "lat": 35.700222,
+    "lng": 139.771667,
+    "tags": [
+      "ゲームセンター",
+      "クレーンゲーム",
+      "音楽ゲーム",
+      "プリントシール",
+      "電気街"
+    ],
+    "aliases": [
+      "タイトーステーション秋葉原店",
+      "タイトー 秋葉原"
+    ],
+    "en": {
+      "name": "Taito Station Akihabara",
+      "description": "A large Taito-run arcade on Chuo-dori with crane games, photo booths, rhythm games and video games spread across several floors.",
+      "access": "4-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "10:00–23:30",
+      "closed": "Open year-round"
+    },
+    "id": 850,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/taito-station-akihabara.jpg",
+      "alt": "タイトーステーション 秋葉原店の店頭",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "タイトー公式サイト",
+      "sourceUrl": "https://www.taito.co.jp/store/00001802",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "e☆イヤホン 秋葉原店 本館",
+    "slug": "e-earphone-akihabara",
+    "category": "電気街・PCパーツ",
+    "description": "イヤホン・ヘッドホンの専門店。1〜3階は新品、4〜5階は中古品、6階はクリニックと補聴器ショップ「リスニングラボ」、7階は映画・ゲーミング・DTM・DJ向けのコンセプトフロア。多数の機種を試聴でき、買取も受け付けている。同じビルにはゲーミングデバイス専門の「e☆イヤホンゲーミング AKIBA」もある。",
+    "address": "東京都千代田区外神田4-7-1 新東ビル",
+    "access": "東京メトロ銀座線 末広町駅 1号出口 徒歩0分／JR秋葉原駅 電気街口 徒歩5分",
+    "hours": "11:00〜20:00（買取受付 10:30〜19:30）",
+    "closed": "年中無休",
+    "website": "https://www.e-earphone.jp/pages/shop_akb",
+    "lat": 35.702385,
+    "lng": 139.771881,
+    "tags": [
+      "イヤホン",
+      "ヘッドホン",
+      "オーディオ",
+      "試聴",
+      "中古",
+      "末広町"
+    ],
+    "aliases": [
+      "eイヤホン秋葉原店",
+      "e☆イヤホン秋葉原店",
+      "イーイヤホン 秋葉原",
+      "e☆イヤホンゲーミング AKIBA"
+    ],
+    "en": {
+      "name": "e-earphone Akihabara Main Store",
+      "description": "A specialist earphone and headphone store: new products on floors 1–3, used on 4–5, a hearing clinic on 6 and a concept floor for movies, gaming, DTM and DJ gear on 7. Many models can be auditioned in store.",
+      "access": "0-minute walk from Suehirocho Station Exit 1 (Ginza Line); 5 minutes from JR Akihabara Station",
+      "hours": "11:00–20:00",
+      "closed": "Open year-round"
+    },
+    "id": 851,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "ハードオフ 秋葉原1号店",
+    "slug": "hardoff-akihabara-1",
+    "category": "ショッピング",
+    "description": "リユースショップ「ハードオフ」の秋葉原店。ロックビルの地下1階・2階・3階に、中古のパソコン・オーディオ・楽器・カメラ・ゲームなどが並ぶ。動作未確認の「ジャンク品」コーナーも充実し、掘り出し物探しに訪れる人が多い。",
+    "address": "東京都千代田区外神田3-11-2 ロックビル2F・3F・B1F",
+    "access": "JR秋葉原駅 電気街口 徒歩6分",
+    "hours": "11:00〜20:00",
+    "closed": "年中無休",
+    "website": "https://www.hardoff.co.jp/shop/detail/?p=101062",
+    "lat": 35.700493,
+    "lng": 139.770508,
+    "tags": [
+      "リユース",
+      "中古",
+      "ジャンク",
+      "オーディオ",
+      "楽器",
+      "パーツ街・ジャンク街"
+    ],
+    "aliases": [
+      "HARD OFF 秋葉原1号店",
+      "ハードオフ秋葉原1号店",
+      "ハードオフ 秋葉原"
+    ],
+    "en": {
+      "name": "Hard Off Akihabara No.1",
+      "description": "A branch of the Hard Off reuse chain selling second-hand PCs, audio, musical instruments, cameras and games, with a well-stocked junk corner of untested items.",
+      "access": "6-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "11:00–20:00",
+      "closed": "Open year-round"
+    },
+    "id": 852,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "秋葉原ラジオセンター",
+    "slug": "akihabara-radio-center",
+    "category": "電気街・PCパーツ",
+    "description": "秋葉原駅電気街口すぐ、総武線の高架下に小さな電子部品店や無線機器店がひしめく老舗の商店街。戦後の露店から続く「電気街」の原風景を今に残し、トランジスタや抵抗、コネクタなどのパーツを一つから買える。営業時間・定休日は店舗ごとに異なる。",
+    "address": "東京都千代田区外神田1-14-2",
+    "access": "JR秋葉原駅 電気街口 徒歩1分",
+    "hours": "各店舗による",
+    "closed": "各店舗による",
+    "website": "https://www.radiocenter.jp/",
+    "lat": 35.698509,
+    "lng": 139.771454,
+    "tags": [
+      "電子部品",
+      "無線",
+      "高架下",
+      "パーツ街・ジャンク街",
+      "電気街"
+    ],
+    "aliases": [
+      "ラジオセンター",
+      "秋葉原ラジオセンタービル"
+    ],
+    "en": {
+      "name": "Akihabara Radio Center",
+      "description": "A long-running arcade of tiny electronic-parts and radio shops under the Sobu Line tracks right by Akihabara Station, preserving the look of the postwar electronics market. Hours vary by shop.",
+      "access": "1-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "Varies by shop",
+      "closed": "Varies by shop"
+    },
+    "id": 853,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/akihabara-radio-center.jpg",
+      "alt": "秋葉原ラジオセンターの店頭に並ぶ電子部品",
+      "width": 1280,
+      "height": 853,
+      "sourceLabel": "Wikimedia Commons (CC BY-SA 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Center_-_2013-06-15_15.35.29_(by_Keiichi_Yasu).jpg"
+    }
+  },
+  {
+    "name": "柳森神社",
+    "slug": "yanagimori-jinja",
+    "category": "観光・名所",
+    "description": "神田川沿い、秋葉原駅から歩いてすぐの小さな神社。太田道灌が江戸城の鬼門除けに柳を植え、伏見稲荷を勧請したのが始まりと伝わる。境内の福寿社は「おたぬきさん」と呼ばれ、「他を抜く」に通じることから立身出世や勝負運のご利益で知られる。千代田区指定文化財の富士講関連石碑群もある。",
+    "address": "東京都千代田区神田須田町2-25-1",
+    "access": "JR秋葉原駅 電気街口 徒歩約5分（神田川沿い・柳原通り）",
+    "hours": "境内参拝自由",
+    "admission": "無料",
+    "lat": 35.696796,
+    "lng": 139.774002,
+    "tags": [
+      "神社",
+      "おたぬきさん",
+      "パワースポット",
+      "神田川"
+    ],
+    "aliases": [
+      "柳森神社（おたぬきさん）",
+      "おたぬきさん"
+    ],
+    "en": {
+      "name": "Yanagimori Shrine",
+      "description": "A small shrine on the Kanda River a short walk from Akihabara Station, said to date to 1458. Its Fukuju sub-shrine, nicknamed 'Otanuki-san' for its raccoon-dog statues, is visited for luck in career and competition.",
+      "access": "About 5 minutes from JR Akihabara Station (Electric Town exit), along the Kanda River",
+      "hours": "Grounds open at all times",
+      "admission": "Free"
+    },
+    "id": 854,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/yanagimori-jinja.jpg",
+      "alt": "柳森神社の境内社・福寿社（おたぬきさん）",
+      "width": 1280,
+      "height": 960,
+      "sourceLabel": "Wikimedia Commons (CC BY 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanuki_Shrine_@_Yanagimori_Shrine_@_Kanda_(13783147604).jpg"
+    }
+  },
+  {
+    "name": "万世橋（神田川）",
+    "slug": "manseibashi",
+    "category": "観光・名所",
+    "description": "中央通りが神田川を渡る地点に架かる、1930年（昭和5年）完成のアーチ橋。関東大震災後の復興事業で架けられ、神田川の橋として初めて東京都選定歴史的建造物に選ばれた。アールデコ調の親柱の橋灯が特徴で、橋のたもとには旧万世橋駅の赤レンガ高架を再生した「マーチエキュート神田万世橋」がある。秋葉原電気街の南の玄関口。",
+    "address": "東京都千代田区神田須田町1-25",
+    "access": "JR秋葉原駅 電気街口 徒歩約5分／JR神田駅 北口 徒歩約7分",
+    "hours": "通行自由",
+    "admission": "無料",
+    "lat": 35.69697,
+    "lng": 139.77071,
+    "tags": [
+      "橋",
+      "歴史的建造物",
+      "神田川",
+      "街歩き"
+    ],
+    "aliases": [
+      "萬世橋"
+    ],
+    "en": {
+      "name": "Mansei Bridge",
+      "description": "A 1930 arch bridge carrying Chuo-dori over the Kanda River, built during reconstruction after the Great Kanto Earthquake and the first Kanda River bridge selected as a Tokyo Historic Building. The red-brick viaduct of the former Manseibashi Station, now mAAch ecute, stands at its foot.",
+      "access": "About 5 minutes from JR Akihabara Station (Electric Town exit)",
+      "hours": "Open at all times",
+      "admission": "Free"
+    },
+    "id": 855,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "レム秋葉原",
+    "slug": "remm-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "阪急阪神第一ホテルグループの「眠り」をテーマにしたホテル。JR秋葉原駅中央改札口・つくばエクスプレス秋葉原駅に直結し、電気街へも徒歩約2分。全259室・全室禁煙で、1,800個以上のポケットコイルを使ったオリジナルベッドを備える。自動チェックイン機あり。",
+    "address": "東京都千代田区神田佐久間町1-6-5",
+    "access": "JR秋葉原駅 中央改札口 直結／つくばエクスプレス秋葉原駅 直結",
+    "hours": "チェックイン 14:00／チェックアウト 12:00",
+    "website": "https://www.hankyu-hotel.com/hotel/remm/akihabara",
+    "lat": 35.697826,
+    "lng": 139.773346,
+    "tags": [
+      "ホテル",
+      "駅直結",
+      "全室禁煙",
+      "中央口"
+    ],
+    "aliases": [
+      "remm秋葉原",
+      "レム 秋葉原"
+    ],
+    "en": {
+      "name": "remm Akihabara",
+      "description": "A sleep-focused hotel from the Hankyu Hanshin Daiichi Hotel Group, directly connected to the Central Gate of JR Akihabara Station and the Tsukuba Express. 259 non-smoking rooms.",
+      "access": "Directly connected to JR Akihabara Station (Central Gate) and Tsukuba Express",
+      "hours": "Check-in 14:00 / Check-out 12:00"
+    },
+    "id": 856,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/remm-akihabara.jpg",
+      "alt": "レム秋葉原の客室",
+      "width": 728,
+      "height": 728,
+      "sourceLabel": "レム秋葉原公式サイト",
+      "sourceUrl": "https://www.hankyu-hotel.com/hotel/remm/akihabara",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "すえひろの湯 ドーミーイン秋葉原",
+    "slug": "dormy-inn-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "末広町駅から徒歩約1分のドーミーイン。最上階9階に露天風呂付きの男女別大浴場「すえひろの湯」があり、サウナも備える。朝食は海鮮や季節の丼などが並ぶビュッフェ。電気街の北側にあり、秋葉原駅からも徒歩約5分。",
+    "address": "東京都千代田区外神田4-12-5",
+    "access": "東京メトロ銀座線 末広町駅 徒歩約1分／JR秋葉原駅 徒歩約5分",
+    "hours": "チェックイン 15:00／チェックアウト 11:00",
+    "website": "https://dormy-hotels.com/dormyinn/hotels/akihabara/",
+    "lat": 35.702721,
+    "lng": 139.773285,
+    "tags": [
+      "ホテル",
+      "大浴場",
+      "サウナ",
+      "末広町"
+    ],
+    "aliases": [
+      "ドーミーイン秋葉原",
+      "ドーミーイン 秋葉原"
+    ],
+    "en": {
+      "name": "Dormy Inn Akihabara (Suehiro no Yu)",
+      "description": "A Dormy Inn one minute from Suehirocho Station, with a gender-separated public bath, outdoor bath and sauna on the top (9th) floor.",
+      "access": "1-minute walk from Suehirocho Station (Ginza Line); 5 minutes from JR Akihabara Station",
+      "hours": "Check-in 15:00 / Check-out 11:00"
+    },
+    "id": 857,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/dormy-inn-akihabara.jpg",
+      "alt": "すえひろの湯 ドーミーイン秋葉原の外観",
+      "width": 1280,
+      "height": 851,
+      "sourceLabel": "ドーミーイン公式サイト",
+      "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/akihabara/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "スーパーホテルPremier秋葉原",
+    "slug": "super-hotel-premier-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "神田川沿いの柳原通りに建つスーパーホテルの上位ブランド。男女別の天然温泉「奥湯河原の湯」があり、15:00から翌朝9:30まで入浴できる。夕方にはウェルカムバー、朝は有料の健康朝食ビュッフェを用意。",
+    "address": "東京都千代田区神田須田町2-25-8",
+    "access": "JR秋葉原駅 昭和通り口 徒歩約5分",
+    "hours": "チェックイン 15:00／チェックアウト 10:00",
+    "website": "https://www.superhotel.co.jp/s_hotels/p_akiba/",
+    "lat": 35.696796,
+    "lng": 139.774002,
+    "tags": [
+      "ホテル",
+      "天然温泉",
+      "大浴場",
+      "神田川"
+    ],
+    "aliases": [
+      "天然温泉 奥湯河原の湯 スーパーホテルPremier秋葉原",
+      "スーパーホテル秋葉原"
+    ],
+    "en": {
+      "name": "Super Hotel Premier Akihabara",
+      "description": "A premium Super Hotel on the Kanda River with a natural hot-spring bath, Oku-Yugawara no Yu, open 15:00 to 9:30 the next morning.",
+      "access": "About 5 minutes from JR Akihabara Station (Showa-dori exit)",
+      "hours": "Check-in 15:00 / Check-out 10:00"
+    },
+    "id": 858,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/super-hotel-premier-akihabara.jpg",
+      "alt": "スーパーホテルPremier秋葉原の外観",
+      "width": 1280,
+      "height": 960,
+      "sourceLabel": "スーパーホテル公式サイト",
+      "sourceUrl": "https://www.superhotel.co.jp/s_hotels/p_akiba/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "ホテルリソル秋葉原",
+    "slug": "hotel-resol-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "神田川沿い、秋葉原駅から歩いてすぐの14階建てホテル。全143室。館内のイタリアンレストラン「キャンティ・デュエ」で朝食ビュッフェを提供する。",
+    "address": "東京都千代田区神田須田町2-25-12",
+    "access": "JR・つくばエクスプレス秋葉原駅 徒歩約5分",
+    "hours": "チェックイン 15:00／チェックアウト 11:00",
+    "website": "https://visit-chiyoda.tokyo/app/spot/detail/901",
+    "lat": 35.696796,
+    "lng": 139.774002,
+    "tags": [
+      "ホテル",
+      "神田川"
+    ],
+    "aliases": [
+      "リソル秋葉原",
+      "ホテルリソル 秋葉原"
+    ],
+    "en": {
+      "name": "Hotel Resol Akihabara",
+      "description": "A 14-storey, 143-room hotel on the Kanda River a short walk from Akihabara Station, with an Italian restaurant serving a breakfast buffet.",
+      "access": "About 5 minutes from Akihabara Station (JR / Tsukuba Express)",
+      "hours": "Check-in 15:00 / Check-out 11:00"
+    },
+    "id": 859,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/hotel-resol-akihabara.jpg",
+      "alt": "ホテルリソル秋葉原の客室",
+      "width": 1200,
+      "height": 901,
+      "sourceLabel": "千代田区観光協会 Visit Chiyoda",
+      "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/901",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "name": "NOHGA HOTEL AKIHABARA TOKYO",
+    "slug": "nohga-hotel-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "末広町と秋葉原の間、外神田3丁目に建つデザインホテル。地域の職人やアーティストとのコラボレーションを取り入れた空間づくりが特徴で、全118室。館内にはレストラン「PIZZERIA & BAR NOHGA」が入る。",
+    "address": "東京都千代田区外神田3-10-11",
+    "access": "東京メトロ銀座線 末広町駅 徒歩約3分／JR秋葉原駅 電気街口 徒歩約7分",
+    "hours": "チェックイン 15:00／チェックアウト 11:00",
+    "lat": 35.700886,
+    "lng": 139.770798,
+    "tags": [
+      "ホテル",
+      "デザインホテル",
+      "末広町"
+    ],
+    "aliases": [
+      "ノーガホテル秋葉原",
+      "NOHGA HOTEL 秋葉原"
+    ],
+    "en": {
+      "name": "NOHGA HOTEL AKIHABARA TOKYO",
+      "description": "A 118-room design hotel in Sotokanda 3-chome between Suehirocho and Akihabara, with PIZZERIA & BAR NOHGA on the ground floor.",
+      "access": "About 3 minutes from Suehirocho Station (Ginza Line)",
+      "hours": "Check-in 15:00 / Check-out 11:00"
+    },
+    "id": 860,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "UNDER RAILWAY HOTEL AKIHABARA",
+    "slug": "under-railway-hotel-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "JR秋葉原駅と御徒町駅の間、山手線・京浜東北線の高架下に建つホテル。2k540 AKI-OKA ARTISANやSEEKBASEなど高架下の商業施設に近く、鉄道の高架下という立地そのものが特徴。",
+    "address": "東京都千代田区神田練塀町15-1",
+    "access": "JR秋葉原駅 徒歩約5分／JR御徒町駅 徒歩約7分",
+    "hours": "チェックイン 15:00／チェックアウト 10:00",
+    "website": "https://visit-chiyoda.tokyo/app/spot/detail/671",
+    "lat": 35.70071,
+    "lng": 139.774033,
+    "tags": [
+      "ホテル",
+      "高架下",
+      "昭和通り"
+    ],
+    "aliases": [
+      "アンダーレイルウェイホテル秋葉原",
+      "UNDER RAILWAY HOTEL 秋葉原"
+    ],
+    "en": {
+      "name": "UNDER RAILWAY HOTEL AKIHABARA",
+      "description": "A hotel built under the JR elevated tracks between Akihabara and Okachimachi stations, close to the 2k540 and SEEKBASE under-track shopping areas.",
+      "access": "About 5 minutes from JR Akihabara Station",
+      "hours": "Check-in 15:00 / Check-out 10:00"
+    },
+    "id": 861,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/under-railway-hotel-akihabara.jpg",
+      "alt": "高架下に建つUNDER RAILWAY HOTEL AKIHABARAの外観",
+      "width": 800,
+      "height": 533,
+      "sourceLabel": "千代田区観光協会 Visit Chiyoda",
+      "sourceUrl": "https://visit-chiyoda.tokyo/app/spot/detail/671",
+      "copyrightRisk": true
+    }
   }
 ]
