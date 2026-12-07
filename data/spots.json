@@ -21773,5 +21773,251 @@
     "tier": "A",
     "dataSource": "manual",
     "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "Hey（Hirose Entertainment Yard）",
+    "slug": "hey-akihabara",
+    "category": "ゲーム・フィギュア",
+    "description": "中央通り沿い、廣瀬本社ビルに入るタイトー直営のゲームセンター。店名は「Hirose Entertainment Yard」の頭文字から。シューティングや格闘ゲームなどのレトロゲーム、ビデオゲームの設置台数が多く、アーケードゲーム好きの聖地として知られる。2026年8月には隣接ビルにクレーンゲーム中心の2号店「Hey2」がオープンした。",
+    "address": "東京都千代田区外神田1-10-5 廣瀬本社ビル",
+    "access": "JR秋葉原駅 電気街口 徒歩2分",
+    "hours": "10:00〜23:30",
+    "closed": "年中無休",
+    "website": "https://www.taito.co.jp/store/00001703",
+    "lat": 35.699104,
+    "lng": 139.770859,
+    "tags": [
+      "ゲームセンター",
+      "レトロゲーム",
+      "アーケード",
+      "シューティング",
+      "電気街"
+    ],
+    "aliases": [
+      "秋葉原Hey",
+      "秋葉原 Hey",
+      "Hey 秋葉原"
+    ],
+    "en": {
+      "name": "Hey (Hirose Entertainment Yard)",
+      "description": "A Taito-run arcade on Chuo-dori, famous for its large selection of retro shooters, fighting games and other video games. A crane-game annex, Hey2, opened next door in August 2026.",
+      "access": "2-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "10:00–23:30",
+      "closed": "Open year-round"
+    },
+    "id": 849,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "タイトーステーション 秋葉原店",
+    "slug": "taito-station-akihabara",
+    "category": "ゲーム・フィギュア",
+    "description": "秋葉原駅電気街口から中央通りを渡った先にある、タイトー直営の大型ゲームセンター。クレーンゲームやプリントシール機、音楽ゲーム、ビデオゲームまで幅広くそろい、フロアごとにジャンルが分かれている。",
+    "address": "東京都千代田区外神田4-2-2",
+    "access": "JR秋葉原駅 電気街口 徒歩4分",
+    "hours": "10:00〜23:30",
+    "closed": "年中無休",
+    "website": "https://www.taito.co.jp/store/00001802",
+    "lat": 35.700222,
+    "lng": 139.771667,
+    "tags": [
+      "ゲームセンター",
+      "クレーンゲーム",
+      "音楽ゲーム",
+      "プリントシール",
+      "電気街"
+    ],
+    "aliases": [
+      "タイトーステーション秋葉原店",
+      "タイトー 秋葉原"
+    ],
+    "en": {
+      "name": "Taito Station Akihabara",
+      "description": "A large Taito-run arcade on Chuo-dori with crane games, photo booths, rhythm games and video games spread across several floors.",
+      "access": "4-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "10:00–23:30",
+      "closed": "Open year-round"
+    },
+    "id": 850,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "e☆イヤホン 秋葉原店 本館",
+    "slug": "e-earphone-akihabara",
+    "category": "電気街・PCパーツ",
+    "description": "イヤホン・ヘッドホンの専門店。1〜3階は新品、4〜5階は中古品、6階はクリニックと補聴器ショップ「リスニングラボ」、7階は映画・ゲーミング・DTM・DJ向けのコンセプトフロア。多数の機種を試聴でき、買取も受け付けている。同じビルにはゲーミングデバイス専門の「e☆イヤホンゲーミング AKIBA」もある。",
+    "address": "東京都千代田区外神田4-7-1 新東ビル",
+    "access": "東京メトロ銀座線 末広町駅 1号出口 徒歩0分／JR秋葉原駅 電気街口 徒歩5分",
+    "hours": "11:00〜20:00（買取受付 10:30〜19:30）",
+    "closed": "年中無休",
+    "website": "https://www.e-earphone.jp/pages/shop_akb",
+    "lat": 35.702385,
+    "lng": 139.771881,
+    "tags": [
+      "イヤホン",
+      "ヘッドホン",
+      "オーディオ",
+      "試聴",
+      "中古",
+      "末広町"
+    ],
+    "aliases": [
+      "eイヤホン秋葉原店",
+      "e☆イヤホン秋葉原店",
+      "イーイヤホン 秋葉原",
+      "e☆イヤホンゲーミング AKIBA"
+    ],
+    "en": {
+      "name": "e-earphone Akihabara Main Store",
+      "description": "A specialist earphone and headphone store: new products on floors 1–3, used on 4–5, a hearing clinic on 6 and a concept floor for movies, gaming, DTM and DJ gear on 7. Many models can be auditioned in store.",
+      "access": "0-minute walk from Suehirocho Station Exit 1 (Ginza Line); 5 minutes from JR Akihabara Station",
+      "hours": "11:00–20:00",
+      "closed": "Open year-round"
+    },
+    "id": 851,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "ハードオフ 秋葉原1号店",
+    "slug": "hardoff-akihabara-1",
+    "category": "ショッピング",
+    "description": "リユースショップ「ハードオフ」の秋葉原店。ロックビルの地下1階・2階・3階に、中古のパソコン・オーディオ・楽器・カメラ・ゲームなどが並ぶ。動作未確認の「ジャンク品」コーナーも充実し、掘り出し物探しに訪れる人が多い。",
+    "address": "東京都千代田区外神田3-11-2 ロックビル2F・3F・B1F",
+    "access": "JR秋葉原駅 電気街口 徒歩6分",
+    "hours": "11:00〜20:00",
+    "closed": "年中無休",
+    "website": "https://www.hardoff.co.jp/shop/detail/?p=101062",
+    "lat": 35.700493,
+    "lng": 139.770508,
+    "tags": [
+      "リユース",
+      "中古",
+      "ジャンク",
+      "オーディオ",
+      "楽器",
+      "パーツ街・ジャンク街"
+    ],
+    "aliases": [
+      "HARD OFF 秋葉原1号店",
+      "ハードオフ秋葉原1号店",
+      "ハードオフ 秋葉原"
+    ],
+    "en": {
+      "name": "Hard Off Akihabara No.1",
+      "description": "A branch of the Hard Off reuse chain selling second-hand PCs, audio, musical instruments, cameras and games, with a well-stocked junk corner of untested items.",
+      "access": "6-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "11:00–20:00",
+      "closed": "Open year-round"
+    },
+    "id": 852,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "秋葉原ラジオセンター",
+    "slug": "akihabara-radio-center",
+    "category": "電気街・PCパーツ",
+    "description": "秋葉原駅電気街口すぐ、総武線の高架下に小さな電子部品店や無線機器店がひしめく老舗の商店街。戦後の露店から続く「電気街」の原風景を今に残し、トランジスタや抵抗、コネクタなどのパーツを一つから買える。営業時間・定休日は店舗ごとに異なる。",
+    "address": "東京都千代田区外神田1-14-2",
+    "access": "JR秋葉原駅 電気街口 徒歩1分",
+    "hours": "各店舗による",
+    "closed": "各店舗による",
+    "website": "https://www.radiocenter.jp/",
+    "lat": 35.698509,
+    "lng": 139.771454,
+    "tags": [
+      "電子部品",
+      "無線",
+      "高架下",
+      "パーツ街・ジャンク街",
+      "電気街"
+    ],
+    "aliases": [
+      "ラジオセンター",
+      "秋葉原ラジオセンタービル"
+    ],
+    "en": {
+      "name": "Akihabara Radio Center",
+      "description": "A long-running arcade of tiny electronic-parts and radio shops under the Sobu Line tracks right by Akihabara Station, preserving the look of the postwar electronics market. Hours vary by shop.",
+      "access": "1-minute walk from JR Akihabara Station (Electric Town exit)",
+      "hours": "Varies by shop",
+      "closed": "Varies by shop"
+    },
+    "id": 853,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "柳森神社",
+    "slug": "yanagimori-jinja",
+    "category": "観光・名所",
+    "description": "神田川沿い、秋葉原駅から歩いてすぐの小さな神社。太田道灌が江戸城の鬼門除けに柳を植え、伏見稲荷を勧請したのが始まりと伝わる。境内の福寿社は「おたぬきさん」と呼ばれ、「他を抜く」に通じることから立身出世や勝負運のご利益で知られる。千代田区指定文化財の富士講関連石碑群もある。",
+    "address": "東京都千代田区神田須田町2-25-1",
+    "access": "JR秋葉原駅 電気街口 徒歩約5分（神田川沿い・柳原通り）",
+    "hours": "境内参拝自由",
+    "admission": "無料",
+    "lat": 35.696796,
+    "lng": 139.774002,
+    "tags": [
+      "神社",
+      "おたぬきさん",
+      "パワースポット",
+      "神田川"
+    ],
+    "aliases": [
+      "柳森神社（おたぬきさん）",
+      "おたぬきさん"
+    ],
+    "en": {
+      "name": "Yanagimori Shrine",
+      "description": "A small shrine on the Kanda River a short walk from Akihabara Station, said to date to 1458. Its Fukuju sub-shrine, nicknamed 'Otanuki-san' for its raccoon-dog statues, is visited for luck in career and competition.",
+      "access": "About 5 minutes from JR Akihabara Station (Electric Town exit), along the Kanda River",
+      "hours": "Grounds open at all times",
+      "admission": "Free"
+    },
+    "id": 854,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "万世橋（神田川）",
+    "slug": "manseibashi",
+    "category": "観光・名所",
+    "description": "中央通りが神田川を渡る地点に架かる、1930年（昭和5年）完成のアーチ橋。関東大震災後の復興事業で架けられ、神田川の橋として初めて東京都選定歴史的建造物に選ばれた。アールデコ調の親柱の橋灯が特徴で、橋のたもとには旧万世橋駅の赤レンガ高架を再生した「マーチエキュート神田万世橋」がある。秋葉原電気街の南の玄関口。",
+    "address": "東京都千代田区神田須田町1-25",
+    "access": "JR秋葉原駅 電気街口 徒歩約5分／JR神田駅 北口 徒歩約7分",
+    "hours": "通行自由",
+    "admission": "無料",
+    "lat": 35.69697,
+    "lng": 139.77071,
+    "tags": [
+      "橋",
+      "歴史的建造物",
+      "神田川",
+      "街歩き"
+    ],
+    "aliases": [
+      "萬世橋"
+    ],
+    "en": {
+      "name": "Mansei Bridge",
+      "description": "A 1930 arch bridge carrying Chuo-dori over the Kanda River, built during reconstruction after the Great Kanto Earthquake and the first Kanda River bridge selected as a Tokyo Historic Building. The red-brick viaduct of the former Manseibashi Station, now mAAch ecute, stands at its foot.",
+      "access": "About 5 minutes from JR Akihabara Station (Electric Town exit)",
+      "hours": "Open at all times",
+      "admission": "Free"
+    },
+    "id": 855,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
   }
 ]
