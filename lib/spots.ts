@@ -6,7 +6,7 @@ import { cuisineLabels, getCuisineLabel, hasDetailPage } from "./spot-utils"
 
 export { cuisineLabels, getCuisineLabel }
 
-export type SpotCategory = "電気街・PCパーツ" | "アニメ・マンガ・同人" | "ゲーム・フィギュア" | "グルメ・カフェ" | "ショッピング" | "フィギュア・模型" | "イベント・ライブ" | "観光・名所"
+export type SpotCategory = "電気街・PCパーツ" | "アニメ・マンガ・同人" | "ゲーム・フィギュア" | "グルメ・カフェ" | "ショッピング" | "フィギュア・模型" | "イベント・ライブ" | "観光・名所" | "ホテル・宿泊"
 
 export type SpotLocalizedContent = {
   name: string
@@ -158,9 +158,10 @@ export const getAllSpotCategories = (): SpotCategory[] =>
 export const getSpotHeadline = (spot: Spot) => {
   // Each page's own facts go into the snippet: a shared template description
   // makes every spot a near-duplicate in search results.
+  const isHotel = spot.category === "ホテル・宿泊"
   const facts = [
     getSpotAccess(spot),
-    spot.hours && `営業時間${spot.hours}`,
+    spot.hours && (isHotel ? spot.hours : `営業時間${spot.hours}`),
     spot.closed && `定休日${spot.closed}`,
   ]
     .filter(Boolean)
@@ -176,6 +177,14 @@ export const getSpotHeadline = (spot: Spot) => {
     return {
       heading: `${spot.name}｜秋葉原の${genre}・アクセス`,
       title: `${spot.name}（秋葉原の${genre}）営業時間・アクセス`,
+      description,
+    }
+  }
+  if (isHotel) {
+    // Hotel searches ask about check-in, not 営業時間.
+    return {
+      heading: `${spot.name}｜秋葉原のホテル・アクセス`,
+      title: `${spot.name}｜秋葉原のホテル・アクセス・チェックイン時間`,
       description,
     }
   }

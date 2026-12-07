@@ -89,6 +89,7 @@ const SPOT_CATEGORIES = [
   "フィギュア・模型",
   "イベント・ライブ",
   "観光・名所",
+  "ホテル・宿泊",
 ]
 
 const toArray = (s) =>
@@ -323,7 +324,7 @@ const HTML = `<!doctype html>
   const SPOT_CATEGORIES = [
     "電気街・PCパーツ", "アニメ・マンガ・同人", "ゲーム・フィギュア",
     "グルメ・カフェ", "ショッピング", "フィギュア・模型", "イベント・ライブ",
-    "観光・名所",
+    "観光・名所", "ホテル・宿泊",
   ]
 
   // lib/spots.ts の cuisineLabels と同期させること

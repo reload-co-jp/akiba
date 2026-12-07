@@ -125,6 +125,16 @@ const buildEateryOverview = (spot: Spot): string | undefined => {
   return sentences.join("")
 }
 
+/** "チェックイン 15:00／チェックアウト 11:00" → schema.org Hotel times. */
+const hotelTimes = (hours?: string) => {
+  const checkin = hours?.match(/チェックイン\s*(\d{1,2}:\d{2})/)?.[1]
+  const checkout = hours?.match(/チェックアウト\s*(\d{1,2}:\d{2})/)?.[1]
+  return {
+    ...(checkin ? { checkinTime: checkin } : {}),
+    ...(checkout ? { checkoutTime: checkout } : {}),
+  }
+}
+
 const Page = async ({ params }: Props) => {
   const { slug } = await params
   const spot = getSpotBySlug(slug)
@@ -154,6 +164,7 @@ const Page = async ({ params }: Props) => {
   // Restaurant is a subtype of LocalBusiness, so eating places get the richer
   // type (servesCuisine / priceRange) without losing the generic properties.
   const isEatery = spot.category === "グルメ・カフェ"
+  const isHotel = spot.category === "ホテル・宿泊"
   const scenes = isEatery ? getScenesForSpot(spot) : []
   const overview = isEatery ? buildEateryOverview(spot) : undefined
 
@@ -161,7 +172,9 @@ const Page = async ({ params }: Props) => {
     "@context": "https://schema.org",
     "@type": isEatery
       ? ["Restaurant", "Place", "LocalBusiness"]
-      : ["TouristAttraction", "Place", "LocalBusiness"],
+      : isHotel
+        ? ["Hotel", "Place", "LocalBusiness"]
+        : ["TouristAttraction", "Place", "LocalBusiness"],
     "@id": `${spotUrl}#place`,
     name: spot.name,
     description: spot.description,
@@ -182,9 +195,10 @@ const Page = async ({ params }: Props) => {
       { "@type": "Place", name: "神田" },
       { "@type": "Place", name: "末広町" },
     ],
-    ...(schemaOpeningHours(spot.hours)
+    ...(!isHotel && schemaOpeningHours(spot.hours)
       ? { openingHours: schemaOpeningHours(spot.hours) }
       : {}),
+    ...(isHotel ? hotelTimes(spot.hours) : {}),
     ...(isEatery && spot.cuisine?.length
       ? { servesCuisine: spot.cuisine.map(getCuisineLabel) }
       : {}),
@@ -422,7 +436,9 @@ const Page = async ({ params }: Props) => {
             )}
             {spot.hours && (
               <>
-                <dt style={{ color: "#8a6f63" }}>営業時間</dt>
+                <dt style={{ color: "#8a6f63" }}>
+                  {isHotel ? "チェックイン・アウト" : "営業時間"}
+                </dt>
                 <dd style={{ color: "#24312f", margin: 0 }}>{spot.hours}</dd>
               </>
             )}

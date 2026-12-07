@@ -2756,7 +2756,7 @@
     "id": 88,
     "name": "HOTEL EN-YO",
     "slug": "hotel-en-yo",
-    "category": "ショッピング",
+    "category": "ホテル・宿泊",
     "description": "秋葉原・神田佐久間町のアパートメントホテル。2026年5月18日開業。オフィスビルを転用した全6室の施設で、客室は約60平方メートル、1室最大6名まで滞在できる。ミッドセンチュリーモダン基調の内装で、グループでの秋葉原観光の拠点に向く。秋葉原駅徒歩6分、浅草橋駅徒歩7分。",
     "address": "東京都千代田区神田佐久間町3丁目21-6",
     "access": "JR秋葉原駅 徒歩5分",
@@ -2912,7 +2912,7 @@
     "id": 93,
     "name": "ファーストキャビン秋葉原",
     "slug": "first-cabin-akihabara",
-    "category": "ショッピング",
+    "category": "ホテル・宿泊",
     "description": "コンパクトホテル「ファーストキャビン」の秋葉原店。2021年から休業していたが、設備の一部リニューアルを経て2026年6月1日に再オープンした（旧称ファーストキャビン秋葉原昭和通り）。ロビーラウンジ、大浴場、シャワーブース、男女別フロアを備え、コインランドリーも5台に増設。",
     "address": "東京都千代田区神田佐久間町三丁目38",
     "access": "JR秋葉原駅 昭和通り口 徒歩5分",
@@ -3384,7 +3384,7 @@
     "id": 110,
     "name": "秋葉原ワシントンホテル",
     "slug": "washington-hotel-akihabara",
-    "category": "ショッピング",
+    "category": "ホテル・宿泊",
     "description": "秋葉原駅近くのビジネスホテル。客室窓から秋葉原〜神田間の線路を眺められる「レールビュー」の部屋や、Nゲージのジオラマを備えた鉄道コンセプトルーム「クハネ1304」がある。2026年9月には3階フロントロビーを駅舎風の内装に全面改装し、ジオラマも約14年ぶりにリニューアルした。",
     "address": "東京都千代田区神田佐久間町1-8-3",
     "access": "JR秋葉原駅 徒歩2分",
@@ -22016,6 +22016,193 @@
       "admission": "Free"
     },
     "id": 855,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "レム秋葉原",
+    "slug": "remm-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "阪急阪神第一ホテルグループの「眠り」をテーマにしたホテル。JR秋葉原駅中央改札口・つくばエクスプレス秋葉原駅に直結し、電気街へも徒歩約2分。全259室・全室禁煙で、1,800個以上のポケットコイルを使ったオリジナルベッドを備える。自動チェックイン機あり。",
+    "address": "東京都千代田区神田佐久間町1-6-5",
+    "access": "JR秋葉原駅 中央改札口 直結／つくばエクスプレス秋葉原駅 直結",
+    "hours": "チェックイン 14:00／チェックアウト 12:00",
+    "website": "https://www.hankyu-hotel.com/hotel/remm/akihabara",
+    "lat": 35.697826,
+    "lng": 139.773346,
+    "tags": [
+      "ホテル",
+      "駅直結",
+      "全室禁煙",
+      "中央口"
+    ],
+    "aliases": [
+      "remm秋葉原",
+      "レム 秋葉原"
+    ],
+    "en": {
+      "name": "remm Akihabara",
+      "description": "A sleep-focused hotel from the Hankyu Hanshin Daiichi Hotel Group, directly connected to the Central Gate of JR Akihabara Station and the Tsukuba Express. 259 non-smoking rooms.",
+      "access": "Directly connected to JR Akihabara Station (Central Gate) and Tsukuba Express",
+      "hours": "Check-in 14:00 / Check-out 12:00"
+    },
+    "id": 856,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "すえひろの湯 ドーミーイン秋葉原",
+    "slug": "dormy-inn-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "末広町駅から徒歩約1分のドーミーイン。最上階9階に露天風呂付きの男女別大浴場「すえひろの湯」があり、サウナも備える。朝食は海鮮や季節の丼などが並ぶビュッフェ。電気街の北側にあり、秋葉原駅からも徒歩約5分。",
+    "address": "東京都千代田区外神田4-12-5",
+    "access": "東京メトロ銀座線 末広町駅 徒歩約1分／JR秋葉原駅 徒歩約5分",
+    "hours": "チェックイン 15:00／チェックアウト 11:00",
+    "website": "https://dormy-hotels.com/dormyinn/hotels/akihabara/",
+    "lat": 35.702721,
+    "lng": 139.773285,
+    "tags": [
+      "ホテル",
+      "大浴場",
+      "サウナ",
+      "末広町"
+    ],
+    "aliases": [
+      "ドーミーイン秋葉原",
+      "ドーミーイン 秋葉原"
+    ],
+    "en": {
+      "name": "Dormy Inn Akihabara (Suehiro no Yu)",
+      "description": "A Dormy Inn one minute from Suehirocho Station, with a gender-separated public bath, outdoor bath and sauna on the top (9th) floor.",
+      "access": "1-minute walk from Suehirocho Station (Ginza Line); 5 minutes from JR Akihabara Station",
+      "hours": "Check-in 15:00 / Check-out 11:00"
+    },
+    "id": 857,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "スーパーホテルPremier秋葉原",
+    "slug": "super-hotel-premier-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "神田川沿いの柳原通りに建つスーパーホテルの上位ブランド。男女別の天然温泉「奥湯河原の湯」があり、15:00から翌朝9:30まで入浴できる。夕方にはウェルカムバー、朝は有料の健康朝食ビュッフェを用意。",
+    "address": "東京都千代田区神田須田町2-25-8",
+    "access": "JR秋葉原駅 昭和通り口 徒歩約5分",
+    "hours": "チェックイン 15:00／チェックアウト 10:00",
+    "website": "https://www.superhotel.co.jp/s_hotels/p_akiba/",
+    "lat": 35.696796,
+    "lng": 139.774002,
+    "tags": [
+      "ホテル",
+      "天然温泉",
+      "大浴場",
+      "神田川"
+    ],
+    "aliases": [
+      "天然温泉 奥湯河原の湯 スーパーホテルPremier秋葉原",
+      "スーパーホテル秋葉原"
+    ],
+    "en": {
+      "name": "Super Hotel Premier Akihabara",
+      "description": "A premium Super Hotel on the Kanda River with a natural hot-spring bath, Oku-Yugawara no Yu, open 15:00 to 9:30 the next morning.",
+      "access": "About 5 minutes from JR Akihabara Station (Showa-dori exit)",
+      "hours": "Check-in 15:00 / Check-out 10:00"
+    },
+    "id": 858,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "ホテルリソル秋葉原",
+    "slug": "hotel-resol-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "神田川沿い、秋葉原駅から歩いてすぐの14階建てホテル。全143室。館内のイタリアンレストラン「キャンティ・デュエ」で朝食ビュッフェを提供する。",
+    "address": "東京都千代田区神田須田町2-25-12",
+    "access": "JR・つくばエクスプレス秋葉原駅 徒歩約5分",
+    "hours": "チェックイン 15:00／チェックアウト 11:00",
+    "website": "https://visit-chiyoda.tokyo/app/spot/detail/901",
+    "lat": 35.696796,
+    "lng": 139.774002,
+    "tags": [
+      "ホテル",
+      "神田川"
+    ],
+    "aliases": [
+      "リソル秋葉原",
+      "ホテルリソル 秋葉原"
+    ],
+    "en": {
+      "name": "Hotel Resol Akihabara",
+      "description": "A 14-storey, 143-room hotel on the Kanda River a short walk from Akihabara Station, with an Italian restaurant serving a breakfast buffet.",
+      "access": "About 5 minutes from Akihabara Station (JR / Tsukuba Express)",
+      "hours": "Check-in 15:00 / Check-out 11:00"
+    },
+    "id": 859,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "NOHGA HOTEL AKIHABARA TOKYO",
+    "slug": "nohga-hotel-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "末広町と秋葉原の間、外神田3丁目に建つデザインホテル。地域の職人やアーティストとのコラボレーションを取り入れた空間づくりが特徴で、全118室。館内にはレストラン「PIZZERIA & BAR NOHGA」が入る。",
+    "address": "東京都千代田区外神田3-10-11",
+    "access": "東京メトロ銀座線 末広町駅 徒歩約3分／JR秋葉原駅 電気街口 徒歩約7分",
+    "hours": "チェックイン 15:00／チェックアウト 11:00",
+    "lat": 35.700886,
+    "lng": 139.770798,
+    "tags": [
+      "ホテル",
+      "デザインホテル",
+      "末広町"
+    ],
+    "aliases": [
+      "ノーガホテル秋葉原",
+      "NOHGA HOTEL 秋葉原"
+    ],
+    "en": {
+      "name": "NOHGA HOTEL AKIHABARA TOKYO",
+      "description": "A 118-room design hotel in Sotokanda 3-chome between Suehirocho and Akihabara, with PIZZERIA & BAR NOHGA on the ground floor.",
+      "access": "About 3 minutes from Suehirocho Station (Ginza Line)",
+      "hours": "Check-in 15:00 / Check-out 11:00"
+    },
+    "id": 860,
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "name": "UNDER RAILWAY HOTEL AKIHABARA",
+    "slug": "under-railway-hotel-akihabara",
+    "category": "ホテル・宿泊",
+    "description": "JR秋葉原駅と御徒町駅の間、山手線・京浜東北線の高架下に建つホテル。2k540 AKI-OKA ARTISANやSEEKBASEなど高架下の商業施設に近く、鉄道の高架下という立地そのものが特徴。",
+    "address": "東京都千代田区神田練塀町15-1",
+    "access": "JR秋葉原駅 徒歩約5分／JR御徒町駅 徒歩約7分",
+    "hours": "チェックイン 15:00／チェックアウト 10:00",
+    "website": "https://visit-chiyoda.tokyo/app/spot/detail/671",
+    "lat": 35.70071,
+    "lng": 139.774033,
+    "tags": [
+      "ホテル",
+      "高架下",
+      "昭和通り"
+    ],
+    "aliases": [
+      "アンダーレイルウェイホテル秋葉原",
+      "UNDER RAILWAY HOTEL 秋葉原"
+    ],
+    "en": {
+      "name": "UNDER RAILWAY HOTEL AKIHABARA",
+      "description": "A hotel built under the JR elevated tracks between Akihabara and Okachimachi stations, close to the 2k540 and SEEKBASE under-track shopping areas.",
+      "access": "About 5 minutes from JR Akihabara Station",
+      "hours": "Check-in 15:00 / Check-out 10:00"
+    },
+    "id": 861,
     "tier": "A",
     "dataSource": "manual",
     "lastVerified": "2026-12-07"
