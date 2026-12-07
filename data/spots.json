@@ -21595,7 +21595,15 @@
     "id": 843,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/kanda-myojin.jpg",
+      "alt": "神田明神の境内（斎務所と神楽殿）",
+      "width": 1280,
+      "height": 750,
+      "sourceLabel": "Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saimu-sho_and_Kagura-den_of_Kanda-Myojin,_Soto-Kanda,_Chiyoda,_Tokyo,_Japan,_2024_May.jpg"
+    }
   },
   {
     "name": "ドン・キホーテ秋葉原店",
@@ -21702,7 +21710,15 @@
     "id": 846,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/nikolai-do.jpg",
+      "alt": "ニコライ堂（東京復活大聖堂）の外観",
+      "width": 1280,
+      "height": 1089,
+      "sourceLabel": "Wikimedia Commons (CC BY-SA 4.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Resurrection_Cathedral,_Tokyo,_North_view_20190422_1.jpg"
+    }
   },
   {
     "name": "湯島聖堂",
@@ -21737,7 +21753,15 @@
     "id": 847,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/yushima-seido.jpg",
+      "alt": "湯島聖堂の石段と大成殿方面",
+      "width": 1280,
+      "height": 960,
+      "sourceLabel": "Wikimedia Commons (CC0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushima_Seido_stone_steps_2024-02-15.jpg"
+    }
   },
   {
     "name": "秋葉原 中央通り歩行者天国",
@@ -21953,7 +21977,15 @@
     "id": 853,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/akihabara-radio-center.jpg",
+      "alt": "秋葉原ラジオセンターの店頭に並ぶ電子部品",
+      "width": 1280,
+      "height": 853,
+      "sourceLabel": "Wikimedia Commons (CC BY-SA 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akihabara_Radio_Center_-_2013-06-15_15.35.29_(by_Keiichi_Yasu).jpg"
+    }
   },
   {
     "name": "柳森神社",
@@ -21986,7 +22018,15 @@
     "id": 854,
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-07"
+    "lastVerified": "2026-12-07",
+    "image": {
+      "src": "/images/spots/yanagimori-jinja.jpg",
+      "alt": "柳森神社の境内社・福寿社（おたぬきさん）",
+      "width": 1280,
+      "height": 960,
+      "sourceLabel": "Wikimedia Commons (CC BY 2.0)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanuki_Shrine_@_Yanagimori_Shrine_@_Kanda_(13783147604).jpg"
+    }
   },
   {
     "name": "万世橋（神田川）",
