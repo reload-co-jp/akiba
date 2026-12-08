@@ -978,6 +978,37 @@ body {
   color: #24312f;
 }
 
+.article-content table {
+  border-collapse: collapse;
+  color: #3f5851;
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-content th,
+.article-content td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 0.625rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-content th {
+  background: #f7f4ef;
+  color: #24312f;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.article-content tbody tr:nth-child(even) td {
+  background: #fcfbf8;
+}
+
 .breadcrumb {
   margin-bottom: 1.5rem;
 }
