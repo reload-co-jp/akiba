@@ -3960,19 +3960,19 @@
   },
   {
     "id": 139,
-    "name": "呑み処ひろし",
+    "name": "呑処ひろし 秋葉原店",
     "slug": "osm-node-1915346968",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの居酒屋",
+    "description": "外神田3丁目のビル地下にある居酒屋。17時から19時まではタイムサービスで、生ビールを含むドリンク全品が250円になる。通常価格は生ビール（アサヒスーパードライ）550円、ウイスキー500円、日本酒600円（いずれも税込）。昼はランチ営業もある。",
     "lat": 35.69998,
     "lng": 139.770307,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/1915346968",
     "cuisine": [
       "izakaya"
     ],
-    "address": "東京都千代田区外神田3-1-12",
+    "address": "東京都千代田区外神田3-1-12 B1F",
     "addressSource": "gsi-reverse",
     "hours": "17:00〜23:30（L.O.22:00）、ランチ11:30〜14:00",
     "closed": "日曜・祝日",
@@ -3984,8 +3984,16 @@
       "copyrightRisk": true
     },
     "tags": [
+      "大衆酒場",
+      "ハッピーアワー",
       "電気街"
-    ]
+    ],
+    "aliases": [
+      "呑み処ひろし",
+      "呑処ひろし"
+    ],
+    "access": "JR秋葉原駅 電気街口 徒歩約3分",
+    "lastVerified": "2026-12-08"
   },
   {
     "id": 140,
@@ -5038,23 +5046,31 @@
   },
   {
     "id": 183,
-    "name": "天狗",
+    "name": "旬鮮酒場 天狗 秋葉原中央口店",
     "slug": "osm-node-2292247523",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの居酒屋",
+    "description": "居酒屋チェーン「天狗」の秋葉原中央口店。伝統の名物「肉豆富」（539円）やサイコロステーキ（979円）、旬の刺身盛りなどを出す。生ビール（サッポロ黒ラベル）は649円、ハイボール・レモンサワーは495円（いずれも税込）。",
     "lat": 35.697367,
     "lng": 139.773498,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/2292247523",
-    "address": "東京都千代田区神田佐久間町一丁目8-2 第一阿部ビル",
+    "address": "東京都千代田区神田佐久間町1-8 ニュー千代田ビルB1F",
     "cuisine": [
       "izakaya"
     ],
     "hours": "月〜土・祝前日 14:00〜23:00 / 日・祝 14:00〜22:00",
     "tags": [
+      "大衆酒場",
+      "チェーン",
       "昭和通り"
-    ]
+    ],
+    "aliases": [
+      "天狗",
+      "旬鮮酒場天狗 秋葉原中央口店"
+    ],
+    "access": "JR秋葉原駅 中央改札口 徒歩約2分",
+    "lastVerified": "2026-12-08"
   },
   {
     "id": 184,
@@ -5135,19 +5151,28 @@
     "name": "立ち呑み 串吟",
     "slug": "osm-node-2383032943",
     "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのバー",
+    "description": "神田佐久間町の立ち飲みの串焼き店。「極上！30秒レバー」（150円）やねぎ間（250円）などの串焼きを、生ビール（神泡のザ・プレミアム・モルツ）638円、サワー類460円（いずれも税込）とあわせて楽しめる。神田須田町の「串吟 3号店」とは別店舗。",
     "lat": 35.697355,
     "lng": 139.773613,
-    "tier": "B",
+    "tier": "A",
     "dataSource": "osm",
     "osmId": "node/2383032943",
     "address": "東京都千代田区神田佐久間町1-8-4",
     "cuisine": [
+      "izakaya",
+      "yakitori",
       "bar"
     ],
     "tags": [
+      "立ち飲み",
+      "焼き鳥",
       "昭和通り"
-    ]
+    ],
+    "aliases": [
+      "串吟 秋葉原店"
+    ],
+    "access": "JR秋葉原駅 昭和通り口 徒歩約3分",
+    "lastVerified": "2026-12-08"
   },
   {
     "id": 188,
@@ -22396,5 +22421,59 @@
       "description": "The Akihabara branch of Sharin, a sister brand of the popular tsukemen shop Rokurinsha. Opened at the end of October 2025 near Suehirocho Station, it serves thick noodles with a rich pork-and-seafood dipping broth.",
       "access": "A short walk from Suehirocho Station (Tokyo Metro Ginza Line)"
     }
+  },
+  {
+    "id": 864,
+    "name": "金子屋（神田佐久間町）",
+    "slug": "kaneko-ya-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "神田佐久間町のAOIビル1階にある焼きとんの大衆酒場。開店からハッピーアワーがあり、平日は18時30分、土日祝は17時まで、ハイボールやサワー類が200円、生ホッピーが220円（税込）になる。席料制でお通しはない。秋葉原UDXの「金子屋 電気街口店」とは別店舗。",
+    "address": "東京都千代田区神田佐久間町2-11 AOIビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分 / 東京メトロ日比谷線 秋葉原駅 徒歩3分",
+    "hours": "月〜金 16:00〜 / 土日祝 14:00〜",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-08",
+    "cuisine": [
+      "izakaya",
+      "yakitori"
+    ],
+    "lat": 35.6978,
+    "lng": 139.7764,
+    "tags": [
+      "大衆酒場",
+      "やきとん",
+      "ハッピーアワー",
+      "昼飲み",
+      "昭和通り"
+    ],
+    "aliases": [
+      "金子屋 AOIビル店"
+    ]
+  },
+  {
+    "id": 865,
+    "name": "鉄板焼 かもめ食堂 ヨドバシAkiba店",
+    "slug": "kamome-shokudo-yodobashi-akiba",
+    "category": "グルメ・カフェ",
+    "description": "ヨドバシAkiba 8階レストラン街の鉄板焼き居酒屋。19時までのハッピーアワーでレモンサワー・ハイボールが198円、6種から選べるビール大瓶が495円（いずれも税込）になり、昼飲みにも使える。60分748円からの単品飲み放題があり、お通し・席料はかからない（2026年2月時点）。",
+    "address": "東京都千代田区神田花岡町1-1 ヨドバシAkiba 8F",
+    "access": "JR秋葉原駅 昭和通り口 直結",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-08",
+    "cuisine": [
+      "izakaya"
+    ],
+    "lat": 35.698639,
+    "lng": 139.774612,
+    "tags": [
+      "ハッピーアワー",
+      "昼飲み",
+      "中央口"
+    ],
+    "aliases": [
+      "かもめ食堂 ヨドバシAkiba店"
+    ]
   }
 ]
