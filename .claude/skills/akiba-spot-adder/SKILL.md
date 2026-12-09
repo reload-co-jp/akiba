@@ -34,7 +34,7 @@ Redirect long output to a file under the scratchpad and read it if a hook eats s
 4. **Area tag** with `spot.py area "<address>"` (see Area Tags). Cross-check against the `NEARBY` spots from dedup.
 5. **Image**: use the official site's og:image or a storefront/lead image from the official site. Save with `spot.py image`. Skip the image when the only candidate is a logo-less banner of unrelated content, a third-party user photo, or anything clearly copyrighted by someone else unrelated to the shop (`image` is optional; a placeholder is shown).
 6. **Write the entry** (see Entry Format). New spots go at the end of the array with `next-id`.
-7. **Validate**: `pnpm run validate:spots`. Fix every error. Review warnings mentioning your slug (same-address warnings are fine for different tenants). Run `pnpm build` only if the user asks or several spots were added in one batch.
+7. **Validate**: `pnpm run validate:spots 2>&1 | grep -E "<slug>|<id>|FATAL"`. The data already has unrelated errors (old tier A spots without `access`), so the exit code is not a signal: fix every error that names your slug, and do not touch other spots unless asked. Review warnings mentioning your slug (same-address warnings are fine for different tenants). Run `pnpm build` only if the user asks or several spots were added in one batch.
 8. **Report** to the user: added/updated spot (id, slug, `/spots/<slug>/`), the facts you could not confirm, and the image source.
 
 ## Source Rules
@@ -122,4 +122,4 @@ Outside these (上野・御徒町・神保町 etc.) add no area tag and confirm 
 - [ ] `address` + `access` present, coordinates inside Akihabara
 - [ ] `cuisine` keys exist in `cuisineLabels`; tags reuse existing spellings; one area tag
 - [ ] Image saved via `spot.py image` (or intentionally omitted) and `width`/`height` set
-- [ ] `pnpm run validate:spots` clean
+- [ ] `pnpm run validate:spots` shows no error for the new/updated slug
