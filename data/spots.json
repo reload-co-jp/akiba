@@ -9363,26 +9363,20 @@
     "name": "やきとん酒場 秋葉原とら八",
     "slug": "osm-node-5702452120",
     "category": "グルメ・カフェ",
-    "description": "朝挽きの豚もつを職人が串打ちし、炭火で焼くやきとんが看板の老舗酒場。串は1本150円からで、まぐろのぶつ切りや和牛すじの煮込み豆腐など手作りの一品もそろう。3フロア150席の大箱で、3階は全席掘りごたつの座敷。最大50名ほどの宴会や飲み放題付きコースにも対応する。",
-    "lat": 35.698412,
-    "lng": 139.775978,
+    "description": "JR秋葉原駅昭和通り口から1分の場所にあるやきとん酒場。朝挽きのもつを職人が炭火で焼くやきとんが看板で、名物の和牛すじの煮込み豆腐や肉みそ野菜盛りなど手作りの一品もそろう。1〜3階の計150席で、1階はカウンターとテーブル、3階は掘りごたつ座敷と半個室。1階は禁煙、2・3階は加熱式たばこのみ喫煙できる。150分飲み放題付きの宴会コース（4,500円〜）もある。",
+    "address": "東京都千代田区神田佐久間町2-17",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分 / 東京メトロ日比谷線秋葉原駅 徒歩1分 / 都営新宿線岩本町駅 徒歩3分",
+    "hours": "月〜土 16:00〜23:20・日祝 16:00〜23:00",
+    "closed": "年末年始",
+    "website": "https://torahachi.jp/store/akihabara/",
     "tier": "A",
     "dataSource": "osm",
     "osmId": "node/5702452120",
+    "addressSource": "gsi-reverse",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "izakaya"
     ],
-    "address": "東京都千代田区神田佐久間町2-17",
-    "addressSource": "gsi-reverse",
-    "hours": "月〜土16:00〜23:20 / 日祝16:00〜23:00",
-    "closed": "無休（年末年始は休み）",
-    "image": {
-      "src": "/images/spots/akihabara-toraya-kandasakumacho.jpg",
-      "alt": "秋葉原とら八の焼きとん料理",
-      "sourceLabel": "ぐるなび 投稿写真",
-      "sourceUrl": "https://rimage.gnst.jp/rest/img/1bpfzn7w0000/s_0nei.jpg",
-      "copyrightRisk": true
-    },
     "tags": [
       "やきとん",
       "串焼き",
@@ -9392,10 +9386,21 @@
       "昭和通り"
     ],
     "aliases": [
-      "とら八"
+      "とら八",
+      "秋葉原とら八",
+      "やきとん酒場 とら八",
+      "Torahachi"
     ],
-    "access": "JR秋葉原駅 徒歩1分 / 東京メトロ日比谷線秋葉原駅 徒歩1分 / 都営新宿線岩本町駅 徒歩3分",
-    "lastVerified": "2026-12-03"
+    "lat": 35.698412,
+    "lng": 139.775978,
+    "image": {
+      "src": "/images/spots/torahachi-akihabara.jpg",
+      "alt": "秋葉原とら八 1階の店内",
+      "width": 1170,
+      "height": 600,
+      "sourceLabel": "とら八 公式サイト",
+      "sourceUrl": "https://torahachi.jp/store/akihabara/"
+    }
   },
   {
     "id": 368,
