@@ -22823,5 +22823,40 @@
       "sourceLabel": "秋葉原ロンドベル 公式サイト",
       "sourceUrl": "https://londobellakb.wixsite.com/londobell/about-9"
     }
+  },
+  {
+    "id": 873,
+    "name": "JY03 BASE",
+    "slug": "jy03-base-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口側、第3東ビルの地下1階にあるショットバー。「本格カクテルが飲めるオタクに優しいバー」を掲げ、カクテルやウイスキーのほかモクテルも用意する。店名のJY03は山手線秋葉原駅の駅ナンバリングと同じで、2019年10月31日に開店した。オンラインショップでオリジナルグッズも販売している。",
+    "address": "東京都千代田区神田平河町1 第3東ビルB1",
+    "access": "東京メトロ日比谷線秋葉原駅 4番出口 徒歩1分 / JR秋葉原駅 昭和通り口 徒歩約3分",
+    "website": "https://x.com/jy03base",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "バー",
+      "ウイスキー",
+      "岩本町"
+    ],
+    "aliases": [
+      "JY03BASE",
+      "JY03 B@SE"
+    ],
+    "lat": 35.69783,
+    "lng": 139.775803,
+    "image": {
+      "src": "/images/spots/jy03-base-akihabara.jpg",
+      "alt": "JY03 BASEの公式ビジュアル",
+      "width": 1200,
+      "height": 1200,
+      "sourceLabel": "JY03 BASE 公式ショップ",
+      "sourceUrl": "https://jy03base.thebase.in/"
+    }
   }
 ]
