@@ -16788,36 +16788,41 @@
     "name": "黒潮 秋葉原店",
     "slug": "kuroshio-akihabara",
     "category": "グルメ・カフェ",
-    "description": "産直鮮魚と炉端焼き、全国の銘柄日本酒を出す完全個室の海鮮居酒屋。秋葉原駅昭和通り口から徒歩2分、神田佐久間町2丁目のビル地下1階にある。名物の浜焼きサバや朝〆鮮魚の3点盛り、厚切り牛タン焼きが看板で、おでんの食べ放題もある。50席で4〜15名用の個室を備え、60名まで貸切できる。",
+    "description": "産直鮮魚と旬の炉端焼きを、47都道府県の銘柄日本酒と合わせる完全個室の海鮮居酒屋。昭和通り口から徒歩2分、神田佐久間町2丁目のビル地下1階にある。博多あご出汁おでんの盛り合わせが2時間食べ放題になるプランがあり、豊洲直送の本まぐろ中落ちは数量限定の名物。50席で4〜15名用の個室を備え、60名まで貸切できる。全席喫煙可。",
     "address": "東京都千代田区神田佐久間町2-13-27 B1",
-    "hours": "月〜金・祝前日 16:00〜23:30 / 土日祝 15:00〜23:30",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅 徒歩1分 / つくばエクスプレス 秋葉原駅 徒歩2分",
+    "hours": "月〜金・祝前日 16:00〜23:30 / 土日祝 15:00〜23:30（料理L.O.22:00）",
+    "closed": "12月31日・1月1日",
+    "website": "https://kuroshio-akihabara.owst.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-03",
-    "website": "https://kuroshio-akiba.owst.jp/",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "seafood",
       "izakaya"
     ],
-    "image": {
-      "src": "/images/spots/kuroshio-akihabara.jpg",
-      "alt": "黒潮 秋葉原店",
-      "width": 96,
-      "height": 96,
-      "sourceUrl": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/syiaohc0/79634188/gp0f.jpg"
-    },
-    "lat": 35.6983,
-    "lng": 139.7764,
     "tags": [
       "海鮮",
       "炉端焼き",
       "日本酒",
+      "おでん",
       "個室",
-      "飲み放題",
       "昭和通り"
     ],
-    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅 徒歩1分",
-    "closed": "12月31日・1月1日"
+    "aliases": [
+      "黒潮 秋葉原",
+      "完全個室 黒潮 秋葉原店"
+    ],
+    "lat": 35.6983,
+    "lng": 139.7764,
+    "image": {
+      "src": "/images/spots/kuroshio-akihabara-course.jpg",
+      "alt": "黒潮 秋葉原店の宴会料理",
+      "width": 800,
+      "height": 800,
+      "sourceLabel": "黒潮 秋葉原店 公式サイト",
+      "sourceUrl": "https://kuroshio-akihabara.owst.jp/"
+    }
   },
   {
     "id": 672,
