@@ -23331,5 +23331,43 @@
     ],
     "lat": 35.69706,
     "lng": 139.77713
+  },
+  {
+    "id": 885,
+    "name": "やきとり wine 炭葡萄",
+    "slug": "sumibudo-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原周辺でワインをテーマにした店を展開する葡萄屋グループの焼き鳥店。炭火で焼く串を、ワインに合わせて楽しめる。希少部位の串や季節の野菜串、変わり串があり、日本酒や焼酎も置いている。炭火焼きの7本串コースは2,530円（税込）。",
+    "address": "東京都千代田区神田佐久間町2-4 平田ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩約3分",
+    "website": "https://www.budouya-wine.com/sumibudo.html",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "焼き鳥",
+      "ワイン",
+      "昭和通り"
+    ],
+    "aliases": [
+      "炭葡萄",
+      "やきとりワイン炭葡萄",
+      "やきとりwine炭葡萄",
+      "すみぶどう"
+    ],
+    "lat": 35.697426,
+    "lng": 139.776199,
+    "image": {
+      "src": "/images/spots/sumibudo-kandasakumacho.jpg",
+      "alt": "やきとり wine 炭葡萄の公式ビジュアル",
+      "width": 1000,
+      "height": 667,
+      "sourceLabel": "やきとり wine 炭葡萄 公式サイト",
+      "sourceUrl": "https://www.budouya-wine.com/sumibudo.html"
+    }
   }
 ]
