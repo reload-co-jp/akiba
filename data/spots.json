@@ -9363,26 +9363,20 @@
     "name": "やきとん酒場 秋葉原とら八",
     "slug": "osm-node-5702452120",
     "category": "グルメ・カフェ",
-    "description": "朝挽きの豚もつを職人が串打ちし、炭火で焼くやきとんが看板の老舗酒場。串は1本150円からで、まぐろのぶつ切りや和牛すじの煮込み豆腐など手作りの一品もそろう。3フロア150席の大箱で、3階は全席掘りごたつの座敷。最大50名ほどの宴会や飲み放題付きコースにも対応する。",
-    "lat": 35.698412,
-    "lng": 139.775978,
+    "description": "JR秋葉原駅昭和通り口から1分の場所にあるやきとん酒場。朝挽きのもつを職人が炭火で焼くやきとんが看板で、名物の和牛すじの煮込み豆腐や肉みそ野菜盛りなど手作りの一品もそろう。1〜3階の計150席で、1階はカウンターとテーブル、3階は掘りごたつ座敷と半個室。1階は禁煙、2・3階は加熱式たばこのみ喫煙できる。150分飲み放題付きの宴会コース（4,500円〜）もある。",
+    "address": "東京都千代田区神田佐久間町2-17",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分 / 東京メトロ日比谷線秋葉原駅 徒歩1分 / 都営新宿線岩本町駅 徒歩3分",
+    "hours": "月〜土 16:00〜23:20・日祝 16:00〜23:00",
+    "closed": "年末年始",
+    "website": "https://torahachi.jp/store/akihabara/",
     "tier": "A",
     "dataSource": "osm",
     "osmId": "node/5702452120",
+    "addressSource": "gsi-reverse",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "izakaya"
     ],
-    "address": "東京都千代田区神田佐久間町2-17",
-    "addressSource": "gsi-reverse",
-    "hours": "月〜土16:00〜23:20 / 日祝16:00〜23:00",
-    "closed": "無休（年末年始は休み）",
-    "image": {
-      "src": "/images/spots/akihabara-toraya-kandasakumacho.jpg",
-      "alt": "秋葉原とら八の焼きとん料理",
-      "sourceLabel": "ぐるなび 投稿写真",
-      "sourceUrl": "https://rimage.gnst.jp/rest/img/1bpfzn7w0000/s_0nei.jpg",
-      "copyrightRisk": true
-    },
     "tags": [
       "やきとん",
       "串焼き",
@@ -9392,10 +9386,21 @@
       "昭和通り"
     ],
     "aliases": [
-      "とら八"
+      "とら八",
+      "秋葉原とら八",
+      "やきとん酒場 とら八",
+      "Torahachi"
     ],
-    "access": "JR秋葉原駅 徒歩1分 / 東京メトロ日比谷線秋葉原駅 徒歩1分 / 都営新宿線岩本町駅 徒歩3分",
-    "lastVerified": "2026-12-03"
+    "lat": 35.698412,
+    "lng": 139.775978,
+    "image": {
+      "src": "/images/spots/torahachi-akihabara.jpg",
+      "alt": "秋葉原とら八 1階の店内",
+      "width": 1170,
+      "height": 600,
+      "sourceLabel": "とら八 公式サイト",
+      "sourceUrl": "https://torahachi.jp/store/akihabara/"
+    }
   },
   {
     "id": 368,
@@ -14300,36 +14305,47 @@
     "name": "香福味坊",
     "slug": "osm-node-13364005451",
     "category": "グルメ・カフェ",
-    "description": "ガチ中華を提供する中華料理店。東北・広東・四川料理を扱う。秋葉原駅昭和通り口から徒歩1分。Chiyoda Terrace B1にあり、106席を備える。神田佐久間町にある。",
-    "lat": 35.697921,
-    "lng": 139.775239,
-    "website": "https://www.ajibo.tokyo/",
-    "image": {
-      "src": "/images/spots/osm-node-13364005451.jpg",
-      "alt": "香福味坊の店舗写真",
-      "width": 640,
-      "height": 427,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/251601/640x640_rect_7d9dd9c87d4d9fc88b8a5359b09efe91.jpg",
-      "copyrightRisk": true
-    },
+    "description": "神田の「味坊」を起点にガチ中華店を展開する味坊集団が、全店舗の要素を詰め込んだ「テーマパーク」として2022年6月に開いた中華料理店。1日22時間営業で、早点（中国式朝食）から昼・夜の定食や一品料理、深夜の一杯まで利用できる。Chiyoda Terraceの地下にあり、106席の店内では羊の丸焼きが並ぶ大卓の宴会もできる。",
+    "address": "東京都千代田区神田佐久間町1-21 Chiyoda Terrace B1",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "hours": "朝食7:00〜10:00（L.O.9:30）/ ランチ11:00〜17:00 / ディナー17:00〜23:00 / 深夜23:00〜翌5:00（L.O.4:30）",
+    "closed": "無休",
+    "website": "https://www.ajibo.tokyo/shop/xiangfu.php",
     "tier": "A",
     "dataSource": "osm",
     "osmId": "node/13364005451",
-    "hours": "朝食7:00〜10:00（L.O.9:30）/ ランチ11:00〜17:00 / ディナー17:00〜23:00 / 深夜23:00〜翌5:00（L.O.4:30）",
+    "addressSource": "gsi-reverse",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "chinese"
     ],
-    "address": "東京都千代田区神田佐久間町1-21 Chiyoda Terrace B1",
-    "addressSource": "gsi-reverse",
+    "tags": [
+      "中華",
+      "モーニング",
+      "深夜営業",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "香福味坊 秋葉原",
+      "シャンフーアジボウ",
+      "コウフクアジボウ",
+      "味坊 秋葉原"
+    ],
+    "lat": 35.697921,
+    "lng": 139.775239,
+    "image": {
+      "src": "/images/spots/xiangfu-ajibo-official.png",
+      "alt": "香福味坊の店内と料理",
+      "width": 1400,
+      "height": 543,
+      "sourceLabel": "味坊集団 公式サイト",
+      "sourceUrl": "https://www.ajibo.tokyo/shop/xiangfu.php"
+    },
     "editorComment": {
       "text": "本場の中国料理が楽しめます。\n週替りのメニューが味わえるランチもおすすめ。",
       "authorId": 2
-    },
-    "lastVerified": "2026-09-02",
-    "tags": [
-      "昭和通り"
-    ]
+    }
   },
   {
     "id": 577,
@@ -14769,9 +14785,21 @@
       "ランチ",
       "昭和通り"
     ],
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-09",
     "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅1番出口 徒歩2分 / 都営新宿線 岩本町駅A4出口 徒歩4分",
-    "closed": "無休"
+    "closed": "無休",
+    "aliases": [
+      "陳家私菜",
+      "CHINKASHISAI 秋葉原店"
+    ],
+    "image": {
+      "src": "/images/spots/chinke-shisai-akihabara.jpg",
+      "alt": "陳家私菜 秋葉原店の店内",
+      "width": 1200,
+      "height": 600,
+      "sourceLabel": "陳家私菜 公式サイト",
+      "sourceUrl": "https://chin-z.com/秋葉原店/"
+    }
   },
   {
     "id": 598,
@@ -15651,32 +15679,40 @@
     "name": "I Love Gyoza アキバの竜王 秋葉原総本店",
     "slug": "ilovegyoza-akihabara",
     "category": "グルメ・カフェ",
-    "description": "手作り餃子や本格中華が中心。餃子を含む食べ放題と生ビール付き飲み放題の宴会プランも提供、東京都千代田区神田佐久間町3-37 MK佐久間町ビル1Fに位置する。",
+    "description": "昭和通り口側の路地裏にある、竜をモチーフにした派手な看板が目印の中華居酒屋。看板の竜王餃子は国産の野菜と肉を使い、餡から店で手作りする。餃子を含む30品の食べ放題に2時間飲み放題が付いたプラン（2,980円）や3,500円からのコースがあり、43席の店内は35〜50名で貸切もできる。全席喫煙可。",
     "address": "東京都千代田区神田佐久間町3-37 MK佐久間町ビル1F",
-    "hours": "月〜木 16:00〜23:30／金・祝前日 16:00〜翌3:00／土 14:00〜23:30／日祝 14:00〜23:00",
-    "lat": 35.698345,
-    "lng": 139.777634,
-    "image": {
-      "src": "/images/spots/ilovegyoza-akihabara.jpg",
-      "alt": "I Love Gyoza アキバの竜王 秋葉原総本店の店舗写真",
-      "width": 640,
-      "height": 359,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/356103/640x640_rect_43c1b2e018fe85a53e6adc2df698426c.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "餃子",
-      "中華",
-      "食べ放題",
-      "昭和通り"
-    ],
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "月〜木 16:00〜23:30 / 金・祝前日 16:00〜翌3:00 / 土 14:00〜23:30 / 日祝 14:00〜23:00",
+    "closed": "年末年始（12月31日〜1月3日）",
+    "website": "https://ilovegyoza.owst.jp/",
+    "tier": "A",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "chinese",
       "gyoza"
     ],
-    "tier": "A",
-    "lastVerified": "2026-08-27"
+    "tags": [
+      "餃子",
+      "中華",
+      "食べ放題",
+      "飲み放題",
+      "喫煙可",
+      "昭和通り"
+    ],
+    "aliases": [
+      "アキバの竜王",
+      "I Love Gyoza アキバの竜王"
+    ],
+    "lat": 35.698345,
+    "lng": 139.777634,
+    "image": {
+      "src": "/images/spots/ilovegyoza-akihabara-storefront.webp",
+      "alt": "I Love Gyoza アキバの竜王 秋葉原総本店の外観",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "I Love Gyoza アキバの竜王 公式サイト",
+      "sourceUrl": "https://ilovegyoza.owst.jp/"
+    }
   },
   {
     "id": 633,
@@ -16268,34 +16304,40 @@
     "name": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店",
     "slug": "uotan-kandasakumacho",
     "category": "グルメ・カフェ",
-    "description": "「俺の」シリーズの割烹業態で、本鮪や創作料理、炭火で焼く魚串などを出す和食店。秋葉原駅昭和通り口から徒歩3分、大きな窓が目印のビルの1階にある。個室を備え、宴会は最大40名まで対応。土日祝は昼12時から通しで営業し、不定休。",
+    "description": "「俺の」シリーズの割烹業態で、本鮪を使った刺身や創作料理、炭火で焼き上げる魚串を出す和食店。中トロや赤身を盛り込んだ名物の豪華魚盛りがあり、プレミアム日本酒もそろえる。飲み放題はビール・焼酎・日本酒・ワインなど約60種。店内に個室があり、季節の鍋付きなどの宴会コースもある。土日祝は昼12時から通しで営業する。",
     "address": "東京都千代田区神田佐久間町2-11 JD秋葉原ビル1F",
-    "hours": "月〜金 17:00〜23:00／土日祝 12:00〜23:00",
-    "lat": 35.697803,
-    "lng": 139.776352,
+    "access": "JR秋葉原駅 昭和通り口 徒歩約3分",
+    "hours": "月〜金 17:00〜23:00 / 土日祝 12:00〜23:00 / 祝前日 16:00〜23:00（料理L.O.22:00）",
+    "closed": "不定休",
     "website": "https://uozumi-akihabara.com/",
-    "image": {
-      "src": "/images/spots/uotan-kandasakumacho.jpg",
-      "alt": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店の店舗写真",
-      "width": 640,
-      "height": 360,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/326036/640x640_rect_c4ab9714bb1948aaabadfb4d6a699e2e.jpg",
-      "copyrightRisk": true
-    },
+    "tier": "A",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "seafood",
+      "izakaya"
+    ],
     "tags": [
       "本鮪",
       "炭火焼き",
       "割烹",
-      "昭和通り",
-      "個室"
+      "個室",
+      "昭和通り"
     ],
-    "cuisine": [
-      "izakaya"
+    "aliases": [
+      "うお炭 秋葉原店",
+      "うお炭 uozumi 秋葉原店",
+      "俺の割烹 うお炭"
     ],
-    "tier": "A",
-    "lastVerified": "2026-12-02",
-    "closed": "不定休"
+    "lat": 35.697803,
+    "lng": 139.776352,
+    "image": {
+      "src": "/images/spots/uotan-kandasakumacho-uomori.jpg",
+      "alt": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店の豪華魚盛り",
+      "width": 1300,
+      "height": 867,
+      "sourceLabel": "うお炭 秋葉原店 公式サイト",
+      "sourceUrl": "https://uozumi-akihabara.com/"
+    }
   },
   {
     "id": 653,
@@ -16762,36 +16804,41 @@
     "name": "黒潮 秋葉原店",
     "slug": "kuroshio-akihabara",
     "category": "グルメ・カフェ",
-    "description": "産直鮮魚と炉端焼き、全国の銘柄日本酒を出す完全個室の海鮮居酒屋。秋葉原駅昭和通り口から徒歩2分、神田佐久間町2丁目のビル地下1階にある。名物の浜焼きサバや朝〆鮮魚の3点盛り、厚切り牛タン焼きが看板で、おでんの食べ放題もある。50席で4〜15名用の個室を備え、60名まで貸切できる。",
+    "description": "産直鮮魚と旬の炉端焼きを、47都道府県の銘柄日本酒と合わせる完全個室の海鮮居酒屋。昭和通り口から徒歩2分、神田佐久間町2丁目のビル地下1階にある。博多あご出汁おでんの盛り合わせが2時間食べ放題になるプランがあり、豊洲直送の本まぐろ中落ちは数量限定の名物。50席で4〜15名用の個室を備え、60名まで貸切できる。全席喫煙可。",
     "address": "東京都千代田区神田佐久間町2-13-27 B1",
-    "hours": "月〜金・祝前日 16:00〜23:30 / 土日祝 15:00〜23:30",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅 徒歩1分 / つくばエクスプレス 秋葉原駅 徒歩2分",
+    "hours": "月〜金・祝前日 16:00〜23:30 / 土日祝 15:00〜23:30（料理L.O.22:00）",
+    "closed": "12月31日・1月1日",
+    "website": "https://kuroshio-akihabara.owst.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-03",
-    "website": "https://kuroshio-akiba.owst.jp/",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "seafood",
       "izakaya"
     ],
-    "image": {
-      "src": "/images/spots/kuroshio-akihabara.jpg",
-      "alt": "黒潮 秋葉原店",
-      "width": 96,
-      "height": 96,
-      "sourceUrl": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/syiaohc0/79634188/gp0f.jpg"
-    },
-    "lat": 35.6983,
-    "lng": 139.7764,
     "tags": [
       "海鮮",
       "炉端焼き",
       "日本酒",
+      "おでん",
       "個室",
-      "飲み放題",
       "昭和通り"
     ],
-    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅 徒歩1分",
-    "closed": "12月31日・1月1日"
+    "aliases": [
+      "黒潮 秋葉原",
+      "完全個室 黒潮 秋葉原店"
+    ],
+    "lat": 35.6983,
+    "lng": 139.7764,
+    "image": {
+      "src": "/images/spots/kuroshio-akihabara-course.jpg",
+      "alt": "黒潮 秋葉原店の宴会料理",
+      "width": 800,
+      "height": 800,
+      "sourceLabel": "黒潮 秋葉原店 公式サイト",
+      "sourceUrl": "https://kuroshio-akihabara.owst.jp/"
+    }
   },
   {
     "id": 672,
@@ -17223,23 +17270,45 @@
   },
   {
     "id": 687,
-    "name": "沖縄料理青空 秋葉原",
+    "name": "沖縄料理 青空 秋葉原",
     "slug": "okinawa-ryouri-aozora-akihabara",
     "category": "グルメ・カフェ",
-    "description": "秋葉原駅から徒歩約5分。沖縄料理を専門とし、沖縄らしい雰囲気の中で郷土料理や沖縄直送の海鮮などを楽しめる。",
-    "address": "東京都千代田区神田佐久間町3-1",
+    "description": "昭和通り口側の城之内ビル1階にある沖縄料理の居酒屋。名物は自家製のイカ墨を使ったイカ墨リゾット（1,280円）と、要予約の島豚しゃぶしゃぶで、島豚しゃぶしゃぶは飲み放題付きのコースもある。全55席で、平日は翌0時まで営業する。全席喫煙可のため子ども連れでは入店できず、テーブルチャージが1人500円かかる。",
+    "address": "東京都千代田区神田佐久間町2-13 城之内ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩5分 / 東京メトロ日比谷線 秋葉原駅 徒歩3分",
+    "hours": "月〜金 17:00〜翌0:00（L.O.23:00） / 土・祝 17:00〜23:00（L.O.22:00）",
+    "closed": "日曜（不定休あり）",
+    "website": "https://www.hotpepper.jp/strJ001286033/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "regional",
       "izakaya"
     ],
-    "lat": 35.6974,
-    "lng": 139.7774,
     "tags": [
+      "沖縄料理",
+      "飲み放題",
+      "喫煙可",
+      "深夜営業",
       "昭和通り"
-    ]
+    ],
+    "aliases": [
+      "沖縄料理青空 秋葉原",
+      "青空 秋葉原",
+      "古酒と沖縄料理 青空"
+    ],
+    "lat": 35.698416,
+    "lng": 139.776755,
+    "image": {
+      "src": "/images/spots/okinawa-ryouri-aozora-akihabara.jpg",
+      "alt": "沖縄料理 青空 秋葉原の料理とロゴ",
+      "width": 480,
+      "height": 480,
+      "sourceLabel": "ホットペッパーグルメ 店舗提供写真",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001286033/",
+      "copyrightRisk": true
+    }
   },
   {
     "id": 688,
@@ -17420,31 +17489,39 @@
     "name": "焼肉 笑 秋葉原本店",
     "slug": "yakiniku-emi-kandasakumacho",
     "category": "グルメ・カフェ",
-    "description": "仙台牛の赤身肉にこだわる焼肉店の秋葉原本店で、2019年に仙台牛提供認定店となった。秋葉原駅昭和通り口側、神田佐久間町2丁目のビル3Fにあり、総席数40席。カウンター席と8〜16名で使えるテーブル個室があり、一人焼肉から宴会・貸切まで対応する。",
+    "description": "仙台牛を中心とした厳選和牛を出す焼肉店の秋葉原本店で、仙台牛提供認定店。タン・カルビ・ハラミのほか、ウデ・モモ・イチボなどの赤身もそろえ、名物は塊で焼くハラミステーキ「笑い焼き」。神田佐久間町2丁目のビル3Fに40席があり、カウンター席と14〜20名用のテーブル個室を備え、一人焼肉から2時間飲み放題付きコース（7,000円〜）、18〜26名の貸切まで対応する。",
     "address": "東京都千代田区神田佐久間町2-11-1 3F",
+    "access": "東京メトロ日比谷線 秋葉原駅 徒歩2分 / JR秋葉原駅 徒歩3分",
+    "hours": "月〜金 11:30〜23:00（L.O.22:00、ドリンクL.O.22:15）・土日祝 11:30〜22:00（L.O.21:00、ドリンクL.O.21:30）",
+    "closed": "無休",
+    "website": "https://ggkn700.gorp.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-02",
-    "hours": "月〜金・祝前日・祝後日 11:30〜23:00 / 土日祝 11:30〜22:00",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "yakiniku"
     ],
-    "lat": 35.6978,
-    "lng": 139.7764,
-    "image": {
-      "src": "/images/spots/yakiniku-emi-kandasakumacho.jpg",
-      "alt": "焼肉 笑の店舗写真",
-      "width": 640,
-      "height": 427,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/120570/640x640_rect_120570746.jpg",
-      "copyrightRisk": true
-    },
     "tags": [
-      "昭和通り",
+      "和牛",
       "個室",
-      "和牛"
-    ]
+      "飲み放題",
+      "昭和通り"
+    ],
+    "aliases": [
+      "焼肉 笑",
+      "焼肉笑",
+      "焼肉 笑 秋葉原"
+    ],
+    "lat": 35.697669,
+    "lng": 139.776426,
+    "image": {
+      "src": "/images/spots/yakiniku-emi-kandasakumacho-official.jpg",
+      "alt": "焼肉 笑の和牛の塊肉",
+      "width": 1165,
+      "height": 1169,
+      "sourceLabel": "焼肉 笑 公式サイト",
+      "sourceUrl": "https://ggkn700.gorp.jp/"
+    }
   },
   {
     "id": 695,
@@ -17525,7 +17602,7 @@
     "address": "東京都千代田区神田和泉町1-3-3 タイワビル2F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-09",
     "hours": "月〜木・土 17:00〜23:00 / 金 17:00〜23:30 / 祝前日 17:00〜23:30",
     "website": "https://satomifooding.owst.jp/",
     "cuisine": [
@@ -17534,13 +17611,12 @@
     "lat": 35.6992,
     "lng": 139.776,
     "image": {
-      "src": "/images/spots/satomi-fooding-akihabara.jpg",
-      "alt": "trattoria イタリアン SATOMI fooding 秋葉原1号店の店舗写真",
-      "width": 640,
-      "height": 640,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/125883/640x640_rect_125883735.jpg",
-      "copyrightRisk": true
+      "src": "/images/spots/satomi-fooding-akihabara-interior.webp",
+      "alt": "trattoria イタリアン SATOMI fooding 秋葉原1号店の店内",
+      "width": 1036,
+      "height": 688,
+      "sourceLabel": "SATOMI DINING 公式サイト",
+      "sourceUrl": "https://satomi-dining.jp/"
     },
     "tags": [
       "ワイン",
@@ -17550,7 +17626,11 @@
       "昭和通り"
     ],
     "access": "JR秋葉原駅 昭和通り口 徒歩3分 / 東京メトロ日比谷線 秋葉原駅1番出口 徒歩3分",
-    "closed": "日曜・祝日"
+    "closed": "日曜・祝日",
+    "aliases": [
+      "SATOMI fooding",
+      "trattoria SATOMI fooding"
+    ]
   },
   {
     "id": 698,
@@ -17650,31 +17730,39 @@
     "name": "杉のあかり",
     "slug": "suginoakari-kandahirakawacho",
     "category": "グルメ・カフェ",
-    "description": "北陸・富山の郷土料理と地酒を楽しめる居酒屋。秋葉原駅昭和通り口から徒歩1分で、かまくら個室を備える。",
-    "address": "東京都千代田区神田平河町1 第三東ビルB1F",
+    "description": "富山湾から直送する魚介など北陸の食材を使った創作和食と、北陸の日本酒約30種以上をそろえる居酒屋。富山湾の三大代表魚とされる白海老の唐揚が名物の一品。木のぬくもりを生かした「かまくら個室」が名物で、全60席。店内は全面禁煙で、平日昼はランチ営業もある。",
+    "address": "東京都千代田区神田平河町1 第3東ビルB1",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分 / 東京メトロ日比谷線秋葉原駅 1番出口 徒歩1分 / つくばエクスプレス秋葉原駅 徒歩1分",
+    "hours": "月・火・木・金 11:30〜14:00（L.O.13:30）、月〜木 17:00〜22:30（L.O.22:00）・金・祝前日 17:00〜23:00（L.O.22:15）・土 17:00〜22:00（L.O.21:30）",
+    "closed": "日曜・祝日・第1・第3土曜（12月は土曜も営業）",
+    "website": "https://suginoakari.gorp.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月・火・木 11:30〜14:00、17:00〜22:30 / 水 17:00〜22:30 / 金 11:30〜14:00、17:00〜23:00 / 土 17:00〜22:00",
-    "closed": "日祝定休",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "regional",
       "izakaya"
     ],
-    "lat": 35.6978,
-    "lng": 139.7758,
+    "tags": [
+      "日本酒",
+      "個室",
+      "ランチ",
+      "岩本町"
+    ],
+    "aliases": [
+      "杉のあかり 秋葉原",
+      "すぎのあかり"
+    ],
+    "lat": 35.697726,
+    "lng": 139.775789,
     "image": {
       "src": "/images/spots/suginoakari-kandahirakawacho.jpg",
-      "alt": "杉のあかりの店舗写真",
-      "width": 640,
-      "height": 425,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/58193/640x640_rect_58193620.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "岩本町"
-    ]
+      "alt": "杉のあかりの個室",
+      "width": 360,
+      "height": 239,
+      "sourceLabel": "杉のあかり 公式サイト",
+      "sourceUrl": "https://suginoakari.gorp.jp/"
+    }
   },
   {
     "id": 702,
@@ -19673,36 +19761,39 @@
     "name": "全国銘酒 しゃかりき 秋葉原店",
     "slug": "shakariki-akihabara",
     "category": "グルメ・カフェ",
-    "description": "47都道府県の銘酒を飲み比べできる、日本酒の品ぞろえが豊富な居酒屋。変わり種も含むおでんをお供に日本酒を楽しめる。2023年10月、昭和通り口から昭和通りを渡ってすぐの場所に開店した。",
+    "description": "46都道府県の日本酒と約50種類のジャパニーズウイスキーをそろえる居酒屋。店内中央に日本酒のショーケース、壁にウイスキーの陳列棚がある。自家製出汁のおでん（5点盛り1,000円）や刺身・おでん・唐揚げの「しゃかりきセット」（2,580円）が看板で、飲み放題付きコースもある。全42席で全席喫煙可、お通し代500円。",
     "address": "東京都千代田区神田佐久間町2-10 飯島ビル1F",
+    "access": "東京メトロ日比谷線秋葉原駅 4番出口 徒歩2分 / 都営新宿線岩本町駅 A4出口 徒歩4分",
+    "hours": "月〜金 17:00〜23:30・土 16:00〜23:30（L.O.料理22:30 / ドリンク23:00）・日祝 16:00〜23:00（L.O.料理22:00 / ドリンク22:30）",
+    "closed": "年末年始（12/31〜1/3）",
+    "website": "https://shakariki-akb.owst.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-10-16",
-    "access": "東京メトロ日比谷線秋葉原駅 4番出口 徒歩2分 / 都営新宿線岩本町駅 A4出口 徒歩4分",
-    "hours": "月〜金 17:00〜23:30 / 土 16:00〜23:30 / 日祝 16:00〜23:00",
-    "closed": "年末年始（12/31〜1/3）",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "izakaya"
     ],
     "tags": [
       "日本酒",
       "おでん",
+      "喫煙可",
+      "飲み放題",
       "昭和通り"
     ],
     "aliases": [
       "秋葉原 しゃかりき",
-      "しゃかりき"
+      "しゃかりき",
+      "Shakariki"
     ],
     "lat": 35.697803,
     "lng": 139.776352,
     "image": {
-      "src": "/images/spots/shakariki-akihabara.jpg",
-      "alt": "全国銘酒 しゃかりき 秋葉原店の店舗写真",
-      "width": 640,
-      "height": 358,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/384621/640x640_rect_c63f19c4bdd8b1ca984ab1c8df013bd2.jpg",
-      "copyrightRisk": true
+      "src": "/images/spots/shakariki-akihabara.webp",
+      "alt": "全国銘酒 しゃかりき 秋葉原店の店内（日本酒とウイスキーの陳列）",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "全国銘酒 しゃかりき 秋葉原店 公式サイト",
+      "sourceUrl": "https://shakariki-akb.owst.jp/"
     }
   },
   {
@@ -19710,29 +19801,37 @@
     "name": "路地ノ奥 POT",
     "slug": "rojinooku-pot",
     "category": "グルメ・カフェ",
-    "description": "秋葉原・昭和通り側の路地の奥にある創作酒場。2026年1月22日にオープンし、2月9日にグランドオープンした。居酒屋・イタリアン・バルのジャンルで、予算は1人4,000〜5,000円ほど。",
-    "address": "東京都千代田区神田佐久間町3-13 サトウビル1F",
-    "access": "都営新宿線岩本町駅から約350m",
+    "description": "昭和通り口側の路地の奥にある創作酒場で、2026年1月22日にオープンし、2月9日にグランドオープンした。名物は創作串揚げ、つまみを手巻きにした創作手巻き寿司、炭焼き料理、しゅうまいで、厳選ワインもそろう。DIYで仕上げたレトロな店内にカウンター・テーブル・座敷の計45席があり、20〜50名で貸切もできる。2時間飲み放題付きの宴会コースは5,000円から。",
+    "address": "東京都千代田区神田佐久間町3-13 佐藤ビル1F",
+    "access": "JR秋葉原駅 徒歩5分 / 都営新宿線 岩本町駅 徒歩5分",
+    "hours": "15:00〜23:30（L.O.22:30、ドリンクL.O.23:00）",
+    "closed": "不定休",
+    "website": "https://www.instagram.com/pot_rojinooku/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-10-16",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "izakaya"
     ],
     "tags": [
       "創作料理",
-      "バル",
+      "串カツ",
+      "ワイン",
+      "飲み放題",
       "昭和通り"
     ],
-    "lat": 35.697388,
-    "lng": 139.77739,
+    "aliases": [
+      "路地ノ奥POT"
+    ],
+    "lat": 35.697476,
+    "lng": 139.77793,
     "image": {
-      "src": "/images/spots/rojinooku-pot.jpg",
-      "alt": "路地ノ奥 POTの店舗写真",
-      "width": 640,
-      "height": 426,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/341996/640x640_rect_7c7185743bb81a0682aa96056b73da8d.jpg",
+      "src": "/images/spots/rojinooku-pot-temaki.jpg",
+      "alt": "路地ノ奥 POTの創作手巻き寿司",
+      "width": 1024,
+      "height": 1024,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/fns2a7mm0000/",
       "copyrightRisk": true
     }
   },
@@ -21568,23 +21667,35 @@
     "website": "https://www.hotpepper.jp/strJ004723900/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-09",
     "cuisine": [
-      "izakaya",
       "yakitori",
-      "sushi"
+      "sushi",
+      "izakaya"
     ],
     "tags": [
-      "昭和通り",
       "焼き鳥",
-      "飲み放題"
+      "寿司",
+      "飲み放題",
+      "喫煙可",
+      "昭和通り"
     ],
     "aliases": [
       "寿司と炭火焼き鳥 酒場 やまと式 秋葉原店",
-      "やまと式"
+      "やまと式",
+      "酒場 やまと式"
     ],
-    "lat": 35.6978,
-    "lng": 139.7764
+    "lat": 35.698077,
+    "lng": 139.776644,
+    "image": {
+      "src": "/images/spots/yamatoshiki-akihabara.jpg",
+      "alt": "やまと式 秋葉原店の料理",
+      "width": 1280,
+      "height": 1280,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/ggjs513/",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "神田明神",
@@ -22475,5 +22586,789 @@
     "aliases": [
       "かもめ食堂 ヨドバシAkiba店"
     ]
+  },
+  {
+    "id": 866,
+    "name": "順順餃子房 秋葉原2号店",
+    "slug": "junjun-gyozabo-akihabara-2",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原本店・小伝馬町店などを展開する中華料理店「順順餃子房」の秋葉原2号店。看板の特製餃子は、自家製チキンスープを豚肉の餡に行き渡らせて焼き上げる。公式サイトのランチメニューには担々麺や焼きそばなどの麺類、麻婆豆腐セット・油淋鶏セットといった定食が並ぶ。17時以降はドリンク・特製餃子・小皿料理1品を選べる晩酌セット（858円）がある。",
+    "address": "東京都千代田区神田佐久間町3-21",
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "11:00〜15:00 / 17:00〜23:00（L.O.22:30）",
+    "closed": "土曜・日曜",
+    "website": "http://junjungyouza.com/shop/akihabara2/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "gyoza",
+      "chinese"
+    ],
+    "tags": [
+      "餃子",
+      "中華",
+      "ランチ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "順順餃子房 2号店"
+    ],
+    "lat": 35.697689,
+    "lng": 139.778488,
+    "image": {
+      "src": "/images/spots/junjun-gyozabo-akihabara-2.jpg",
+      "alt": "順順餃子房 秋葉原2号店の外観",
+      "width": 520,
+      "height": 520,
+      "sourceLabel": "順順餃子房 公式サイト",
+      "sourceUrl": "http://junjungyouza.com/"
+    }
+  },
+  {
+    "id": 867,
+    "name": "順順餃子房 秋葉原本店",
+    "slug": "junjun-gyozabo-akihabara-honten",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原2号店・小伝馬町店などを展開する中華料理店「順順餃子房」の本店。看板の特製餃子は、自家製チキンスープを豚肉の餡に行き渡らせて焼き上げる。90種類以上の料理に2時間飲み放題が付いた食べ放題コース（3,680円〜）があり、45名までの宴会にも対応する。昼はランチ営業、夜はドリンク・特製餃子・小皿料理1品の晩酌セット（858円、17時以降）がある。",
+    "address": "東京都台東区台東1-7-2 秋州ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩5分",
+    "hours": "11:00〜23:00（L.O.22:30）",
+    "closed": "無休",
+    "website": "http://junjungyouza.com/shop/akihabarahonten/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "gyoza",
+      "chinese"
+    ],
+    "tags": [
+      "餃子",
+      "中華",
+      "食べ放題",
+      "飲み放題",
+      "ランチ"
+    ],
+    "aliases": [
+      "順順餃子房",
+      "順順餃子房 本店"
+    ],
+    "lat": 35.700573,
+    "lng": 139.776657,
+    "image": {
+      "src": "/images/spots/junjun-gyozabo-akihabara-honten.jpg",
+      "alt": "順順餃子房 秋葉原本店の外観",
+      "width": 520,
+      "height": 520,
+      "sourceLabel": "順順餃子房 公式サイト",
+      "sourceUrl": "http://junjungyouza.com/"
+    }
+  },
+  {
+    "id": 868,
+    "name": "炉端焼き 郷味 本店",
+    "slug": "satomi-robata-honten",
+    "category": "グルメ・カフェ",
+    "description": "神田和泉町のカーサビアンカ1階にある炉端焼きの居酒屋。カウンター12席では炉端で炙る様子を見ながら飲め、半個室風の座敷はつなげて最大17名まで座れる。ホタテの浜焼き、豚巻き串、ホッケ、黒豚しゃぶしゃぶ沖縄風、冬のぶりしゃぶなどがあり、日本酒もそろう。全席喫煙可のため20歳未満は入店できない。",
+    "address": "東京都千代田区神田和泉町1-4-1 カーサビアンカ1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩約4分",
+    "hours": "月〜木・土 17:00〜23:00（L.O.22:00） / 金・祝前日 17:00〜23:30（L.O.22:00）",
+    "closed": "日曜・祝日",
+    "website": "https://satomi-dining.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "izakaya",
+      "seafood"
+    ],
+    "tags": [
+      "炉端焼き",
+      "日本酒",
+      "喫煙可",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "郷味 本店",
+      "日本酒 炉端焼き 郷味 本店"
+    ],
+    "lat": 35.700047,
+    "lng": 139.776745,
+    "image": {
+      "src": "/images/spots/satomi-robata-honten.webp",
+      "alt": "炉端焼き 郷味 本店のカウンター席",
+      "width": 900,
+      "height": 720,
+      "sourceLabel": "SATOMI DINING 公式サイト",
+      "sourceUrl": "https://satomi-dining.jp/"
+    }
+  },
+  {
+    "id": 869,
+    "name": "スパニッシュ＆イタリアン SATOMI 秋葉原2号店",
+    "slug": "satomi-spanish-italian-akihabara-2",
+    "category": "グルメ・カフェ",
+    "description": "trattoria SATOMI fooding 秋葉原1号店の系列で、スペイン料理とイタリア料理を出すバル風の店。肉盛りプレート、生ブラータチーズのトマトパスタ、生ハムビスマルクなどのピザ、地中海パエリアがある。カウンター7席・テーブル26席・半個室の座敷10席の計45席で、全席禁煙。飲み放題付きの宴会コースもある。",
+    "address": "東京都千代田区神田佐久間町3-21",
+    "access": "東京メトロ日比谷線 秋葉原駅 徒歩2分 / JR秋葉原駅 徒歩3分",
+    "hours": "月〜木・土 17:00〜23:00（L.O.22:00） / 金 17:00〜23:30（L.O.22:30）",
+    "closed": "日曜・祝日",
+    "website": "https://meatbar-satomi.owst.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "spanish",
+      "italian"
+    ],
+    "tags": [
+      "イタリアン",
+      "飲み放題",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "SATOMI 秋葉原2号店",
+      "スパニッシュ＆イタリアンSATOMI 秋葉原2号店"
+    ],
+    "lat": 35.697689,
+    "lng": 139.778488,
+    "image": {
+      "src": "/images/spots/satomi-spanish-italian-akihabara-2.webp",
+      "alt": "スパニッシュ＆イタリアン SATOMI 秋葉原2号店の店内",
+      "width": 750,
+      "height": 600,
+      "sourceLabel": "SATOMI 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://meatbar-satomi.owst.jp/"
+    }
+  },
+  {
+    "id": 870,
+    "name": "Craft Beer 2むぎ",
+    "slug": "craft-beer-2mugi-kandaizumicho",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口側、神田和泉町の路地にあるクラフトビールのバー。木のカウンター10席を中心に全20席の小さな店で、刺身や煮込み、低温調理のサーモンなど居酒屋風の日替わりおつまみを合わせられる。全席禁煙で、土日祝は13時から営業する。",
+    "address": "東京都千代田区神田和泉町1-1-11 ワイズクレストビル1F",
+    "access": "東京メトロ日比谷線 秋葉原駅 徒歩2分 / JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "火〜金 15:00〜23:00（料理L.O.22:00） / 土日祝 13:00〜22:00",
+    "closed": "月曜（不定休あり）",
+    "website": "https://www.instagram.com/craft_beer_2mugi",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "クラフトビール",
+      "バー",
+      "昭和通り"
+    ],
+    "aliases": [
+      "2むぎ",
+      "Craft Beer 2mugi"
+    ],
+    "lat": 35.699059,
+    "lng": 139.776484,
+    "image": {
+      "src": "/images/spots/craft-beer-2mugi-kandaizumicho.jpg",
+      "alt": "Craft Beer 2むぎのカウンター席",
+      "width": 480,
+      "height": 383,
+      "sourceLabel": "ホットペッパーグルメ 店舗提供写真",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004445175/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "id": 871,
+    "name": "四文屋 秋葉原店",
+    "slug": "shimonya-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "中野区の新井薬師で1998年に1号店を開いた焼きとり・焼きとんの居酒屋チェーン「四文屋」の秋葉原店。炭火で焼く焼きとり・焼きとんを手頃な価格で出す大衆酒場で、昭和通り口側のKIビル1階にある。土日祝は13:00から営業しており、昼から飲める。",
+    "address": "東京都千代田区神田佐久間町2-13-27 KIビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線秋葉原駅 徒歩1分",
+    "hours": "平日 16:30〜23:30・土日祝 13:00〜23:30",
+    "website": "https://shimonya.com/posts/store?sort=n",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "焼き鳥",
+      "やきとん",
+      "昼飲み",
+      "チェーン",
+      "昭和通り"
+    ],
+    "aliases": [
+      "四文屋",
+      "しもんや",
+      "Shimonya"
+    ],
+    "lat": 35.698326,
+    "lng": 139.776428,
+    "image": {
+      "src": "/images/spots/shimonya-akihabara.jpg",
+      "alt": "四文屋の公式ロゴ",
+      "width": 1200,
+      "height": 630,
+      "sourceLabel": "四文屋 公式サイト",
+      "sourceUrl": "https://shimonya.com/posts/store?sort=n"
+    }
+  },
+  {
+    "id": 872,
+    "name": "アニソンカラオケバー 秋葉原ロンドベル 本店",
+    "slug": "londobell-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口から1分、大興ビル地下1階にあるアニソンカラオケバー。カラオケは無料で、飲み放題の60分コース3,300円（1フード付、税サ別）や120分コース4,500円（22時までの入店）、23時以降に翌4時まで飲み放題のナイトプラン6,500円がある。店内にはダーツ台があり、入口にはガンダムの立像が立つ。5〜30人での貸切（3時間5,000円〜）にも対応し、オフ会や上映会にも使える。",
+    "address": "東京都千代田区神田平河町2 大興ビルB1",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分 / 中央改札口 徒歩3分",
+    "hours": "18:00〜翌4:00・日曜 18:00〜23:00",
+    "closed": "不定休",
+    "website": "https://londobellakb.wixsite.com/londobell/about-9",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "アニソンバー",
+      "カラオケ",
+      "飲み放題",
+      "深夜営業",
+      "岩本町"
+    ],
+    "aliases": [
+      "ロンドベル",
+      "秋葉原ロンドベル",
+      "アニソンカラオケ ロンドベル",
+      "Londo Bell"
+    ],
+    "lat": 35.69783,
+    "lng": 139.775803,
+    "image": {
+      "src": "/images/spots/londobell-akihabara.jpg",
+      "alt": "秋葉原ロンドベル 本店の店内",
+      "width": 1200,
+      "height": 900,
+      "sourceLabel": "秋葉原ロンドベル 公式サイト",
+      "sourceUrl": "https://londobellakb.wixsite.com/londobell/about-9"
+    }
+  },
+  {
+    "id": 873,
+    "name": "JY03 BASE",
+    "slug": "jy03-base-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口側、第3東ビルの地下1階にあるショットバー。「本格カクテルが飲めるオタクに優しいバー」を掲げ、カクテルやウイスキーのほかモクテルも用意する。店名のJY03は山手線秋葉原駅の駅ナンバリングと同じで、2019年10月31日に開店した。オンラインショップでオリジナルグッズも販売している。",
+    "address": "東京都千代田区神田平河町1 第3東ビルB1",
+    "access": "東京メトロ日比谷線秋葉原駅 4番出口 徒歩1分 / JR秋葉原駅 昭和通り口 徒歩約3分",
+    "website": "https://x.com/jy03base",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "バー",
+      "ウイスキー",
+      "岩本町"
+    ],
+    "aliases": [
+      "JY03BASE",
+      "JY03 B@SE"
+    ],
+    "lat": 35.69783,
+    "lng": 139.775803,
+    "image": {
+      "src": "/images/spots/jy03-base-akihabara.jpg",
+      "alt": "JY03 BASEの公式ビジュアル",
+      "width": 1200,
+      "height": 1200,
+      "sourceLabel": "JY03 BASE 公式ショップ",
+      "sourceUrl": "https://jy03base.thebase.in/"
+    }
+  },
+  {
+    "id": 874,
+    "name": "昭和カルチャーバー ロンドベル",
+    "slug": "londobell-kaiju-sudacho",
+    "category": "グルメ・カフェ",
+    "description": "アニソンカラオケバー「秋葉原ロンドベル」の系列店で、怪獣や特撮ヒーローのフィギュア・造形物を並べた昭和カルチャーのカラオケバー。店内にはダーツ台もある。飲み放題は60分3,300円・120分4,500円（1品付、税サ別）で、23時以降は翌4時まで飲み放題のナイトプラン6,500円がある。",
+    "address": "東京都千代田区神田須田町2-17-14 山梅ビルB1",
+    "access": "JR秋葉原駅 電気街口 徒歩約4分 / 都営新宿線岩本町駅 徒歩約3分",
+    "hours": "18:00〜翌4:00",
+    "closed": "日曜・月曜",
+    "website": "https://londobellakb.wixsite.com/londobell/怪獣怪人バー",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "カラオケ",
+      "飲み放題",
+      "深夜営業",
+      "電気街"
+    ],
+    "aliases": [
+      "ロンドベル 神田須田町",
+      "怪獣怪人バー",
+      "昭和カルチャーカラオケバー ロンドベル",
+      "KAIJYU怪人"
+    ],
+    "lat": 35.696377,
+    "lng": 139.773407,
+    "image": {
+      "src": "/images/spots/londobell-kaiju-sudacho.jpg",
+      "alt": "昭和カルチャーバー ロンドベルの店内",
+      "width": 900,
+      "height": 1200,
+      "sourceLabel": "秋葉原ロンドベル 公式サイト",
+      "sourceUrl": "https://londobellakb.wixsite.com/londobell/怪獣怪人バー"
+    }
+  },
+  {
+    "id": 875,
+    "name": "アニソンDJカフェ・バー 雷神",
+    "slug": "raizeen-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口近くの3フロア構成のアニソンDJカフェ・バー。3Fはバーカウンター・DJブース・VJブースを常設したアニクラ向けクラブフロア、2Fはソファーやプロジェクターを備えたラウンジ、1FはDJブース付きの喫煙カフェバー「Smokerz Cafe Raizeen」。カウンター席が中心で、通常営業日はチャージなし、イベント日は1ドリンク付きの入場料（1,000〜1,500円）がかかり、支払いはキャッシュオン。フロアのレンタルにも対応する。",
+    "address": "東京都千代田区神田佐久間町2-10-25",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅 1番出口 徒歩1分",
+    "website": "http://www.raizeen.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar",
+      "cafe"
+    ],
+    "tags": [
+      "アニソンバー",
+      "DJイベント",
+      "喫煙可",
+      "昭和通り"
+    ],
+    "aliases": [
+      "雷神",
+      "秋葉原雷神",
+      "RAIZEEN",
+      "Raizeen",
+      "アニソンDJ-club雷神",
+      "アニソンDJバー雷神",
+      "喫煙カフェ雷神",
+      "Smokerz Cafe Raizeen"
+    ],
+    "lat": 35.697803,
+    "lng": 139.776352
+  },
+  {
+    "id": 876,
+    "name": "中華料理 食福",
+    "slug": "shokufuku-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口と日比谷線秋葉原駅の間、高架下の通りにある町中華。赤いテントと「食福」の看板が目印で、店頭に写真付きメニューを掲げる。定食・餃子・チャーハン・麻婆豆腐などを出し、昼はランチ、夜は飲み放題付きの宴会にも対応する。席はテーブル席が中心で、支払いは現金のみ。",
+    "address": "東京都千代田区神田佐久間町2-12",
+    "access": "東京メトロ日比谷線 秋葉原駅 4番出口 徒歩1分 / JR秋葉原駅 昭和通り口 徒歩3分 / 都営新宿線 岩本町駅 A4出口 徒歩4分",
+    "closed": "日曜",
+    "website": "https://www.hotpepper.jp/strJ001264711/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "chinese"
+    ],
+    "tags": [
+      "中華",
+      "ランチ",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "食福",
+      "中華料理食福",
+      "Shokufuku"
+    ],
+    "lat": 35.697401,
+    "lng": 139.77589,
+    "image": {
+      "src": "/images/spots/shokufuku-kandasakumacho.jpg",
+      "alt": "中華料理 食福の外観",
+      "width": 480,
+      "height": 360,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001264711/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "id": 877,
+    "name": "串どころ 摸糊奈",
+    "slug": "mocona-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "JR秋葉原駅昭和通り口近くの路地裏にある、レトロな雰囲気の串焼き居酒屋。店名は「もこな」と読み、木の看板と「もこな」ののれんが目印。丁寧に焼き上げるやきとん・焼鳥の串焼きを中心に、串カツ盛り合わせ、だし巻たまご、もつ煮込み、本日の牡蠣などの一品料理をそろえる。日曜・祝日は16時から営業する。",
+    "address": "東京都千代田区神田佐久間町2-12",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "hours": "月〜土 17:00〜24:00（フードL.O.23:00、ドリンクL.O.23:30）・日祝 16:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "website": "http://mocona.tokyo/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "串焼き",
+      "やきとん",
+      "串カツ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "摸糊奈",
+      "もこな",
+      "居酒屋もこな",
+      "串どころ 摸糊奈 ～もこな～",
+      "串どころ摸糊奈",
+      "mocona"
+    ],
+    "lat": 35.6978,
+    "lng": 139.776642,
+    "image": {
+      "src": "/images/spots/mocona-kandasakumacho.jpg",
+      "alt": "串どころ 摸糊奈の外観",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "串どころ 摸糊奈 公式サイト",
+      "sourceUrl": "http://mocona.tokyo/"
+    }
+  },
+  {
+    "id": 878,
+    "name": "陸人",
+    "slug": "rikuto-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "神田佐久間町3丁目の蕎麦店。昼はそばのランチを出し、夜は1日1組限定の貸切専門の居酒屋として営業する。ランチのおろしそばは竜田揚げを0〜5個まで無料で選べる。夜の貸切は電話またはLINEで予約し、料理と飲み放題付きのコースがある。",
+    "address": "東京都千代田区神田佐久間町3-14-2",
+    "access": "JR秋葉原駅 徒歩4分 / 都営新宿線 岩本町駅 徒歩4分",
+    "hours": "ランチ 11:30〜14:00 / 夜は貸切予約制 16:00〜23:00",
+    "website": "https://requt.crayonsite.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "soba",
+      "izakaya"
+    ],
+    "tags": [
+      "そば",
+      "ランチ",
+      "貸切",
+      "飲み放題",
+      "昭和通り"
+    ],
+    "aliases": [
+      "蕎麦処 陸人",
+      "蕎麦処陸人",
+      "貸切専門蕎麦処陸人",
+      "りくと",
+      "Rikuto"
+    ],
+    "lat": 35.697474,
+    "lng": 139.778149,
+    "image": {
+      "src": "/images/spots/rikuto-kandasakumacho.jpg",
+      "alt": "陸人の店内",
+      "width": 750,
+      "height": 1000,
+      "sourceLabel": "陸人 公式サイト",
+      "sourceUrl": "https://requt.crayonsite.com/"
+    }
+  },
+  {
+    "id": 879,
+    "name": "夜市菜 麺飯 台湾101 秋葉原店",
+    "slug": "taiwan101-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "台湾の夜市・屋台料理を出す中華酒場で、おつまみは150円から用意する。昼は減塩の薬膳スープやかつおスープの台湾極細麺、ワンタン麺、四川担々麺などの麺飯、夜は台湾おでんや一品料理で飲める。店内はネオンで屋台風に彩られ、全42席でカウンターもあり、30名から貸切できる。ランチの予算は1,000円前後。",
+    "address": "東京都千代田区神田佐久間町3-37",
+    "access": "東京メトロ日比谷線 秋葉原駅 1番出口 徒歩4分 / JR秋葉原駅 昭和通り口 徒歩7分",
+    "hours": "平日・祝前日 11:30〜16:49、17:00〜23:00・土日祝 11:30〜16:49、17:00〜22:00",
+    "closed": "無休",
+    "website": "https://www.hotpepper.jp/strJ004026670/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "chinese"
+    ],
+    "tags": [
+      "台湾料理",
+      "担々麺",
+      "ランチ",
+      "飲み放題",
+      "昭和通り"
+    ],
+    "aliases": [
+      "台湾101",
+      "台湾101 秋葉原店",
+      "夜市菜 麺飯 台湾101",
+      "Taiwan101 Akihabara"
+    ],
+    "lat": 35.698031,
+    "lng": 139.77686,
+    "image": {
+      "src": "/images/spots/taiwan101-akihabara.jpg",
+      "alt": "夜市菜 麺飯 台湾101 秋葉原店の店内の薬膳食材棚",
+      "width": 1280,
+      "height": 1280,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/rswfeabx0000/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "id": 880,
+    "name": "酒場 つむぎ堂 秋葉原店",
+    "slug": "tsumugido-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原駅昭和通り口の目の前のビル2Fにある和モダンな居酒屋。名物は「超ホロホロの茹でタン」「国産鶏の肉汁焼き」「呑める餃子」で、広島県瀬戸田産のノンワックスレモンを使ったレモンサワーもそろう。全70席で、カウンター席、2〜14名用の完全個室があり、50名からの貸切にも対応する。2時間飲み放題付きコースは4,000円からで、全席で加熱式たばこを吸える。",
+    "address": "東京都千代田区神田佐久間町2-10-2 2F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩30秒 / 東京メトロ日比谷線 秋葉原駅 徒歩1分",
+    "hours": "月〜金 17:00〜23:00・土日祝 16:00〜23:00（L.O.22:00、ドリンクL.O.22:30）",
+    "closed": "不定休",
+    "website": "https://www.hotpepper.jp/strJ004723899/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "izakaya"
+    ],
+    "tags": [
+      "個室",
+      "飲み放題",
+      "宴会",
+      "喫煙可",
+      "昭和通り"
+    ],
+    "aliases": [
+      "つむぎ堂",
+      "酒場 つむぎ堂",
+      "つむぎ堂 秋葉原店"
+    ],
+    "lat": 35.69808,
+    "lng": 139.776396,
+    "image": {
+      "src": "/images/spots/tsumugido-akihabara.jpg",
+      "alt": "酒場 つむぎ堂 秋葉原店の料理",
+      "width": 1280,
+      "height": 1280,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/ggjs512/",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "id": 881,
+    "name": "秋葉原500バル",
+    "slug": "akihabara-500bar",
+    "category": "グルメ・カフェ",
+    "description": "日比谷線秋葉原駅4番出口の目の前、シャンピア秋葉原ビル1Fにあるピザが看板のバル。イタリア・カプート社の小麦で毎日仕込む生地を400℃の窯でクリスピーに焼くローマピザのほか、牛ハラミのレアステーキやリガトーニのパスタなどがある。最大20名で囲める特注ハイテーブル、ボックスソファ、14名まで座れる中二階のロフト、喫煙可のテラス席があり、2時間・3時間の飲み放題付きコース（4,000円〜）で宴会もできる。",
+    "address": "東京都千代田区神田佐久間町2-8-1 シャンピア秋葉原ビル1F",
+    "access": "東京メトロ日比谷線 秋葉原駅 4番出口 徒歩30秒 / JR秋葉原駅 徒歩4分",
+    "hours": "月〜土 17:00〜翌1:00（L.O.24:00）・日 17:00〜24:00（L.O.23:00）",
+    "closed": "年末年始",
+    "website": "https://ambition31142.wixsite.com/akb500bar",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "pizza",
+      "italian",
+      "bar"
+    ],
+    "tags": [
+      "ピザ",
+      "イタリアン",
+      "飲み放題",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "500バル",
+      "500BAR",
+      "秋葉原500BAR",
+      "Akihabara 500 Bar"
+    ],
+    "lat": 35.697426,
+    "lng": 139.776199,
+    "image": {
+      "src": "/images/spots/akihabara-500bar.jpg",
+      "alt": "秋葉原500バルの店内",
+      "width": 1600,
+      "height": 1067,
+      "sourceLabel": "秋葉原500バル 公式サイト",
+      "sourceUrl": "https://ambition31142.wixsite.com/akb500bar/about-1"
+    }
+  },
+  {
+    "id": 882,
+    "name": "暴走熟成肉庫 肉アバンギャルド",
+    "slug": "meat-avantgarde-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "2014年8月に秋葉原で開業した熟成肉専門のバル。氷温熟成させた黒毛和牛を部位ごとに選べる「熟成肉タリアータ」（100g 1,078円〜）や、国産牛の骨付き「Lボーン プライムステーキ」が看板メニュー。1階は焼き台を望むカウンターとテーブル席、2階はテーブル席で、全49席・全席禁煙。ワインと前菜・アヒージョなどバル料理も揃う。",
+    "address": "東京都千代田区神田佐久間町2-8-3 東紳協ビル1F・2F",
+    "access": "JR秋葉原駅 徒歩3分",
+    "hours": "平日 17:00〜24:00・土日祝 16:00〜23:00",
+    "closed": "無休（1/1休み）",
+    "website": "https://meat-avantgarde.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "steak",
+      "bar"
+    ],
+    "tags": [
+      "和牛",
+      "ワイン",
+      "昭和通り"
+    ],
+    "aliases": [
+      "肉アバンギャルド",
+      "ミートアバンギャルド",
+      "Meat Avantgarde",
+      "MEAT AVANTGARDE AKIHABARA"
+    ],
+    "lat": 35.697426,
+    "lng": 139.776199,
+    "image": {
+      "src": "/images/spots/meat-avantgarde-akihabara.jpg",
+      "alt": "肉アバンギャルドの店内",
+      "width": 640,
+      "height": 480,
+      "sourceLabel": "肉アバンギャルド 公式サイト",
+      "sourceUrl": "https://meat-avantgarde.com/info"
+    }
+  },
+  {
+    "id": 883,
+    "name": "麺ZIN さいとう",
+    "slug": "menzin-saito-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "元RIZINフェザー級王者の格闘家・斎藤裕が店主を務めるラーメン店。2025年1月に開業し、和牛の旨みを生かした白湯スープの「和牛白湯タンメン」を出す。和牛白湯タンメン＋チャー牛（1,400円）は「TRYラーメン大賞」新店部門に選ばれた。席はカウンター10席で、予約は不可。",
+    "address": "東京都千代田区神田佐久間町3-1 森本ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "11:00〜15:00（L.O.） / 18:00〜21:00（L.O.）",
+    "closed": "月曜",
+    "website": "https://x.com/menzinsait90982",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "ramen"
+    ],
+    "tags": [
+      "ラーメン",
+      "ランチ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "麺ZINさいとう",
+      "麺ZIN",
+      "めんじん さいとう",
+      "Menzin Saito"
+    ],
+    "lat": 35.69748,
+    "lng": 139.7768,
+    "image": {
+      "src": "/images/spots/menzin-saito-kandasakumacho.png",
+      "alt": "麺ZIN さいとうの和牛白湯タンメン＋チャー牛",
+      "width": 1200,
+      "height": 630,
+      "sourceLabel": "Tokyo Ramen of the Year",
+      "sourceUrl": "https://tokyoramenoftheyear.com/ja/shop/shop-00384",
+      "copyrightRisk": true
+    }
+  },
+  {
+    "id": 884,
+    "name": "インディアンレストラン アールティ",
+    "slug": "aarti-kandasakumagashi",
+    "category": "グルメ・カフェ",
+    "description": "日比谷線秋葉原駅4番出口近くのビル2階にあるインド料理店。ランチのカレーは日替わりを含む5種類から選べる。営業は昼（11:30〜）と夜（17:00〜）の2部制。",
+    "address": "東京都千代田区神田佐久間河岸50 大岩ビル2F",
+    "access": "東京メトロ日比谷線 秋葉原駅 4番出口 徒歩1分",
+    "hours": "11:30〜15:30（L.O.15:00） / 17:00〜23:00（L.O.22:00）",
+    "closed": "不定休",
+    "website": "https://r.gnavi.co.jp/28gzsadh0000/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "indian",
+      "curry"
+    ],
+    "tags": [
+      "カレー",
+      "ランチ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "アールティ",
+      "インディアンレストランアールティ"
+    ],
+    "lat": 35.69706,
+    "lng": 139.77713
+  },
+  {
+    "id": 885,
+    "name": "やきとり wine 炭葡萄",
+    "slug": "sumibudo-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原周辺でワインをテーマにした店を展開する葡萄屋グループの焼き鳥店。炭火で焼く串を、ワインに合わせて楽しめる。希少部位の串や季節の野菜串、変わり串があり、日本酒や焼酎も置いている。炭火焼きの7本串コースは2,530円（税込）。カウンター席を含む26席で、店内は禁煙。",
+    "address": "東京都千代田区神田佐久間町2-4 平田ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分",
+    "closed": "日曜・祝日",
+    "website": "https://www.budouya-wine.com/sumibudo.html",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "焼き鳥",
+      "ワイン",
+      "昭和通り"
+    ],
+    "aliases": [
+      "炭葡萄",
+      "やきとりワイン炭葡萄",
+      "やきとりwine炭葡萄",
+      "すみぶどう"
+    ],
+    "lat": 35.697426,
+    "lng": 139.776199,
+    "image": {
+      "src": "/images/spots/sumibudo-kandasakumacho.jpg",
+      "alt": "やきとり wine 炭葡萄の公式ビジュアル",
+      "width": 1000,
+      "height": 667,
+      "sourceLabel": "やきとり wine 炭葡萄 公式サイト",
+      "sourceUrl": "https://www.budouya-wine.com/sumibudo.html"
+    }
   }
 ]

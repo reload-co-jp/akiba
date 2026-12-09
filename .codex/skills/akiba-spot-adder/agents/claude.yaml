@@ -1,0 +1,4 @@
+interface:
+  display_name: "Akiba Spot Adder"
+  short_description: "Add or update a spot in data/spots.json from a URL"
+  default_prompt: "Use $akiba-spot-adder to add the spot at the given URL to data/spots.json."
