@@ -22782,5 +22782,46 @@
       "sourceLabel": "四文屋 公式サイト",
       "sourceUrl": "https://shimonya.com/posts/store?sort=n"
     }
+  },
+  {
+    "id": 872,
+    "name": "アニソンカラオケバー 秋葉原ロンドベル 本店",
+    "slug": "londobell-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口から1分、大興ビル地下1階にあるアニソンカラオケバー。カラオケは無料で、飲み放題の60分コース3,300円（1フード付、税サ別）や120分コース4,500円（22時までの入店）、23時以降に翌4時まで飲み放題のナイトプラン6,500円がある。店内にはダーツ台があり、入口にはガンダムの立像が立つ。5〜30人での貸切（3時間5,000円〜）にも対応し、オフ会や上映会にも使える。",
+    "address": "東京都千代田区神田平河町2 大興ビルB1",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分 / 中央改札口 徒歩3分",
+    "hours": "18:00〜翌4:00・日曜 18:00〜23:00",
+    "closed": "不定休",
+    "website": "https://londobellakb.wixsite.com/londobell/about-9",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "アニソンバー",
+      "カラオケ",
+      "飲み放題",
+      "深夜営業",
+      "岩本町"
+    ],
+    "aliases": [
+      "ロンドベル",
+      "秋葉原ロンドベル",
+      "アニソンカラオケ ロンドベル",
+      "Londo Bell"
+    ],
+    "lat": 35.69783,
+    "lng": 139.775803,
+    "image": {
+      "src": "/images/spots/londobell-akihabara.jpg",
+      "alt": "秋葉原ロンドベル 本店の店内",
+      "width": 1200,
+      "height": 900,
+      "sourceLabel": "秋葉原ロンドベル 公式サイト",
+      "sourceUrl": "https://londobellakb.wixsite.com/londobell/about-9"
+    }
   }
 ]
