@@ -23301,5 +23301,35 @@
       "sourceUrl": "https://tokyoramenoftheyear.com/ja/shop/shop-00384",
       "copyrightRisk": true
     }
+  },
+  {
+    "id": 884,
+    "name": "インディアンレストラン アールティ",
+    "slug": "aarti-kandasakumagashi",
+    "category": "グルメ・カフェ",
+    "description": "日比谷線秋葉原駅4番出口近くのビル2階にあるインド料理店。ランチのカレーは日替わりを含む5種類から選べる。営業は昼（11:30〜）と夜（17:00〜）の2部制。",
+    "address": "東京都千代田区神田佐久間河岸50 大岩ビル2F",
+    "access": "東京メトロ日比谷線 秋葉原駅 4番出口 徒歩1分",
+    "hours": "11:30〜15:30（L.O.15:00） / 17:00〜23:00（L.O.22:00）",
+    "closed": "不定休",
+    "website": "https://r.gnavi.co.jp/28gzsadh0000/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "indian",
+      "curry"
+    ],
+    "tags": [
+      "カレー",
+      "ランチ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "アールティ",
+      "インディアンレストランアールティ"
+    ],
+    "lat": 35.69706,
+    "lng": 139.77713
   }
 ]
