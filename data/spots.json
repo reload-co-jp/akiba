@@ -22906,5 +22906,40 @@
       "sourceLabel": "秋葉原ロンドベル 公式サイト",
       "sourceUrl": "https://londobellakb.wixsite.com/londobell/怪獣怪人バー"
     }
+  },
+  {
+    "id": 875,
+    "name": "アニソンDJカフェ・バー 雷神",
+    "slug": "raizeen-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口近くの3フロア構成のアニソンDJカフェ・バー。3Fはバーカウンター・DJブース・VJブースを常設したアニクラ向けクラブフロア、2Fはソファーやプロジェクターを備えたラウンジ、1FはDJブース付きの喫煙カフェバー「Smokerz Cafe Raizeen」。カウンター席が中心で、通常営業日はチャージなし、イベント日は1ドリンク付きの入場料（1,000〜1,500円）がかかり、支払いはキャッシュオン。フロアのレンタルにも対応する。",
+    "address": "東京都千代田区神田佐久間町2-10-25",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅 1番出口 徒歩1分",
+    "website": "http://www.raizeen.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar",
+      "cafe"
+    ],
+    "tags": [
+      "アニソンバー",
+      "DJイベント",
+      "喫煙可",
+      "昭和通り"
+    ],
+    "aliases": [
+      "雷神",
+      "秋葉原雷神",
+      "RAIZEEN",
+      "Raizeen",
+      "アニソンDJ-club雷神",
+      "アニソンDJバー雷神",
+      "喫煙カフェ雷神",
+      "Smokerz Cafe Raizeen"
+    ],
+    "lat": 35.697803,
+    "lng": 139.776352
   }
 ]
