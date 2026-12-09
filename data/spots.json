@@ -22980,5 +22980,47 @@
       "sourceUrl": "https://www.hotpepper.jp/strJ001264711/",
       "copyrightRisk": true
     }
+  },
+  {
+    "id": 877,
+    "name": "串どころ 摸糊奈",
+    "slug": "mocona-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "JR秋葉原駅昭和通り口近くの路地裏にある、レトロな雰囲気の串焼き居酒屋。店名は「もこな」と読み、木の看板と「もこな」ののれんが目印。丁寧に焼き上げるやきとん・焼鳥の串焼きを中心に、串カツ盛り合わせ、だし巻たまご、もつ煮込み、本日の牡蠣などの一品料理をそろえる。日曜・祝日は16時から営業する。",
+    "address": "東京都千代田区神田佐久間町2-12",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "hours": "月〜土 17:00〜24:00（フードL.O.23:00、ドリンクL.O.23:30）・日祝 16:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "website": "http://mocona.tokyo/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "串焼き",
+      "やきとん",
+      "串カツ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "摸糊奈",
+      "もこな",
+      "居酒屋もこな",
+      "串どころ 摸糊奈 ～もこな～",
+      "串どころ摸糊奈",
+      "mocona"
+    ],
+    "lat": 35.6978,
+    "lng": 139.776642,
+    "image": {
+      "src": "/images/spots/mocona-kandasakumacho.jpg",
+      "alt": "串どころ 摸糊奈の外観",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "串どころ 摸糊奈 公式サイト",
+      "sourceUrl": "http://mocona.tokyo/"
+    }
   }
 ]
