@@ -23064,5 +23064,47 @@
       "sourceLabel": "陸人 公式サイト",
       "sourceUrl": "https://requt.crayonsite.com/"
     }
+  },
+  {
+    "id": 879,
+    "name": "夜市菜 麺飯 台湾101 秋葉原店",
+    "slug": "taiwan101-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "台湾の夜市・屋台料理を出す中華酒場で、おつまみは150円から用意する。昼は減塩の薬膳スープやかつおスープの台湾極細麺、ワンタン麺、四川担々麺などの麺飯、夜は台湾おでんや一品料理で飲める。店内はネオンで屋台風に彩られ、全42席でカウンターもあり、30名から貸切できる。ランチの予算は1,000円前後。",
+    "address": "東京都千代田区神田佐久間町3-37",
+    "access": "東京メトロ日比谷線 秋葉原駅 1番出口 徒歩4分 / JR秋葉原駅 昭和通り口 徒歩7分",
+    "hours": "平日・祝前日 11:30〜16:49、17:00〜23:00・土日祝 11:30〜16:49、17:00〜22:00",
+    "closed": "無休",
+    "website": "https://www.hotpepper.jp/strJ004026670/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "chinese"
+    ],
+    "tags": [
+      "台湾料理",
+      "担々麺",
+      "ランチ",
+      "飲み放題",
+      "昭和通り"
+    ],
+    "aliases": [
+      "台湾101",
+      "台湾101 秋葉原店",
+      "夜市菜 麺飯 台湾101",
+      "Taiwan101 Akihabara"
+    ],
+    "lat": 35.698031,
+    "lng": 139.77686,
+    "image": {
+      "src": "/images/spots/taiwan101-akihabara.jpg",
+      "alt": "夜市菜 麺飯 台湾101 秋葉原店の店内の薬膳食材棚",
+      "width": 1280,
+      "height": 1280,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/rswfeabx0000/",
+      "copyrightRisk": true
+    }
   }
 ]
