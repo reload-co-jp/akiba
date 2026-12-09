@@ -21667,23 +21667,35 @@
     "website": "https://www.hotpepper.jp/strJ004723900/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-02",
+    "lastVerified": "2026-12-09",
     "cuisine": [
-      "izakaya",
       "yakitori",
-      "sushi"
+      "sushi",
+      "izakaya"
     ],
     "tags": [
-      "昭和通り",
       "焼き鳥",
-      "飲み放題"
+      "寿司",
+      "飲み放題",
+      "喫煙可",
+      "昭和通り"
     ],
     "aliases": [
       "寿司と炭火焼き鳥 酒場 やまと式 秋葉原店",
-      "やまと式"
+      "やまと式",
+      "酒場 やまと式"
     ],
-    "lat": 35.6978,
-    "lng": 139.7764
+    "lat": 35.698077,
+    "lng": 139.776644,
+    "image": {
+      "src": "/images/spots/yamatoshiki-akihabara.jpg",
+      "alt": "やまと式 秋葉原店の料理",
+      "width": 1280,
+      "height": 1280,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/ggjs513/",
+      "copyrightRisk": true
+    }
   },
   {
     "name": "神田明神",
