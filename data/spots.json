@@ -23022,5 +23022,47 @@
       "sourceLabel": "串どころ 摸糊奈 公式サイト",
       "sourceUrl": "http://mocona.tokyo/"
     }
+  },
+  {
+    "id": 878,
+    "name": "陸人",
+    "slug": "rikuto-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "神田佐久間町3丁目の蕎麦店。昼はそばのランチを出し、夜は1日1組限定の貸切専門の居酒屋として営業する。ランチのおろしそばは竜田揚げを0〜5個まで無料で選べる。夜の貸切は電話またはLINEで予約し、料理と飲み放題付きのコースがある。",
+    "address": "東京都千代田区神田佐久間町3-14-2",
+    "access": "JR秋葉原駅 徒歩4分 / 都営新宿線 岩本町駅 徒歩4分",
+    "hours": "ランチ 11:30〜14:00 / 夜は貸切予約制 16:00〜23:00",
+    "website": "https://requt.crayonsite.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "soba",
+      "izakaya"
+    ],
+    "tags": [
+      "そば",
+      "ランチ",
+      "貸切",
+      "飲み放題",
+      "昭和通り"
+    ],
+    "aliases": [
+      "蕎麦処 陸人",
+      "蕎麦処陸人",
+      "貸切専門蕎麦処陸人",
+      "りくと",
+      "Rikuto"
+    ],
+    "lat": 35.697474,
+    "lng": 139.778149,
+    "image": {
+      "src": "/images/spots/rikuto-kandasakumacho.jpg",
+      "alt": "陸人の店内",
+      "width": 750,
+      "height": 1000,
+      "sourceLabel": "陸人 公式サイト",
+      "sourceUrl": "https://requt.crayonsite.com/"
+    }
   }
 ]
