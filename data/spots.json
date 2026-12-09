@@ -19721,29 +19721,37 @@
     "name": "路地ノ奥 POT",
     "slug": "rojinooku-pot",
     "category": "グルメ・カフェ",
-    "description": "秋葉原・昭和通り側の路地の奥にある創作酒場。2026年1月22日にオープンし、2月9日にグランドオープンした。居酒屋・イタリアン・バルのジャンルで、予算は1人4,000〜5,000円ほど。",
-    "address": "東京都千代田区神田佐久間町3-13 サトウビル1F",
-    "access": "都営新宿線岩本町駅から約350m",
+    "description": "昭和通り口側の路地の奥にある創作酒場で、2026年1月22日にオープンし、2月9日にグランドオープンした。名物は創作串揚げ、つまみを手巻きにした創作手巻き寿司、炭焼き料理、しゅうまいで、厳選ワインもそろう。DIYで仕上げたレトロな店内にカウンター・テーブル・座敷の計45席があり、20〜50名で貸切もできる。2時間飲み放題付きの宴会コースは5,000円から。",
+    "address": "東京都千代田区神田佐久間町3-13 佐藤ビル1F",
+    "access": "JR秋葉原駅 徒歩5分 / 都営新宿線 岩本町駅 徒歩5分",
+    "hours": "15:00〜23:30（L.O.22:30、ドリンクL.O.23:00）",
+    "closed": "不定休",
+    "website": "https://www.instagram.com/pot_rojinooku/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-10-16",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "izakaya"
     ],
     "tags": [
       "創作料理",
-      "バル",
+      "串カツ",
+      "ワイン",
+      "飲み放題",
       "昭和通り"
     ],
-    "lat": 35.697388,
-    "lng": 139.77739,
+    "aliases": [
+      "路地ノ奥POT"
+    ],
+    "lat": 35.697476,
+    "lng": 139.77793,
     "image": {
-      "src": "/images/spots/rojinooku-pot.jpg",
-      "alt": "路地ノ奥 POTの店舗写真",
-      "width": 640,
-      "height": 426,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/341996/640x640_rect_7c7185743bb81a0682aa96056b73da8d.jpg",
+      "src": "/images/spots/rojinooku-pot-temaki.jpg",
+      "alt": "路地ノ奥 POTの創作手巻き寿司",
+      "width": 1024,
+      "height": 1024,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/fns2a7mm0000/",
       "copyrightRisk": true
     }
   },
