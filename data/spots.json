@@ -19734,36 +19734,39 @@
     "name": "全国銘酒 しゃかりき 秋葉原店",
     "slug": "shakariki-akihabara",
     "category": "グルメ・カフェ",
-    "description": "47都道府県の銘酒を飲み比べできる、日本酒の品ぞろえが豊富な居酒屋。変わり種も含むおでんをお供に日本酒を楽しめる。2023年10月、昭和通り口から昭和通りを渡ってすぐの場所に開店した。",
+    "description": "46都道府県の日本酒と約50種類のジャパニーズウイスキーをそろえる居酒屋。店内中央に日本酒のショーケース、壁にウイスキーの陳列棚がある。自家製出汁のおでん（5点盛り1,000円）や刺身・おでん・唐揚げの「しゃかりきセット」（2,580円）が看板で、飲み放題付きコースもある。全42席で全席喫煙可、お通し代500円。",
     "address": "東京都千代田区神田佐久間町2-10 飯島ビル1F",
+    "access": "東京メトロ日比谷線秋葉原駅 4番出口 徒歩2分 / 都営新宿線岩本町駅 A4出口 徒歩4分",
+    "hours": "月〜金 17:00〜23:30・土 16:00〜23:30（L.O.料理22:30 / ドリンク23:00）・日祝 16:00〜23:00（L.O.料理22:00 / ドリンク22:30）",
+    "closed": "年末年始（12/31〜1/3）",
+    "website": "https://shakariki-akb.owst.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-10-16",
-    "access": "東京メトロ日比谷線秋葉原駅 4番出口 徒歩2分 / 都営新宿線岩本町駅 A4出口 徒歩4分",
-    "hours": "月〜金 17:00〜23:30 / 土 16:00〜23:30 / 日祝 16:00〜23:00",
-    "closed": "年末年始（12/31〜1/3）",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "izakaya"
     ],
     "tags": [
       "日本酒",
       "おでん",
+      "喫煙可",
+      "飲み放題",
       "昭和通り"
     ],
     "aliases": [
       "秋葉原 しゃかりき",
-      "しゃかりき"
+      "しゃかりき",
+      "Shakariki"
     ],
     "lat": 35.697803,
     "lng": 139.776352,
     "image": {
-      "src": "/images/spots/shakariki-akihabara.jpg",
-      "alt": "全国銘酒 しゃかりき 秋葉原店の店舗写真",
-      "width": 640,
-      "height": 358,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/384621/640x640_rect_c63f19c4bdd8b1ca984ab1c8df013bd2.jpg",
-      "copyrightRisk": true
+      "src": "/images/spots/shakariki-akihabara.webp",
+      "alt": "全国銘酒 しゃかりき 秋葉原店の店内（日本酒とウイスキーの陳列）",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "全国銘酒 しゃかりき 秋葉原店 公式サイト",
+      "sourceUrl": "https://shakariki-akb.owst.jp/"
     }
   },
   {
