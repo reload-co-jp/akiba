@@ -17711,31 +17711,39 @@
     "name": "杉のあかり",
     "slug": "suginoakari-kandahirakawacho",
     "category": "グルメ・カフェ",
-    "description": "北陸・富山の郷土料理と地酒を楽しめる居酒屋。秋葉原駅昭和通り口から徒歩1分で、かまくら個室を備える。",
-    "address": "東京都千代田区神田平河町1 第三東ビルB1F",
+    "description": "富山湾から直送する魚介など北陸の食材を使った創作和食と、北陸の日本酒約30種以上をそろえる居酒屋。富山湾の三大代表魚とされる白海老の唐揚が名物の一品。木のぬくもりを生かした「かまくら個室」が名物で、全60席。店内は全面禁煙で、平日昼はランチ営業もある。",
+    "address": "東京都千代田区神田平河町1 第3東ビルB1",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分 / 東京メトロ日比谷線秋葉原駅 1番出口 徒歩1分 / つくばエクスプレス秋葉原駅 徒歩1分",
+    "hours": "月・火・木・金 11:30〜14:00（L.O.13:30）、月〜木 17:00〜22:30（L.O.22:00）・金・祝前日 17:00〜23:00（L.O.22:15）・土 17:00〜22:00（L.O.21:30）",
+    "closed": "日曜・祝日・第1・第3土曜（12月は土曜も営業）",
+    "website": "https://suginoakari.gorp.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
-    "hours": "月・火・木 11:30〜14:00、17:00〜22:30 / 水 17:00〜22:30 / 金 11:30〜14:00、17:00〜23:00 / 土 17:00〜22:00",
-    "closed": "日祝定休",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "regional",
       "izakaya"
     ],
-    "lat": 35.6978,
-    "lng": 139.7758,
+    "tags": [
+      "日本酒",
+      "個室",
+      "ランチ",
+      "岩本町"
+    ],
+    "aliases": [
+      "杉のあかり 秋葉原",
+      "すぎのあかり"
+    ],
+    "lat": 35.697726,
+    "lng": 139.775789,
     "image": {
       "src": "/images/spots/suginoakari-kandahirakawacho.jpg",
-      "alt": "杉のあかりの店舗写真",
-      "width": 640,
-      "height": 425,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/58193/640x640_rect_58193620.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "岩本町"
-    ]
+      "alt": "杉のあかりの個室",
+      "width": 360,
+      "height": 239,
+      "sourceLabel": "杉のあかり 公式サイト",
+      "sourceUrl": "https://suginoakari.gorp.jp/"
+    }
   },
   {
     "id": 702,
