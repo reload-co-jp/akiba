@@ -17533,7 +17533,7 @@
     "address": "東京都千代田区神田和泉町1-3-3 タイワビル2F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-09",
     "hours": "月〜木・土 17:00〜23:00 / 金 17:00〜23:30 / 祝前日 17:00〜23:30",
     "website": "https://satomifooding.owst.jp/",
     "cuisine": [
@@ -17542,13 +17542,12 @@
     "lat": 35.6992,
     "lng": 139.776,
     "image": {
-      "src": "/images/spots/satomi-fooding-akihabara.jpg",
-      "alt": "trattoria イタリアン SATOMI fooding 秋葉原1号店の店舗写真",
-      "width": 640,
-      "height": 640,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/125883/640x640_rect_125883735.jpg",
-      "copyrightRisk": true
+      "src": "/images/spots/satomi-fooding-akihabara-interior.webp",
+      "alt": "trattoria イタリアン SATOMI fooding 秋葉原1号店の店内",
+      "width": 1036,
+      "height": 688,
+      "sourceLabel": "SATOMI DINING 公式サイト",
+      "sourceUrl": "https://satomi-dining.jp/"
     },
     "tags": [
       "ワイン",
@@ -17558,7 +17557,11 @@
       "昭和通り"
     ],
     "access": "JR秋葉原駅 昭和通り口 徒歩3分 / 東京メトロ日比谷線 秋葉原駅1番出口 徒歩3分",
-    "closed": "日曜・祝日"
+    "closed": "日曜・祝日",
+    "aliases": [
+      "SATOMI fooding",
+      "trattoria SATOMI fooding"
+    ]
   },
   {
     "id": 698,
@@ -22560,6 +22563,85 @@
       "height": 520,
       "sourceLabel": "順順餃子房 公式サイト",
       "sourceUrl": "http://junjungyouza.com/"
+    }
+  },
+  {
+    "id": 868,
+    "name": "炉端焼き 郷味 本店",
+    "slug": "satomi-robata-honten",
+    "category": "グルメ・カフェ",
+    "description": "神田和泉町のカーサビアンカ1階にある炉端焼きの居酒屋。カウンター12席では炉端で炙る様子を見ながら飲め、半個室風の座敷はつなげて最大17名まで座れる。ホタテの浜焼き、豚巻き串、ホッケ、黒豚しゃぶしゃぶ沖縄風、冬のぶりしゃぶなどがあり、日本酒もそろう。全席喫煙可のため20歳未満は入店できない。",
+    "address": "東京都千代田区神田和泉町1-4-1 カーサビアンカ1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩約4分",
+    "hours": "月〜木・土 17:00〜23:00（L.O.22:00） / 金・祝前日 17:00〜23:30（L.O.22:00）",
+    "closed": "日曜・祝日",
+    "website": "https://satomi-dining.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "izakaya",
+      "seafood"
+    ],
+    "tags": [
+      "炉端焼き",
+      "日本酒",
+      "喫煙可",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "郷味 本店",
+      "日本酒 炉端焼き 郷味 本店"
+    ],
+    "lat": 35.700047,
+    "lng": 139.776745,
+    "image": {
+      "src": "/images/spots/satomi-robata-honten.webp",
+      "alt": "炉端焼き 郷味 本店のカウンター席",
+      "width": 900,
+      "height": 720,
+      "sourceLabel": "SATOMI DINING 公式サイト",
+      "sourceUrl": "https://satomi-dining.jp/"
+    }
+  },
+  {
+    "id": 869,
+    "name": "スパニッシュ＆イタリアン SATOMI 秋葉原2号店",
+    "slug": "satomi-spanish-italian-akihabara-2",
+    "category": "グルメ・カフェ",
+    "description": "trattoria SATOMI fooding 秋葉原1号店の系列で、スペイン料理とイタリア料理を出すバル風の店。肉盛りプレート、生ブラータチーズのトマトパスタ、生ハムビスマルクなどのピザ、地中海パエリアがある。カウンター7席・テーブル26席・半個室の座敷10席の計45席で、全席禁煙。飲み放題付きの宴会コースもある。",
+    "address": "東京都千代田区神田佐久間町3-21",
+    "access": "東京メトロ日比谷線 秋葉原駅 徒歩2分 / JR秋葉原駅 徒歩3分",
+    "hours": "月〜木・土 17:00〜23:00（L.O.22:00） / 金 17:00〜23:30（L.O.22:30）",
+    "closed": "日曜・祝日",
+    "website": "https://meatbar-satomi.owst.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "spanish",
+      "italian"
+    ],
+    "tags": [
+      "イタリアン",
+      "飲み放題",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "SATOMI 秋葉原2号店",
+      "スパニッシュ＆イタリアンSATOMI 秋葉原2号店"
+    ],
+    "lat": 35.697689,
+    "lng": 139.778488,
+    "image": {
+      "src": "/images/spots/satomi-spanish-italian-akihabara-2.webp",
+      "alt": "スパニッシュ＆イタリアン SATOMI 秋葉原2号店の店内",
+      "width": 750,
+      "height": 600,
+      "sourceLabel": "SATOMI 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://meatbar-satomi.owst.jp/"
     }
   }
 ]
