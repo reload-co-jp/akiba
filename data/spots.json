@@ -14305,36 +14305,47 @@
     "name": "香福味坊",
     "slug": "osm-node-13364005451",
     "category": "グルメ・カフェ",
-    "description": "ガチ中華を提供する中華料理店。東北・広東・四川料理を扱う。秋葉原駅昭和通り口から徒歩1分。Chiyoda Terrace B1にあり、106席を備える。神田佐久間町にある。",
-    "lat": 35.697921,
-    "lng": 139.775239,
-    "website": "https://www.ajibo.tokyo/",
-    "image": {
-      "src": "/images/spots/osm-node-13364005451.jpg",
-      "alt": "香福味坊の店舗写真",
-      "width": 640,
-      "height": 427,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/251601/640x640_rect_7d9dd9c87d4d9fc88b8a5359b09efe91.jpg",
-      "copyrightRisk": true
-    },
+    "description": "神田の「味坊」を起点にガチ中華店を展開する味坊集団が、全店舗の要素を詰め込んだ「テーマパーク」として2022年6月に開いた中華料理店。1日22時間営業で、早点（中国式朝食）から昼・夜の定食や一品料理、深夜の一杯まで利用できる。Chiyoda Terraceの地下にあり、106席の店内では羊の丸焼きが並ぶ大卓の宴会もできる。",
+    "address": "東京都千代田区神田佐久間町1-21 Chiyoda Terrace B1",
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "hours": "朝食7:00〜10:00（L.O.9:30）/ ランチ11:00〜17:00 / ディナー17:00〜23:00 / 深夜23:00〜翌5:00（L.O.4:30）",
+    "closed": "無休",
+    "website": "https://www.ajibo.tokyo/shop/xiangfu.php",
     "tier": "A",
     "dataSource": "osm",
     "osmId": "node/13364005451",
-    "hours": "朝食7:00〜10:00（L.O.9:30）/ ランチ11:00〜17:00 / ディナー17:00〜23:00 / 深夜23:00〜翌5:00（L.O.4:30）",
+    "addressSource": "gsi-reverse",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "chinese"
     ],
-    "address": "東京都千代田区神田佐久間町1-21 Chiyoda Terrace B1",
-    "addressSource": "gsi-reverse",
+    "tags": [
+      "中華",
+      "モーニング",
+      "深夜営業",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "香福味坊 秋葉原",
+      "シャンフーアジボウ",
+      "コウフクアジボウ",
+      "味坊 秋葉原"
+    ],
+    "lat": 35.697921,
+    "lng": 139.775239,
+    "image": {
+      "src": "/images/spots/xiangfu-ajibo-official.png",
+      "alt": "香福味坊の店内と料理",
+      "width": 1400,
+      "height": 543,
+      "sourceLabel": "味坊集団 公式サイト",
+      "sourceUrl": "https://www.ajibo.tokyo/shop/xiangfu.php"
+    },
     "editorComment": {
       "text": "本場の中国料理が楽しめます。\n週替りのメニューが味わえるランチもおすすめ。",
       "authorId": 2
-    },
-    "lastVerified": "2026-09-02",
-    "tags": [
-      "昭和通り"
-    ]
+    }
   },
   {
     "id": 577,
