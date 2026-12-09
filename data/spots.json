@@ -22501,15 +22501,53 @@
       "昭和通り"
     ],
     "aliases": [
-      "順順餃子房 秋葉原2号店",
-      "順順餃子房",
-      "順順餃子"
+      "順順餃子房 2号店"
     ],
     "lat": 35.697689,
     "lng": 139.778488,
     "image": {
       "src": "/images/spots/junjun-gyozabo-akihabara-2.jpg",
       "alt": "順順餃子房 秋葉原2号店の外観",
+      "width": 520,
+      "height": 520,
+      "sourceLabel": "順順餃子房 公式サイト",
+      "sourceUrl": "http://junjungyouza.com/"
+    }
+  },
+  {
+    "id": 867,
+    "name": "順順餃子房 秋葉原本店",
+    "slug": "junjun-gyozabo-akihabara-honten",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原2号店・小伝馬町店などを展開する中華料理店「順順餃子房」の本店。看板の特製餃子は、自家製チキンスープを豚肉の餡に行き渡らせて焼き上げる。90種類以上の料理に2時間飲み放題が付いた食べ放題コース（3,680円〜）があり、45名までの宴会にも対応する。昼はランチ営業、夜はドリンク・特製餃子・小皿料理1品の晩酌セット（858円、17時以降）がある。",
+    "address": "東京都台東区台東1-7-2 秋州ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩5分",
+    "hours": "11:00〜23:00（L.O.22:30）",
+    "closed": "無休",
+    "website": "http://junjungyouza.com/shop/akihabarahonten/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "gyoza",
+      "chinese"
+    ],
+    "tags": [
+      "餃子",
+      "中華",
+      "食べ放題",
+      "飲み放題",
+      "ランチ"
+    ],
+    "aliases": [
+      "順順餃子房",
+      "順順餃子房 本店"
+    ],
+    "lat": 35.700573,
+    "lng": 139.776657,
+    "image": {
+      "src": "/images/spots/junjun-gyozabo-akihabara-honten.jpg",
+      "alt": "順順餃子房 秋葉原本店の外観",
       "width": 520,
       "height": 520,
       "sourceLabel": "順順餃子房 公式サイト",
