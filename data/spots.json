@@ -22657,5 +22657,43 @@
       "sourceLabel": "SATOMI 秋葉原2号店 公式サイト",
       "sourceUrl": "https://meatbar-satomi.owst.jp/"
     }
+  },
+  {
+    "id": 870,
+    "name": "Craft Beer 2むぎ",
+    "slug": "craft-beer-2mugi-kandaizumicho",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口側、神田和泉町の路地にあるクラフトビールのバー。木のカウンター10席を中心に全20席の小さな店で、刺身や煮込み、低温調理のサーモンなど居酒屋風の日替わりおつまみを合わせられる。全席禁煙で、土日祝は13時から営業する。",
+    "address": "東京都千代田区神田和泉町1-1-11 ワイズクレストビル1F",
+    "access": "東京メトロ日比谷線 秋葉原駅 徒歩2分 / JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "火〜金 15:00〜23:00（料理L.O.22:00） / 土日祝 13:00〜22:00",
+    "closed": "月曜（不定休あり）",
+    "website": "https://www.instagram.com/craft_beer_2mugi",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "クラフトビール",
+      "バー",
+      "昭和通り"
+    ],
+    "aliases": [
+      "2むぎ",
+      "Craft Beer 2mugi"
+    ],
+    "lat": 35.699059,
+    "lng": 139.776484,
+    "image": {
+      "src": "/images/spots/craft-beer-2mugi-kandaizumicho.jpg",
+      "alt": "Craft Beer 2むぎのカウンター席",
+      "width": 480,
+      "height": 383,
+      "sourceLabel": "ホットペッパーグルメ 店舗提供写真",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004445175/",
+      "copyrightRisk": true
+    }
   }
 ]
