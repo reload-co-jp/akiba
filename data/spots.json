@@ -23125,5 +23125,46 @@
       "sourceUrl": "https://r.gnavi.co.jp/rswfeabx0000/",
       "copyrightRisk": true
     }
+  },
+  {
+    "id": 880,
+    "name": "酒場 つむぎ堂 秋葉原店",
+    "slug": "tsumugido-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原駅昭和通り口の目の前のビル2Fにある和モダンな居酒屋。名物は「超ホロホロの茹でタン」「国産鶏の肉汁焼き」「呑める餃子」で、広島県瀬戸田産のノンワックスレモンを使ったレモンサワーもそろう。全70席で、カウンター席、2〜14名用の完全個室があり、50名からの貸切にも対応する。2時間飲み放題付きコースは4,000円からで、全席で加熱式たばこを吸える。",
+    "address": "東京都千代田区神田佐久間町2-10-2 2F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩30秒 / 東京メトロ日比谷線 秋葉原駅 徒歩1分",
+    "hours": "月〜金 17:00〜23:00・土日祝 16:00〜23:00（L.O.22:00、ドリンクL.O.22:30）",
+    "closed": "不定休",
+    "website": "https://www.hotpepper.jp/strJ004723899/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "izakaya"
+    ],
+    "tags": [
+      "個室",
+      "飲み放題",
+      "宴会",
+      "喫煙可",
+      "昭和通り"
+    ],
+    "aliases": [
+      "つむぎ堂",
+      "酒場 つむぎ堂",
+      "つむぎ堂 秋葉原店"
+    ],
+    "lat": 35.69808,
+    "lng": 139.776396,
+    "image": {
+      "src": "/images/spots/tsumugido-akihabara.jpg",
+      "alt": "酒場 つむぎ堂 秋葉原店の料理",
+      "width": 1280,
+      "height": 1280,
+      "sourceLabel": "楽天ぐるなび 店舗提供写真",
+      "sourceUrl": "https://r.gnavi.co.jp/ggjs512/",
+      "copyrightRisk": true
+    }
   }
 ]
