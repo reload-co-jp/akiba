@@ -17489,31 +17489,39 @@
     "name": "焼肉 笑 秋葉原本店",
     "slug": "yakiniku-emi-kandasakumacho",
     "category": "グルメ・カフェ",
-    "description": "仙台牛の赤身肉にこだわる焼肉店の秋葉原本店で、2019年に仙台牛提供認定店となった。秋葉原駅昭和通り口側、神田佐久間町2丁目のビル3Fにあり、総席数40席。カウンター席と8〜16名で使えるテーブル個室があり、一人焼肉から宴会・貸切まで対応する。",
+    "description": "仙台牛を中心とした厳選和牛を出す焼肉店の秋葉原本店で、仙台牛提供認定店。タン・カルビ・ハラミのほか、ウデ・モモ・イチボなどの赤身もそろえ、名物は塊で焼くハラミステーキ「笑い焼き」。神田佐久間町2丁目のビル3Fに40席があり、カウンター席と14〜20名用のテーブル個室を備え、一人焼肉から2時間飲み放題付きコース（7,000円〜）、18〜26名の貸切まで対応する。",
     "address": "東京都千代田区神田佐久間町2-11-1 3F",
+    "access": "東京メトロ日比谷線 秋葉原駅 徒歩2分 / JR秋葉原駅 徒歩3分",
+    "hours": "月〜金 11:30〜23:00（L.O.22:00、ドリンクL.O.22:15）・土日祝 11:30〜22:00（L.O.21:00、ドリンクL.O.21:30）",
+    "closed": "無休",
+    "website": "https://ggkn700.gorp.jp/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-12-02",
-    "hours": "月〜金・祝前日・祝後日 11:30〜23:00 / 土日祝 11:30〜22:00",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "yakiniku"
     ],
-    "lat": 35.6978,
-    "lng": 139.7764,
-    "image": {
-      "src": "/images/spots/yakiniku-emi-kandasakumacho.jpg",
-      "alt": "焼肉 笑の店舗写真",
-      "width": 640,
-      "height": 427,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/120570/640x640_rect_120570746.jpg",
-      "copyrightRisk": true
-    },
     "tags": [
-      "昭和通り",
+      "和牛",
       "個室",
-      "和牛"
-    ]
+      "飲み放題",
+      "昭和通り"
+    ],
+    "aliases": [
+      "焼肉 笑",
+      "焼肉笑",
+      "焼肉 笑 秋葉原"
+    ],
+    "lat": 35.697669,
+    "lng": 139.776426,
+    "image": {
+      "src": "/images/spots/yakiniku-emi-kandasakumacho-official.jpg",
+      "alt": "焼肉 笑の和牛の塊肉",
+      "width": 1165,
+      "height": 1169,
+      "sourceLabel": "焼肉 笑 公式サイト",
+      "sourceUrl": "https://ggkn700.gorp.jp/"
+    }
   },
   {
     "id": 695,
