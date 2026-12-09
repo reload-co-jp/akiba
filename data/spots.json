@@ -22866,5 +22866,45 @@
       "sourceLabel": "JY03 BASE 公式ショップ",
       "sourceUrl": "https://jy03base.thebase.in/"
     }
+  },
+  {
+    "id": 874,
+    "name": "昭和カルチャーバー ロンドベル",
+    "slug": "londobell-kaiju-sudacho",
+    "category": "グルメ・カフェ",
+    "description": "アニソンカラオケバー「秋葉原ロンドベル」の系列店で、怪獣や特撮ヒーローのフィギュア・造形物を並べた昭和カルチャーのカラオケバー。店内にはダーツ台もある。飲み放題は60分3,300円・120分4,500円（1品付、税サ別）で、23時以降は翌4時まで飲み放題のナイトプラン6,500円がある。",
+    "address": "東京都千代田区神田須田町2-17-14 山梅ビルB1",
+    "access": "JR秋葉原駅 電気街口 徒歩約4分 / 都営新宿線岩本町駅 徒歩約3分",
+    "hours": "18:00〜翌4:00",
+    "closed": "日曜・月曜",
+    "website": "https://londobellakb.wixsite.com/londobell/怪獣怪人バー",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "bar"
+    ],
+    "tags": [
+      "カラオケ",
+      "飲み放題",
+      "深夜営業",
+      "電気街"
+    ],
+    "aliases": [
+      "ロンドベル 神田須田町",
+      "怪獣怪人バー",
+      "昭和カルチャーカラオケバー ロンドベル",
+      "KAIJYU怪人"
+    ],
+    "lat": 35.696377,
+    "lng": 139.773407,
+    "image": {
+      "src": "/images/spots/londobell-kaiju-sudacho.jpg",
+      "alt": "昭和カルチャーバー ロンドベルの店内",
+      "width": 900,
+      "height": 1200,
+      "sourceLabel": "秋葉原ロンドベル 公式サイト",
+      "sourceUrl": "https://londobellakb.wixsite.com/londobell/怪獣怪人バー"
+    }
   }
 ]
