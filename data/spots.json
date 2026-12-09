@@ -16276,34 +16276,40 @@
     "name": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店",
     "slug": "uotan-kandasakumacho",
     "category": "グルメ・カフェ",
-    "description": "「俺の」シリーズの割烹業態で、本鮪や創作料理、炭火で焼く魚串などを出す和食店。秋葉原駅昭和通り口から徒歩3分、大きな窓が目印のビルの1階にある。個室を備え、宴会は最大40名まで対応。土日祝は昼12時から通しで営業し、不定休。",
+    "description": "「俺の」シリーズの割烹業態で、本鮪を使った刺身や創作料理、炭火で焼き上げる魚串を出す和食店。中トロや赤身を盛り込んだ名物の豪華魚盛りがあり、プレミアム日本酒もそろえる。飲み放題はビール・焼酎・日本酒・ワインなど約60種。店内に個室があり、季節の鍋付きなどの宴会コースもある。土日祝は昼12時から通しで営業する。",
     "address": "東京都千代田区神田佐久間町2-11 JD秋葉原ビル1F",
-    "hours": "月〜金 17:00〜23:00／土日祝 12:00〜23:00",
-    "lat": 35.697803,
-    "lng": 139.776352,
+    "access": "JR秋葉原駅 昭和通り口 徒歩約3分",
+    "hours": "月〜金 17:00〜23:00 / 土日祝 12:00〜23:00 / 祝前日 16:00〜23:00（料理L.O.22:00）",
+    "closed": "不定休",
     "website": "https://uozumi-akihabara.com/",
-    "image": {
-      "src": "/images/spots/uotan-kandasakumacho.jpg",
-      "alt": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店の店舗写真",
-      "width": 640,
-      "height": 360,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/326036/640x640_rect_c4ab9714bb1948aaabadfb4d6a699e2e.jpg",
-      "copyrightRisk": true
-    },
+    "tier": "A",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "seafood",
+      "izakaya"
+    ],
     "tags": [
       "本鮪",
       "炭火焼き",
       "割烹",
-      "昭和通り",
-      "個室"
+      "個室",
+      "昭和通り"
     ],
-    "cuisine": [
-      "izakaya"
+    "aliases": [
+      "うお炭 秋葉原店",
+      "うお炭 uozumi 秋葉原店",
+      "俺の割烹 うお炭"
     ],
-    "tier": "A",
-    "lastVerified": "2026-12-02",
-    "closed": "不定休"
+    "lat": 35.697803,
+    "lng": 139.776352,
+    "image": {
+      "src": "/images/spots/uotan-kandasakumacho-uomori.jpg",
+      "alt": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店の豪華魚盛り",
+      "width": 1300,
+      "height": 867,
+      "sourceLabel": "うお炭 秋葉原店 公式サイト",
+      "sourceUrl": "https://uozumi-akihabara.com/"
+    }
   },
   {
     "id": 653,
