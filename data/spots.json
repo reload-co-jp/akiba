@@ -17249,23 +17249,45 @@
   },
   {
     "id": 687,
-    "name": "沖縄料理青空 秋葉原",
+    "name": "沖縄料理 青空 秋葉原",
     "slug": "okinawa-ryouri-aozora-akihabara",
     "category": "グルメ・カフェ",
-    "description": "秋葉原駅から徒歩約5分。沖縄料理を専門とし、沖縄らしい雰囲気の中で郷土料理や沖縄直送の海鮮などを楽しめる。",
-    "address": "東京都千代田区神田佐久間町3-1",
+    "description": "昭和通り口側の城之内ビル1階にある沖縄料理の居酒屋。名物は自家製のイカ墨を使ったイカ墨リゾット（1,280円）と、要予約の島豚しゃぶしゃぶで、島豚しゃぶしゃぶは飲み放題付きのコースもある。全55席で、平日は翌0時まで営業する。全席喫煙可のため子ども連れでは入店できず、テーブルチャージが1人500円かかる。",
+    "address": "東京都千代田区神田佐久間町2-13 城之内ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩5分 / 東京メトロ日比谷線 秋葉原駅 徒歩3分",
+    "hours": "月〜金 17:00〜翌0:00（L.O.23:00） / 土・祝 17:00〜23:00（L.O.22:00）",
+    "closed": "日曜（不定休あり）",
+    "website": "https://www.hotpepper.jp/strJ001286033/",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "regional",
       "izakaya"
     ],
-    "lat": 35.6974,
-    "lng": 139.7774,
     "tags": [
+      "沖縄料理",
+      "飲み放題",
+      "喫煙可",
+      "深夜営業",
       "昭和通り"
-    ]
+    ],
+    "aliases": [
+      "沖縄料理青空 秋葉原",
+      "青空 秋葉原",
+      "古酒と沖縄料理 青空"
+    ],
+    "lat": 35.698416,
+    "lng": 139.776755,
+    "image": {
+      "src": "/images/spots/okinawa-ryouri-aozora-akihabara.jpg",
+      "alt": "沖縄料理 青空 秋葉原の料理とロゴ",
+      "width": 480,
+      "height": 480,
+      "sourceLabel": "ホットペッパーグルメ 店舗提供写真",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001286033/",
+      "copyrightRisk": true
+    }
   },
   {
     "id": 688,
