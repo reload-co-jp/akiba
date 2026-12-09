@@ -15651,32 +15651,40 @@
     "name": "I Love Gyoza アキバの竜王 秋葉原総本店",
     "slug": "ilovegyoza-akihabara",
     "category": "グルメ・カフェ",
-    "description": "手作り餃子や本格中華が中心。餃子を含む食べ放題と生ビール付き飲み放題の宴会プランも提供、東京都千代田区神田佐久間町3-37 MK佐久間町ビル1Fに位置する。",
+    "description": "昭和通り口側の路地裏にある、竜をモチーフにした派手な看板が目印の中華居酒屋。看板の竜王餃子は国産の野菜と肉を使い、餡から店で手作りする。餃子を含む30品の食べ放題に2時間飲み放題が付いたプラン（2,980円）や3,500円からのコースがあり、43席の店内は35〜50名で貸切もできる。全席喫煙可。",
     "address": "東京都千代田区神田佐久間町3-37 MK佐久間町ビル1F",
-    "hours": "月〜木 16:00〜23:30／金・祝前日 16:00〜翌3:00／土 14:00〜23:30／日祝 14:00〜23:00",
-    "lat": 35.698345,
-    "lng": 139.777634,
-    "image": {
-      "src": "/images/spots/ilovegyoza-akihabara.jpg",
-      "alt": "I Love Gyoza アキバの竜王 秋葉原総本店の店舗写真",
-      "width": 640,
-      "height": 359,
-      "sourceLabel": "食べログ 投稿写真",
-      "sourceUrl": "https://tblg.k-img.com/restaurant/images/Rvw/356103/640x640_rect_43c1b2e018fe85a53e6adc2df698426c.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "餃子",
-      "中華",
-      "食べ放題",
-      "昭和通り"
-    ],
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "月〜木 16:00〜23:30 / 金・祝前日 16:00〜翌3:00 / 土 14:00〜23:30 / 日祝 14:00〜23:00",
+    "closed": "年末年始（12月31日〜1月3日）",
+    "website": "https://ilovegyoza.owst.jp/",
+    "tier": "A",
+    "lastVerified": "2026-12-09",
     "cuisine": [
       "chinese",
       "gyoza"
     ],
-    "tier": "A",
-    "lastVerified": "2026-08-27"
+    "tags": [
+      "餃子",
+      "中華",
+      "食べ放題",
+      "飲み放題",
+      "喫煙可",
+      "昭和通り"
+    ],
+    "aliases": [
+      "アキバの竜王",
+      "I Love Gyoza アキバの竜王"
+    ],
+    "lat": 35.698345,
+    "lng": 139.777634,
+    "image": {
+      "src": "/images/spots/ilovegyoza-akihabara-storefront.webp",
+      "alt": "I Love Gyoza アキバの竜王 秋葉原総本店の外観",
+      "width": 600,
+      "height": 600,
+      "sourceLabel": "I Love Gyoza アキバの竜王 公式サイト",
+      "sourceUrl": "https://ilovegyoza.owst.jp/"
+    }
   },
   {
     "id": 633,
