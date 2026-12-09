@@ -23178,5 +23178,48 @@
       "sourceUrl": "https://r.gnavi.co.jp/ggjs512/",
       "copyrightRisk": true
     }
+  },
+  {
+    "id": 881,
+    "name": "秋葉原500バル",
+    "slug": "akihabara-500bar",
+    "category": "グルメ・カフェ",
+    "description": "日比谷線秋葉原駅4番出口の目の前、シャンピア秋葉原ビル1Fにあるピザが看板のバル。イタリア・カプート社の小麦で毎日仕込む生地を400℃の窯でクリスピーに焼くローマピザのほか、牛ハラミのレアステーキやリガトーニのパスタなどがある。最大20名で囲める特注ハイテーブル、ボックスソファ、14名まで座れる中二階のロフト、喫煙可のテラス席があり、2時間・3時間の飲み放題付きコース（4,000円〜）で宴会もできる。",
+    "address": "東京都千代田区神田佐久間町2-8-1 シャンピア秋葉原ビル1F",
+    "access": "東京メトロ日比谷線 秋葉原駅 4番出口 徒歩30秒 / JR秋葉原駅 徒歩4分",
+    "hours": "月〜土 17:00〜翌1:00（L.O.24:00）・日 17:00〜24:00（L.O.23:00）",
+    "closed": "年末年始",
+    "website": "https://ambition31142.wixsite.com/akb500bar",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "pizza",
+      "italian",
+      "bar"
+    ],
+    "tags": [
+      "ピザ",
+      "イタリアン",
+      "飲み放題",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "500バル",
+      "500BAR",
+      "秋葉原500BAR",
+      "Akihabara 500 Bar"
+    ],
+    "lat": 35.697426,
+    "lng": 139.776199,
+    "image": {
+      "src": "/images/spots/akihabara-500bar.jpg",
+      "alt": "秋葉原500バルの店内",
+      "width": 1600,
+      "height": 1067,
+      "sourceLabel": "秋葉原500バル 公式サイト",
+      "sourceUrl": "https://ambition31142.wixsite.com/akb500bar/about-1"
+    }
   }
 ]
