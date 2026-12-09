@@ -23261,5 +23261,45 @@
       "sourceLabel": "肉アバンギャルド 公式サイト",
       "sourceUrl": "https://meat-avantgarde.com/info"
     }
+  },
+  {
+    "id": 883,
+    "name": "麺ZIN さいとう",
+    "slug": "menzin-saito-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "元RIZINフェザー級王者の格闘家・斎藤裕が店主を務めるラーメン店。2025年1月に開業し、和牛の旨みを生かした白湯スープの「和牛白湯タンメン」を出す。和牛白湯タンメン＋チャー牛（1,400円）は「TRYラーメン大賞」新店部門に選ばれた。席はカウンター10席で、予約は不可。",
+    "address": "東京都千代田区神田佐久間町3-1 森本ビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "11:00〜15:00（L.O.） / 18:00〜21:00（L.O.）",
+    "closed": "月曜",
+    "website": "https://x.com/menzinsait90982",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "ramen"
+    ],
+    "tags": [
+      "ラーメン",
+      "ランチ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "麺ZINさいとう",
+      "麺ZIN",
+      "めんじん さいとう",
+      "Menzin Saito"
+    ],
+    "lat": 35.69748,
+    "lng": 139.7768,
+    "image": {
+      "src": "/images/spots/menzin-saito-kandasakumacho.png",
+      "alt": "麺ZIN さいとうの和牛白湯タンメン＋チャー牛",
+      "width": 1200,
+      "height": 630,
+      "sourceLabel": "Tokyo Ramen of the Year",
+      "sourceUrl": "https://tokyoramenoftheyear.com/ja/shop/shop-00384",
+      "copyrightRisk": true
+    }
   }
 ]
