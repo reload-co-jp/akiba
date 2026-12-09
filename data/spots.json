@@ -22739,5 +22739,45 @@
       "sourceUrl": "https://www.hotpepper.jp/strJ004445175/",
       "copyrightRisk": true
     }
+  },
+  {
+    "id": 871,
+    "name": "四文屋 秋葉原店",
+    "slug": "shimonya-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "中野区の新井薬師で1998年に1号店を開いた焼きとり・焼きとんの居酒屋チェーン「四文屋」の秋葉原店。炭火で焼く焼きとり・焼きとんを手頃な価格で出す大衆酒場で、昭和通り口側のKIビル1階にある。土日祝は13:00から営業しており、昼から飲める。",
+    "address": "東京都千代田区神田佐久間町2-13-27 KIビル1F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線秋葉原駅 徒歩1分",
+    "hours": "平日 16:30〜23:30・土日祝 13:00〜23:30",
+    "website": "https://shimonya.com/posts/store?sort=n",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "焼き鳥",
+      "やきとん",
+      "昼飲み",
+      "チェーン",
+      "昭和通り"
+    ],
+    "aliases": [
+      "四文屋",
+      "しもんや",
+      "Shimonya"
+    ],
+    "lat": 35.698326,
+    "lng": 139.776428,
+    "image": {
+      "src": "/images/spots/shimonya-akihabara.jpg",
+      "alt": "四文屋の公式ロゴ",
+      "width": 1200,
+      "height": 630,
+      "sourceLabel": "四文屋 公式サイト",
+      "sourceUrl": "https://shimonya.com/posts/store?sort=n"
+    }
   }
 ]
