@@ -22941,5 +22941,44 @@
     ],
     "lat": 35.697803,
     "lng": 139.776352
+  },
+  {
+    "id": 876,
+    "name": "中華料理 食福",
+    "slug": "shokufuku-kandasakumacho",
+    "category": "グルメ・カフェ",
+    "description": "昭和通り口と日比谷線秋葉原駅の間、高架下の通りにある町中華。赤いテントと「食福」の看板が目印で、店頭に写真付きメニューを掲げる。定食・餃子・チャーハン・麻婆豆腐などを出し、昼はランチ、夜は飲み放題付きの宴会にも対応する。席はテーブル席が中心で、支払いは現金のみ。",
+    "address": "東京都千代田区神田佐久間町2-12",
+    "access": "東京メトロ日比谷線 秋葉原駅 4番出口 徒歩1分 / JR秋葉原駅 昭和通り口 徒歩3分 / 都営新宿線 岩本町駅 A4出口 徒歩4分",
+    "closed": "日曜",
+    "website": "https://www.hotpepper.jp/strJ001264711/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "chinese"
+    ],
+    "tags": [
+      "中華",
+      "ランチ",
+      "宴会",
+      "昭和通り"
+    ],
+    "aliases": [
+      "食福",
+      "中華料理食福",
+      "Shokufuku"
+    ],
+    "lat": 35.697401,
+    "lng": 139.77589,
+    "image": {
+      "src": "/images/spots/shokufuku-kandasakumacho.jpg",
+      "alt": "中華料理 食福の外観",
+      "width": 480,
+      "height": 360,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001264711/",
+      "copyrightRisk": true
+    }
   }
 ]
