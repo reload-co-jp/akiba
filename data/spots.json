@@ -23221,5 +23221,45 @@
       "sourceLabel": "秋葉原500バル 公式サイト",
       "sourceUrl": "https://ambition31142.wixsite.com/akb500bar/about-1"
     }
+  },
+  {
+    "id": 882,
+    "name": "暴走熟成肉庫 肉アバンギャルド",
+    "slug": "meat-avantgarde-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "2014年8月に秋葉原で開業した熟成肉専門のバル。氷温熟成させた黒毛和牛を部位ごとに選べる「熟成肉タリアータ」（100g 1,078円〜）や、国産牛の骨付き「Lボーン プライムステーキ」が看板メニュー。1階は焼き台を望むカウンターとテーブル席、2階はテーブル席で、全49席・全席禁煙。ワインと前菜・アヒージョなどバル料理も揃う。",
+    "address": "東京都千代田区神田佐久間町2-8-3 東紳協ビル1F・2F",
+    "access": "JR秋葉原駅 徒歩3分",
+    "hours": "平日 17:00〜24:00・土日祝 16:00〜23:00",
+    "closed": "無休（1/1休み）",
+    "website": "https://meat-avantgarde.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "steak",
+      "bar"
+    ],
+    "tags": [
+      "和牛",
+      "ワイン",
+      "昭和通り"
+    ],
+    "aliases": [
+      "肉アバンギャルド",
+      "ミートアバンギャルド",
+      "Meat Avantgarde",
+      "MEAT AVANTGARDE AKIHABARA"
+    ],
+    "lat": 35.697426,
+    "lng": 139.776199,
+    "image": {
+      "src": "/images/spots/meat-avantgarde-akihabara.jpg",
+      "alt": "肉アバンギャルドの店内",
+      "width": 640,
+      "height": 480,
+      "sourceLabel": "肉アバンギャルド 公式サイト",
+      "sourceUrl": "https://meat-avantgarde.com/info"
+    }
   }
 ]
