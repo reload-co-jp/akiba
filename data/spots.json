@@ -22475,5 +22475,45 @@
     "aliases": [
       "かもめ食堂 ヨドバシAkiba店"
     ]
+  },
+  {
+    "id": 866,
+    "name": "順順餃子房 秋葉原2号店",
+    "slug": "junjun-gyozabo-akihabara-2",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原本店・小伝馬町店などを展開する中華料理店「順順餃子房」の秋葉原2号店。看板の特製餃子は、自家製チキンスープを豚肉の餡に行き渡らせて焼き上げる。公式サイトのランチメニューには担々麺や焼きそばなどの麺類、麻婆豆腐セット・油淋鶏セットといった定食が並ぶ。17時以降はドリンク・特製餃子・小皿料理1品を選べる晩酌セット（858円）がある。",
+    "address": "東京都千代田区神田佐久間町3-21",
+    "access": "JR秋葉原駅 昭和通り口 徒歩3分",
+    "hours": "11:00〜15:00 / 17:00〜23:00（L.O.22:30）",
+    "closed": "土曜・日曜",
+    "website": "http://junjungyouza.com/shop/akihabara2/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-09",
+    "cuisine": [
+      "gyoza",
+      "chinese"
+    ],
+    "tags": [
+      "餃子",
+      "中華",
+      "ランチ",
+      "昭和通り"
+    ],
+    "aliases": [
+      "順順餃子房 秋葉原2号店",
+      "順順餃子房",
+      "順順餃子"
+    ],
+    "lat": 35.697689,
+    "lng": 139.778488,
+    "image": {
+      "src": "/images/spots/junjun-gyozabo-akihabara-2.jpg",
+      "alt": "順順餃子房 秋葉原2号店の外観",
+      "width": 520,
+      "height": 520,
+      "sourceLabel": "順順餃子房 公式サイト",
+      "sourceUrl": "http://junjungyouza.com/"
+    }
   }
 ]
