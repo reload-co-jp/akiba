@@ -14769,9 +14769,21 @@
       "ランチ",
       "昭和通り"
     ],
-    "lastVerified": "2026-12-03",
+    "lastVerified": "2026-12-09",
     "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅1番出口 徒歩2分 / 都営新宿線 岩本町駅A4出口 徒歩4分",
-    "closed": "無休"
+    "closed": "無休",
+    "aliases": [
+      "陳家私菜",
+      "CHINKASHISAI 秋葉原店"
+    ],
+    "image": {
+      "src": "/images/spots/chinke-shisai-akihabara.jpg",
+      "alt": "陳家私菜 秋葉原店の店内",
+      "width": 1200,
+      "height": 600,
+      "sourceLabel": "陳家私菜 公式サイト",
+      "sourceUrl": "https://chin-z.com/秋葉原店/"
+    }
   },
   {
     "id": 598,

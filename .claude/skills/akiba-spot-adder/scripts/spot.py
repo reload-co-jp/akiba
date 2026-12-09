@@ -75,7 +75,7 @@ def fetch(url, timeout=15, retries=2):
 def normalize_url(url):
     if not url:
         return ""
-    p = urllib.parse.urlsplit(url.strip())
+    p = urllib.parse.urlsplit(urllib.parse.unquote(url.strip()))
     host = p.netloc.lower().removeprefix("www.").removeprefix("m.")
     query = [
         (k, v)
