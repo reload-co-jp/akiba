@@ -1428,5 +1428,257 @@
     "id": 282,
     "name": "ビッグエコー",
     "nameEn": "Big Echo"
+  },
+  {
+    "id": 283,
+    "name": "とある暗部の少女共棲",
+    "nameEn": "A Certain Item of Dark Side",
+    "kind": "work"
+  },
+  {
+    "id": 284,
+    "name": "みなと商事コインランドリー",
+    "nameEn": "Minato Shoji Coin Laundry",
+    "kind": "work"
+  },
+  {
+    "id": 285,
+    "name": "Unnamed Memory",
+    "nameEn": "Unnamed Memory",
+    "kind": "work"
+  },
+  {
+    "id": 286,
+    "name": "生徒会にも穴はある！",
+    "nameEn": "Seitokai ni mo Ana wa Aru!",
+    "kind": "work"
+  },
+  {
+    "id": 287,
+    "name": "ぶいすぽっ！",
+    "nameEn": "VSPO!",
+    "kind": "work"
+  },
+  {
+    "id": 288,
+    "name": "薬屋のひとりごと",
+    "nameEn": "The Apothecary Diaries",
+    "kind": "work"
+  },
+  {
+    "id": 289,
+    "name": "ゼンレスゾーンゼロ",
+    "nameEn": "Zenless Zone Zero",
+    "kind": "work"
+  },
+  {
+    "id": 290,
+    "name": "パンティ&ストッキング",
+    "nameEn": "Panty & Stocking",
+    "kind": "work"
+  },
+  {
+    "id": 291,
+    "name": "ガールズバンドクライ",
+    "nameEn": "Girls Band Cry",
+    "kind": "work"
+  },
+  {
+    "id": 292,
+    "name": "アイドルマスター ミリオンライブ！",
+    "nameEn": "THE IDOLM@STER MILLION LIVE!",
+    "kind": "work"
+  },
+  {
+    "id": 293,
+    "name": "エヴァンゲリオン",
+    "nameEn": "Evangelion",
+    "kind": "work"
+  },
+  {
+    "id": 294,
+    "name": "Summer Days",
+    "nameEn": "Summer Days",
+    "kind": "work"
+  },
+  {
+    "id": 295,
+    "name": "少女終末旅行",
+    "nameEn": "Girls' Last Tour",
+    "kind": "work"
+  },
+  {
+    "id": 296,
+    "name": "シメジ シミュレーション",
+    "nameEn": "Shimeji Simulation",
+    "kind": "work"
+  },
+  {
+    "id": 297,
+    "name": "アイカツ！",
+    "nameEn": "Aikatsu!",
+    "kind": "work"
+  },
+  {
+    "id": 298,
+    "name": "リラックマ",
+    "nameEn": "Rilakkuma",
+    "kind": "work"
+  },
+  {
+    "id": 299,
+    "name": "ガンダム",
+    "nameEn": "Gundam",
+    "kind": "work"
+  },
+  {
+    "id": 300,
+    "name": "勝利の女神：NIKKE",
+    "nameEn": "GODDESS OF VICTORY: NIKKE",
+    "kind": "work"
+  },
+  {
+    "id": 301,
+    "name": "FX戦士くるみちゃん",
+    "nameEn": "FX Fighter Kurumi-chan",
+    "kind": "work"
+  },
+  {
+    "id": 302,
+    "name": "僕の心のヤバイやつ",
+    "nameEn": "The Dangers in My Heart",
+    "kind": "work"
+  },
+  {
+    "id": 303,
+    "name": "東方Project",
+    "nameEn": "Touhou Project",
+    "kind": "work"
+  },
+  {
+    "id": 304,
+    "name": "メダロット",
+    "nameEn": "Medarot",
+    "kind": "work"
+  },
+  {
+    "id": 305,
+    "name": "宇宙船サジタリウス",
+    "nameEn": "Spaceship Sagittarius",
+    "kind": "work"
+  },
+  {
+    "id": 306,
+    "name": "夢色パティシエール",
+    "nameEn": "Yumeiro Patissiere",
+    "kind": "work"
+  },
+  {
+    "id": 307,
+    "name": "NO.6",
+    "nameEn": "No. 6",
+    "kind": "work"
+  },
+  {
+    "id": 308,
+    "name": "めっちゃカメレオン",
+    "nameEn": "Meccha Chameleon",
+    "kind": "work"
+  },
+  {
+    "id": 309,
+    "name": "東京喰種",
+    "nameEn": "Tokyo Ghoul",
+    "kind": "work"
+  },
+  {
+    "id": 310,
+    "name": "グランド・セフト・オート",
+    "nameEn": "Grand Theft Auto",
+    "kind": "work"
+  },
+  {
+    "id": 311,
+    "name": "Summer Pockets",
+    "nameEn": "Summer Pockets",
+    "kind": "work"
+  },
+  {
+    "id": 312,
+    "name": "東京リベンジャーズ",
+    "nameEn": "Tokyo Revengers",
+    "kind": "work"
+  },
+  {
+    "id": 313,
+    "name": "テイルズ オブ アライズ",
+    "nameEn": "Tales of Arise",
+    "kind": "work"
+  },
+  {
+    "id": 314,
+    "name": "ユミアのアトリエ",
+    "nameEn": "Atelier Yumia",
+    "kind": "work"
+  },
+  {
+    "id": 315,
+    "name": "魔法の姉妹ルルットリリィ",
+    "nameEn": "Magical Sisters LuluttoLilly",
+    "kind": "work"
+  },
+  {
+    "id": 316,
+    "name": "おじさんはカワイイものがお好き。",
+    "nameEn": "Ojisan wa Kawaii Mono ga Osuki.",
+    "kind": "work"
+  },
+  {
+    "id": 317,
+    "name": "塊魂",
+    "nameEn": "Katamari Damacy",
+    "kind": "work"
+  },
+  {
+    "id": 318,
+    "name": "魔法少女ノ魔女裁判",
+    "nameEn": "Magical Girl Witch Trials",
+    "kind": "work"
+  },
+  {
+    "id": 319,
+    "name": "鳴潮",
+    "nameEn": "Wuthering Waves",
+    "kind": "work"
+  },
+  {
+    "id": 320,
+    "name": "私がモテないのはどう考えてもお前らが悪い！",
+    "nameEn": "WataMote",
+    "kind": "work"
+  },
+  {
+    "id": 321,
+    "name": "NEW GAME!",
+    "nameEn": "NEW GAME!",
+    "kind": "work"
+  },
+  {
+    "id": 322,
+    "name": "魔法少女育成計画",
+    "nameEn": "Magical Girl Raising Project",
+    "kind": "work"
+  },
+  {
+    "id": 323,
+    "name": "彼女、お借りします",
+    "nameEn": "Rent-A-Girlfriend",
+    "kind": "work"
+  },
+  {
+    "id": 324,
+    "name": "仮面ライダー",
+    "nameEn": "Kamen Rider",
+    "kind": "work"
   }
 ]
