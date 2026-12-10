@@ -24,6 +24,8 @@ export type Tag = {
 export type AmazonItem = {
   asin: string
   title: string
+  /** 商品画像URL（m.media-amazon.com）。ウィジェット画像が出ない商品用 */
+  image?: string
 }
 
 export const getAllTagsData = (): Tag[] => tagsData as Tag[]

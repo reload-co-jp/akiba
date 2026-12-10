@@ -697,7 +697,29 @@
     "id": 141,
     "name": "ラブライブ！",
     "nameEn": "Love Live!",
-    "kind": "work"
+    "kind": "work",
+    "amazonItems": [
+      {
+        "asin": "B0H4YJCY59",
+        "title": "虹ヶ咲学園スクールアイドル同好会 8th Live! TOKIMEKI Express Blu-ray Memorial BOX",
+        "image": "https://m.media-amazon.com/images/I/81DSNsS+ZVL._AC_SX679_.jpg"
+      },
+      {
+        "asin": "B0HCNP8QLR",
+        "title": "ラブライブ! 蓮ノ空女学院スクールアイドルクラブ 6th Live Dream ~Bloom Garden Party~ Blu-ray Memorial BOX",
+        "image": "https://m.media-amazon.com/images/I/71re8KN+jLL._AC_SY679_.jpg"
+      },
+      {
+        "asin": "B009SASPTG",
+        "title": "ラブライブ! μ's Best Album Best Live! collection",
+        "image": "https://m.media-amazon.com/images/I/81InIQ65ETL._AC_SX679_.jpg"
+      },
+      {
+        "asin": "B0FDWXTLQN",
+        "title": "ラブライブ！サンシャイン!! Aqours Finale LoveLive! ～永久stage～ Blu-ray Memorial BOX",
+        "image": "https://m.media-amazon.com/images/I/71cb0kD6KoL._AC_SX679_.jpg"
+      }
+    ]
   },
   {
     "id": 142,

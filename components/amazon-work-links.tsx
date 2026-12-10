@@ -77,7 +77,7 @@ export const AmazonWorkLinks = ({ article, lang = "ja" }: Props) => {
                 className="amazon-product-card"
               >
                 <img
-                  src={getAmazonImageUrl(item.asin)}
+                  src={item.image ?? getAmazonImageUrl(item.asin)}
                   alt=""
                   loading="lazy"
                   className="amazon-product-card__image"
