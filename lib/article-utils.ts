@@ -17,6 +17,13 @@ export type Tag = {
   kind?: "work"
   /** Amazon関連商品検索用キーワード。略称タグなどで name 以外を使いたい場合に指定。 */
   amazonKeyword?: string
+  /** このタグが付いた記事に商品カードとして表示するAmazon商品。 */
+  amazonItems?: AmazonItem[]
+}
+
+export type AmazonItem = {
+  asin: string
+  title: string
 }
 
 export const getAllTagsData = (): Tag[] => tagsData as Tag[]

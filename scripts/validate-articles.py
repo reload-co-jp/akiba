@@ -59,7 +59,14 @@ def main():
 
     tag_ids = set()
     if TAGS_JSON.exists():
-        tag_ids = {t["id"] for t in json.loads(TAGS_JSON.read_text(encoding="utf-8"))}
+        tags = json.loads(TAGS_JSON.read_text(encoding="utf-8"))
+        tag_ids = {t["id"] for t in tags}
+        for t in tags:
+            for item in t.get("amazonItems") or []:
+                if not isinstance(item, dict) or not re.fullmatch(r"[A-Z0-9]{10}", str(item.get("asin", ""))):
+                    fail(errors, f"tag {t['id']}: amazonItems asin must be 10 uppercase alphanumerics")
+                elif not str(item.get("title", "")).strip():
+                    fail(errors, f"tag {t['id']}: amazonItems[{item['asin']}].title missing or empty")
     else:
         warnings.append(f"{TAGS_JSON} not found — skipping tagIds existence check")
 

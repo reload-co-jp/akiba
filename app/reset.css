@@ -2729,6 +2729,58 @@ body {
   background-color: #f08804;
 }
 
+.amazon-product-cards {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  list-style: none;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+
+.amazon-product-card {
+  background-color: #fff;
+  border: 1px solid rgba(96, 120, 111, 0.18);
+  border-radius: 8px;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 0.75rem;
+  text-decoration: none;
+}
+
+.amazon-product-card:hover {
+  border-color: #ff9900;
+}
+
+.amazon-product-card__image {
+  aspect-ratio: 1;
+  object-fit: contain;
+  width: 100%;
+}
+
+.amazon-product-card__title {
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  display: -webkit-box;
+  flex: 1;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  overflow: hidden;
+}
+
+.amazon-product-card__button {
+  background-color: #ff9900;
+  border-radius: 6px;
+  color: #111;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 0.375rem;
+  text-align: center;
+}
+
 .amazon-work-links__disclosure {
   color: #8a6f63;
   font-size: 0.75rem;
