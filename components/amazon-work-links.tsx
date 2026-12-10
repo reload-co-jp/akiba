@@ -15,28 +15,24 @@ const copy: Record<
   {
     title: string
     linkLabel: (name: string) => string
-    buy: string
     disclosure: string
   }
 > = {
   ja: {
     title: "関連商品",
     linkLabel: (name) => `「${name}」の関連商品をAmazonで探す`,
-    buy: "Amazonで見る",
     disclosure:
       "Amazonのアソシエイトとして、アキバLiveは適格販売により収入を得ています。",
   },
   en: {
     title: "Related Merchandise",
     linkLabel: (name) => `Shop "${name}" items on Amazon.co.jp`,
-    buy: "View on Amazon",
     disclosure:
       "As an Amazon Associate, Akiba Live earns from qualifying purchases.",
   },
   zh: {
     title: "相关商品",
     linkLabel: (name) => `在Amazon.co.jp查找「${name}」相关商品`,
-    buy: "在Amazon查看",
     disclosure: "作为亚马逊联盟成员，Akiba Live 从符合条件的购买中获得收入。",
   },
 }
@@ -83,7 +79,6 @@ export const AmazonWorkLinks = ({ article, lang = "ja" }: Props) => {
                   className="amazon-product-card__image"
                 />
                 <span className="amazon-product-card__title">{item.title}</span>
-                <span className="amazon-product-card__button">{t.buy}</span>
               </a>
             </li>
           ))}
