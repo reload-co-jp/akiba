@@ -1733,5 +1733,41 @@
     "name": "仮面ライダー",
     "nameEn": "Kamen Rider",
     "kind": "work"
+  },
+  {
+    "id": 325,
+    "name": "beatmania IIDX",
+    "nameEn": "beatmania IIDX",
+    "kind": "work"
+  },
+  {
+    "id": 326,
+    "name": "jubeat",
+    "nameEn": "jubeat",
+    "kind": "work"
+  },
+  {
+    "id": 327,
+    "name": "バカとテストと召喚獣",
+    "nameEn": "Baka and Test",
+    "kind": "work"
+  },
+  {
+    "id": 328,
+    "name": "お兄ちゃんはおしまい！",
+    "nameEn": "Onimai: I'm Now Your Sister!",
+    "kind": "work"
+  },
+  {
+    "id": 329,
+    "name": "ウルトラマン",
+    "nameEn": "Ultraman",
+    "kind": "work"
+  },
+  {
+    "id": 330,
+    "name": "ハコネクト",
+    "nameEn": "Haconect",
+    "kind": "work"
   }
 ]
