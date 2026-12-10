@@ -1479,7 +1479,19 @@
     "id": 287,
     "name": "ぶいすぽっ！",
     "nameEn": "VSPO!",
-    "kind": "work"
+    "kind": "work",
+    "amazonItems": [
+      {
+        "asin": "B0HPJP48JT",
+        "title": "ぶいすぽっ！ スケールフィギュア -Play with paint- vol.10 紡木こかげ",
+        "image": "https://m.media-amazon.com/images/I/41pOKZlKj9L._AC_SX679_.jpg"
+      },
+      {
+        "asin": "B0GVMRBJS4",
+        "title": "ぶいすぽっ！ VSPO! GEAR マウスパッド 橘ひなの Edition ゲーミングマウスパッド",
+        "image": "https://m.media-amazon.com/images/I/61AUJDWB-RL._AC_SX679_.jpg"
+      }
+    ]
   },
   {
     "id": 288,
@@ -1503,7 +1515,14 @@
     "id": 291,
     "name": "ガールズバンドクライ",
     "nameEn": "Girls Band Cry",
-    "kind": "work"
+    "kind": "work",
+    "amazonItems": [
+      {
+        "asin": "4867169889",
+        "title": "ガールズバンドクライ 1 (Ride Comics)",
+        "image": "https://m.media-amazon.com/images/I/81kiBoT+2rL._AC_SX679_.jpg"
+      }
+    ]
   },
   {
     "id": 292,
@@ -1557,7 +1576,19 @@
     "id": 300,
     "name": "勝利の女神：NIKKE",
     "nameEn": "GODDESS OF VICTORY: NIKKE",
-    "kind": "work"
+    "kind": "work",
+    "amazonItems": [
+      {
+        "asin": "4099431592",
+        "title": "勝利の女神:NIKKE すいーとえんかうんと 1巻 イラスト集付き特装版",
+        "image": "https://m.media-amazon.com/images/I/71OjhpvGorL._AC_SX679_.jpg"
+      },
+      {
+        "asin": "B0GSXWQJKZ",
+        "title": "勝利の女神：NIKKE　公式設定資料集",
+        "image": "https://m.media-amazon.com/images/I/81vhEli6XAL._AC_SX679_.jpg"
+      }
+    ]
   },
   {
     "id": 301,
