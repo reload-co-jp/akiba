@@ -52,6 +52,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -495,7 +497,28 @@ GNEWS_QUERIES = {
     "gnews_bellesalle": '"ベルサール秋葉原" when:30d',
     "gnews_udx": '"秋葉原UDX" when:30d',
     "gnews_gigo": '"GiGO秋葉原" when:30d',
+    # Shop openings/closings/relocations. The broad "秋葉原" sweep mixes these
+    # with event and incident news and caps at ~100 rows, so store news drops
+    # out. This query surfaces 流通ニュース / エルミタージュ「アキバ取材班」/
+    # AKIBA PC Hotline! shop items directly (gdm.or.jp and ryutsuu.biz pages
+    # 403 here, so confirm on PR TIMES, the shop's own site or kaiten_heiten).
+    "gnews_shop": '秋葉原 (開店 OR オープン OR 新店舗 OR 閉店 OR 閉業 OR 移転) when:30d',
 }
+
+# 開店閉店.com (kaiten-heiten.com) covers new/closed shops nationwide. Its
+# category pages are prefecture-wide (category/tokyo/ is ~10 Tokyo items per
+# page, almost none in Akihabara), but WordPress search RSS works and is
+# precise: "?s=秋葉原" returns only Akihabara-area shops (UDX tenants,
+# 外神田, 末広町). Titles are "【開店】<shop>" / "【閉店】<shop>". Pages are
+# summaries — confirm opening date and details on the shop's own site or
+# press release before writing.
+KAITEN_HEITEN_QUERIES = [("秋葉原", 2), ("末広町", 1), ("岩本町", 1)]
+KAITEN_HEITEN_MAX_AGE_DAYS = 45
+# The search also matches body text such as related-post links (湘南藤沢 on
+# page 2) and same-named towns (栃木県那須塩原市末広町). Keep a row only when
+# the title names the area or the RSS <description> (which carries the
+# shop's 住所) has a 千代田区 address.
+KAITEN_HEITEN_TITLE_RE = re.compile(r"秋葉原|アキバ|UDX")
 
 
 def gnews_rows(query):
@@ -514,10 +537,49 @@ def gnews_rows(query):
     return rows
 
 
+def list_kaiten_heiten():
+    """開店閉店.com search-RSS rows for the Akihabara area, newest first.
+    Each search feed holds 10 items per page; rows older than
+    KAITEN_HEITEN_MAX_AGE_DAYS are dropped (岩本町 search mixes in old posts)."""
+    cutoff = datetime.now(timezone.utc) - timedelta(days=KAITEN_HEITEN_MAX_AGE_DAYS)
+    rows, seen = [], set()
+    for query, pages in KAITEN_HEITEN_QUERIES:
+        for page in range(1, pages + 1):
+            url = ("https://kaiten-heiten.com/?s=" + urllib.parse.quote(query)
+                   + "&feed=rss2" + ("" if page == 1 else f"&paged={page}"))
+            try:
+                text = fetch(url)
+            except Exception:
+                if page == 1:
+                    raise
+                break
+            for it in re.findall(r"<item>(.*?)</item>", text, re.S):
+                link = re.search(r"<link>(.*?)</link>", it, re.S).group(1).strip()
+                if link in seen:
+                    continue
+                pub = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
+                if pub:
+                    try:
+                        if parsedate_to_datetime(pub.group(1)) < cutoff:
+                            continue
+                    except (TypeError, ValueError):
+                        pass
+                seen.add(link)
+                title = dec(re.search(r"<title>(.*?)</title>", it, re.S).group(1))
+                desc = re.search(r"<description>(.*?)</description>", it, re.S)
+                desc = html.unescape(desc.group(1)) if desc else ""
+                if not (KAITEN_HEITEN_TITLE_RE.search(title) or "東京都千代田区" in desc):
+                    continue
+                rows.append((pub.group(1)[:16] if pub else "", title, link))
+    return rows
+
+
 def source_rows(name):
     """Raw (extra_or_None, title, url) rows for one source, unfiltered."""
     if name in GNEWS_QUERIES:
         return gnews_rows(GNEWS_QUERIES[name])
+    if name == "kaiten_heiten":
+        return list_kaiten_heiten()
     if name == "walkerplus":
         rows = list_walkerplus()
         return rows
@@ -531,7 +593,7 @@ def cmd_list(args):
     args = [a for a in args if a != "--all"]
     target = args[0] if args else "all"
     if target == "all":
-        for name in list(SOURCES) + ["walkerplus"] + list(GNEWS_QUERIES):
+        for name in list(SOURCES) + ["walkerplus", "kaiten_heiten"] + list(GNEWS_QUERIES):
             try:
                 list_source(name, skip_known=skip_known)
             except Exception as e:
@@ -808,7 +870,7 @@ def cmd_scan(args):
     and their dedup is unreliable (see SKILL.md gnews note)."""
     out_path = Path(args[0]) if args else REPO_ROOT / "tmp" / "harvest-queue.json"
     idx = dedup_index()
-    names = list(SOURCES) + ["walkerplus"] + list(GNEWS_QUERIES)
+    names = list(SOURCES) + ["walkerplus", "kaiten_heiten"] + list(GNEWS_QUERIES)
     queue, errors = [], {}
     with ThreadPoolExecutor(8) as ex:
         futs = {name: ex.submit(source_rows, name) for name in names}
