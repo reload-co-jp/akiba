@@ -486,8 +486,15 @@
   {
     "id": 99,
     "name": "トリッカル",
-    "nameEn": "Trickle",
-    "kind": "work"
+    "nameEn": "Trickcal",
+    "kind": "work",
+    "amazonItems": [
+      {
+        "asin": "B0HTD8ZBZB",
+        "title": "トリッカル・もちもちほっペ大作戦 ねんどろいど ｽﾋﾟｷ",
+        "image": "https://m.media-amazon.com/images/I/61559FXM1LL._AC_SX679_.jpg"
+      }
+    ]
   },
   {
     "id": 100,
