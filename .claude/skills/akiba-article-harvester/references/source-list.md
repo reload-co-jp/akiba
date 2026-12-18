@@ -72,6 +72,14 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
   - `gnews_bellesalle` ("ベルサール秋葉原"), `gnews_udx` ("秋葉原UDX"), `gnews_gigo` ("GiGO秋葉原"), each limited to the last 30 days.
   - Notes: these large event venues have no usable listing of their own (bellesalle.co.jp/event/ has no per-venue links, udx.jp is rarely updated, gigo.co.jp redirects). Resolve each row like any gnews row.
 
+- Google News RSS shop query (`gnews_shop`)
+  - Query: `秋葉原 (開店 OR オープン OR 新店舗 OR 閉店 OR 閉業 OR 移転) when:30d`
+  - Notes: shop openings, closings and relocations. The broad `gnews` sweep mixes these with event and incident news and caps at ~100 rows, so store news drops out. Surfaces 流通ニュース, エルミタージュ「アキバ取材班」 and AKIBA PC Hotline! shop items. gdm.or.jp and ryutsuu.biz pages 403 here: confirm on PR TIMES, the shop's own site, AKIBA PC Hotline! or `kaiten_heiten`.
+
+- 開店閉店.com (`kaiten_heiten`)
+  - URL: https://kaiten-heiten.com/?s=%E7%A7%8B%E8%91%89%E5%8E%9F&feed=rss2 (WordPress search RSS; also 末広町 and 岩本町)
+  - Notes: new/closed shop listings with opening date, address and the operator's announcement text. The prefecture category pages (category/tokyo/) are Tokyo-wide and almost never Akihabara, but the search feed is precise. `harvest.py list kaiten_heiten` keeps rows from the last 45 days whose title names 秋葉原/アキバ/UDX or whose description has a 東京都千代田区 address (the search also hits related-post links and 那須塩原市末広町). Pages are summaries: find the press release or the shop's own page before writing.
+
 - Enjoy Tokyo Akihabara area
   - URL: https://www.enjoytokyo.jp/event/list/area1319/
   - Notes: event discovery. Confirm against official pages when possible.
@@ -108,6 +116,9 @@ Removed 2026-11 (source audit):
 
 
 - アキバ経済新聞: headlines stopped in 2023 (verified 2026-10).
+- あきばる (akibaru.jp, 開店・閉店 category): newest post is 2024-03 (verified 2026-12).
+- 食べログ new-open lists: 403 to this client (verified 2026-12). Don't try to get past it.
+- 秋葉原PLUS / アキバ総研: proxy 502 (verified 2026-12).
 - 神田明神 news: newest exhibition post is 2025-10 — rarely updated.
 - アキバBlog (akibablog.blog.jp): fetchable but mostly 新刊/同人 release posts — too noisy.
 - ラジオ会館 店舗ニュース: Python SSL fails (incomplete cert chain); content is mostly 入荷 news (out of scope).
