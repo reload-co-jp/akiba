@@ -838,7 +838,19 @@
     "id": 163,
     "name": "初音ミク",
     "nameEn": "Hatsune Miku",
-    "kind": "work"
+    "kind": "work",
+    "amazonItems": [
+      {
+        "asin": "B0HV1TZZMV",
+        "title": "初音ミク-クリスマス2026- フィギュア",
+        "image": "https://m.media-amazon.com/images/I/716fIoWBgHL._AC_SX679_.jpg"
+      },
+      {
+        "asin": "B09GV2XT3L",
+        "title": "オタマトーン 初音ミクVer. 1363",
+        "image": "https://m.media-amazon.com/images/I/31jxm0X-wrL._AC_SX679_.jpg"
+      }
+    ]
   },
   {
     "id": 164,
