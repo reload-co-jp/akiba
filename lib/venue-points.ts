@@ -151,6 +151,7 @@ export const venuePoints: Record<string, VenuePoint> = {
   アトレ秋葉原: { lat: 35.6984, lng: 139.7731 },
   "ノーガホテル 秋葉原 東京": { lat: 35.6978, lng: 139.7714 },
   "Hey2（秋葉原）": { lat: 35.6989, lng: 139.7724 },
+  "秋葉原Hey": { lat: 35.6988, lng: 139.7726 },
   "ソフマップAKIBA U-SHOP": { lat: 35.7015, lng: 139.7716 },
   "ソフマップAKIBA パソコン・デジタル館": { lat: 35.7009, lng: 139.7711 },
   "AKIBA アミューズメント館": { lat: 35.6996, lng: 139.7716 },
