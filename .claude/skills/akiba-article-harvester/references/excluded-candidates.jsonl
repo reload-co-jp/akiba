@@ -1870,3 +1870,7 @@
 {"url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164746.html", "reason": "low_value", "note": "イベントまとめ: アズールプロミリアは終了済み、PROJECT X-MASは開始日不明、ピンク・レディー50周年祭は単独ソースなし", "checked": "2026-12-16"}
 {"url": "https://www.shosen.co.jp/event/48143/", "reason": "out_of_scope_venue", "note": "書泉グランデ（神保町）サイン会", "checked": "2026-12-19"}
 {"url": "https://www.shosen.co.jp/event/48179/", "reason": "out_of_scope_venue", "note": "書泉グランデ（神保町）サイン会想定、要確認なし", "checked": "2026-12-19"}
+{"url": "https://www.walkerplus.com/article/23836/", "reason": "event_ended", "note": "執事喫茶Refleurir開店の古い記事（2011年頃）がgnewsに再掲", "checked": "2026-12-22"}
+{"url": "https://www.walkerplus.com/article/67174/", "reason": "event_ended", "note": "うさぎカフェもふれる開店の古い記事がgnewsに再掲", "checked": "2026-12-22"}
+{"url": "https://www.walkerplus.com/article/1291790/", "reason": "low_value", "note": "SANDO LAB TOKYO（ドンキ秋葉原1F）開店は2025年9月の記事。新規性なし", "checked": "2026-12-22"}
+{"url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164745.html", "reason": "not_akihabara_specific", "note": "主題のKeyTail & DAMESは台東区上野5-4-8。他はコラボ・限定メニューの小ネタ", "checked": "2026-12-22"}

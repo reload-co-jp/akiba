@@ -23370,5 +23370,518 @@
       "sourceLabel": "やきとり wine 炭葡萄 公式サイト",
       "sourceUrl": "https://www.budouya-wine.com/sumibudo.html"
     }
+  },
+  {
+    "id": 886,
+    "name": "芝浜市場 秋葉原店",
+    "slug": "shibahama-ichiba-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "「美味しい魚と笑顔が集まる都会の魚市場」をコンセプトにした海鮮料理店。2026年12月10日、リニューアルした秋葉原UDXの2階フードホールに開店した。全国の生産者から仕入れた鮮魚を使い、ネタと量を選べる海鮮丼のほか、牡蠣ラーメンやカルパッチョを出す。席はフードホールの共用席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "ランチ 11:00〜17:00 / ディナー 17:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "closed": "無休",
+    "website": "https://www.instagram.com/shibahamaichiba/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "seafood",
+      "donburi"
+    ],
+    "tags": [
+      "海鮮",
+      "フードコート",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "芝浜市場",
+      "しばはまいちば"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/shibahama-ichiba-akihabara-udx.jpg",
+      "alt": "芝浜市場の海鮮料理",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/shibahamaichiba/"
+    }
+  },
+  {
+    "id": 887,
+    "name": "あわよくばあー 秋葉原",
+    "slug": "awayokubar-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "スパークリングワインなどの“あわ”と炭火の串焼きを気軽に楽しむ酒場。2026年12月10日に秋葉原UDXの3階へ開店した。平日は昼と夜の二部営業で、土日祝は昼から通しで営業する。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "平日 11:00〜15:00（L.O.14:00）・17:00〜23:00 / 土日祝 11:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "closed": "無休",
+    "website": "https://www.dd-holdings.jp/shops/awayokubar/akihabara",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "yakitori",
+      "izakaya"
+    ],
+    "tags": [
+      "焼き鳥",
+      "串焼き",
+      "昼飲み",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "あわよくばあー",
+      "アワヨクバアー"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/awayokubar-akihabara-udx.jpg",
+      "alt": "あわよくばあーの串焼き",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/awayokubar/"
+    }
+  },
+  {
+    "id": 888,
+    "name": "北海道スープカレーSuage 秋葉原店",
+    "slug": "suage-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "札幌発のスープカレー専門店「Suage」の秋葉原初出店。2026年12月10日に秋葉原UDX 2階のフードホールに開店した。スパイスと炒めた玉ねぎ・トマトのスープに、素揚げした北海道産野菜などの具を大きく盛る。席はフードホールの共用席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（L.O.22:00）",
+    "closed": "無休",
+    "website": "https://suage.info/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "curry"
+    ],
+    "tags": [
+      "カレー",
+      "フードコート",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "Suage",
+      "スアゲ",
+      "北海道スープカレーSuage",
+      "北海道スープカレースアゲ"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/suage-akihabara-udx.jpg",
+      "alt": "Suageのスープカレー",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/suage/"
+    }
+  },
+  {
+    "id": 889,
+    "name": "クリスプサラダワークス 秋葉原UDX店",
+    "slug": "crisp-salad-works-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "カスタムサラダ専門店「クリスプサラダワークス」の秋葉原UDX店。2026年12月10日に2階フードホールへ開店した。約30種類のトッピングから選んで自分好みのサラダを作れ、専用アプリで事前注文して店頭で受け取ることもできる。専用席はなく、フードホールの共用席を使う。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜22:00",
+    "closed": "無休",
+    "website": "https://crisp.co.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "western"
+    ],
+    "tags": [
+      "サラダ",
+      "テイクアウト",
+      "フードコート",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "クリスプサラダワークス",
+      "CRISP SALAD WORKS",
+      "クリスプ"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/crisp-salad-works-akihabara-udx.jpg",
+      "alt": "クリスプサラダワークスのサラダ",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/crispsaladworks/"
+    }
+  },
+  {
+    "id": 890,
+    "name": "ローストビーフ大野 秋葉原UDX店",
+    "slug": "roastbeef-ohno-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "2015年に秋葉原で1号店を開いたローストビーフ丼専門店の秋葉原2店舗目。2026年12月10日に秋葉原UDXの3階に開店した。72時間以上かけて仕込むローストビーフ丼だけを出す。18席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "月〜土 11:00〜23:00（L.O.22:00） / 日祝 11:00〜22:00（L.O.21:00）",
+    "closed": "1月1日",
+    "website": "https://roastbeef-ohno.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "donburi"
+    ],
+    "tags": [
+      "ローストビーフ",
+      "黒毛和牛",
+      "ランチ",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "ローストビーフ大野 UDX店",
+      "ローストビーフ大野 秋葉原UDX"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/roastbeef-ohno-akihabara-udx.jpg",
+      "alt": "ローストビーフ大野のローストビーフ丼",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/roastbeef-ohno/"
+    }
+  },
+  {
+    "id": 891,
+    "name": "JB’s TOKYO 秋葉原UDX店",
+    "slug": "jbs-tokyo-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "代々木本店が食べログ百名店に選ばれているクラフトバーガー専門店の秋葉原UDX店。2026年12月10日に開店した。北海道産小麦のバンズを毎日店内で焼き、ビーフ100%のスマッシュパティやソース、ピクルスまで店で手づくりする。ハンバーガーは500円から。28席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（L.O.22:30）",
+    "closed": "無休",
+    "website": "https://www.jbs-burger.tokyo/home",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "burger"
+    ],
+    "tags": [
+      "ハンバーガー",
+      "ランチ",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "JB's TOKYO",
+      "JB’s TOKYO",
+      "JBs TOKYO",
+      "ジェービーズトウキョウ"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/jbs-tokyo-akihabara-udx.jpg",
+      "alt": "JB’s TOKYOのハンバーガー",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/jbstokyo/"
+    }
+  },
+  {
+    "id": 892,
+    "name": "もりもり寿し 秋葉原UDX店",
+    "slug": "morimori-sushi-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "金沢で人気の回転寿司「もりもり寿し」の秋葉原UDX店。2026年12月10日に3階へ開店した。北陸の漁港から仕入れるネタが中心で、単品のほか三点盛・五点盛や北陸の地酒をそろえる。86席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "月〜金・祝前日 11:00〜15:00（最終入店14:00）・17:00〜23:00（最終入店22:00） / 土日祝 11:00〜23:00（最終入店22:00）",
+    "closed": "無休",
+    "website": "https://udx.jp/morimori-sushi/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "sushi"
+    ],
+    "tags": [
+      "寿司",
+      "回転寿司",
+      "海鮮",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "もりもり寿し",
+      "もりもり寿司",
+      "モリモリスシ"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/morimori-sushi-akihabara-udx.jpg",
+      "alt": "もりもり寿しの寿司",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/morimori-sushi/"
+    }
+  },
+  {
+    "id": 893,
+    "name": "うなぎ四代目菊川 秋葉原UDX店",
+    "slug": "unagi-yondaime-kikukawa-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "昭和7年創業の鰻卸問屋の流れをくむうなぎ料理店の秋葉原UDX店。2026年12月10日に3階へ開店した。活鰻を店内で捌いて炭火で一尾ずつ焼き、名物の「一本うなぎ」やひつまぶしを出す。47席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜15:00（L.O.14:00） / 17:00〜22:00（L.O.21:00）",
+    "closed": "無休",
+    "website": "https://www.yondaimekikukawa.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "unagi"
+    ],
+    "tags": [
+      "うなぎ",
+      "和食",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "うなぎ四代目菊川",
+      "四代目菊川",
+      "菊川"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/unagi-yondaime-kikukawa-akihabara-udx.jpg",
+      "alt": "うなぎ四代目菊川の一本うなぎ",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/kikukawa/"
+    }
+  },
+  {
+    "id": 894,
+    "name": "焼肉 牛たん山科 秋葉原UDX店",
+    "slug": "gyutan-yamashina-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "焼肉の名店「銀座山科」の姉妹店で、牛たんを主役にした焼肉店。2026年12月10日に秋葉原UDXの3階に開店した。「ストップ」と言うまで料理が続く「おまかせストップ制」のコースが看板。52席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜15:00（L.O.14:15） / 17:00〜22:00（最終入店20:00、L.O.21:30）",
+    "closed": "無休",
+    "website": "https://www.instagram.com/gyutan_yamashina/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "yakiniku"
+    ],
+    "tags": [
+      "焼肉",
+      "牛たん",
+      "和牛",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "牛たん山科",
+      "焼肉 牛たん山科",
+      "山科"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/gyutan-yamashina-akihabara-udx.jpg",
+      "alt": "焼肉 牛たん山科の牛たん",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/yamashina/"
+    }
+  },
+  {
+    "id": 895,
+    "name": "星乃珈琲店 秋葉原UDX店",
+    "slug": "hoshino-coffee-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "ハンドドリップ珈琲とスフレパンケーキで知られる喫茶チェーンの秋葉原UDX店。2026年11月27日、UDXのリニューアルに先がけて1階に開店した。朝8時から営業し、食事メニューもある。96席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 1F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "8:00〜21:00（L.O.20:30）",
+    "closed": "無休",
+    "website": "https://www.hoshinocoffee.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "cafe"
+    ],
+    "tags": [
+      "カフェ",
+      "モーニング",
+      "チェーン",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "星乃珈琲店",
+      "星乃珈琲",
+      "HOSHINO COFFEE"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/hoshino-coffee-akihabara-udx.jpg",
+      "alt": "星乃珈琲店のスフレパンケーキと珈琲",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/hoshinocoffee/"
+    }
+  },
+  {
+    "id": 896,
+    "name": "ゴンチャ 秋葉原UDX店",
+    "slug": "gongcha-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "台湾発祥のティーカフェ「ゴンチャ（Gong cha）」の秋葉原UDX店。2026年11月19日、UDXのリニューアルに先がけて1階に開店した。茶葉ごとに湯温や抽出時間を変えて店で淹れるお茶に、タピオカなどのトッピングを選べる。32席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 1F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "10:00〜22:00",
+    "closed": "無休",
+    "website": "https://www.gongcha.co.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "bubble_tea",
+      "cafe"
+    ],
+    "tags": [
+      "カフェ",
+      "タピオカ",
+      "テイクアウト",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "ゴンチャ",
+      "Gong cha",
+      "貢茶"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/gongcha-akihabara-udx.jpg",
+      "alt": "ゴンチャのティードリンク",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/gongcha/"
+    }
+  },
+  {
+    "id": 897,
+    "name": "Schmatz 秋葉原UDX店",
+    "slug": "schmatz-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "クラフトビールとドイツ料理のカフェレストラン「シュマッツ」の新コンセプト店。2026年11月17日に秋葉原UDXの2階へ開店した。樹齢100年を超えるオリーブの木を置いたブランド最大のテラスがあり、朝9時のモーニングから夜のソーセージとビールまで使える。48席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "9:00〜22:00（L.O.21:30）",
+    "closed": "無休",
+    "website": "https://www.schmatz.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "western",
+      "bar"
+    ],
+    "tags": [
+      "クラフトビール",
+      "モーニング",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "シュマッツ",
+      "Schmatz",
+      "シュマッツ 秋葉原UDX店"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/schmatz-akihabara-udx.jpg",
+      "alt": "Schmatzのビールと料理",
+      "width": 1240,
+      "height": 716,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/schmatz/"
+    }
+  },
+  {
+    "id": 898,
+    "name": "TXまるしぇ",
+    "slug": "tx-marche-akiba-tolim",
+    "category": "ショッピング",
+    "description": "つくばエクスプレス（TX）を運営する首都圏新都市鉄道が開いた、TX沿線の品を集めたセレクトショップ。2026年12月16日、秋葉原駅直結の商業施設「AKIBA TOLIM」1階に開店した。沿線で作られた食品や菓子、飲み物、雑貨、工芸品を扱い、農産物のマルシェや期間限定フェアも予定している。",
+    "address": "東京都千代田区神田佐久間町1-6-5 AKIBA TOLIM 1F",
+    "access": "つくばエクスプレス秋葉原駅 A1出口直結 / JR秋葉原駅 中央改札口 徒歩1分",
+    "hours": "11:00〜19:00",
+    "closed": "年末年始・臨時休業あり",
+    "website": "https://www.instagram.com/tx_marche/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "tags": [
+      "ショッピング",
+      "駅直結",
+      "昭和通り"
+    ],
+    "aliases": [
+      "TX まるしぇ",
+      "沿線セレクトショップ TX まるしぇ",
+      "TXマルシェ"
+    ],
+    "lat": 35.697826,
+    "lng": 139.773346,
+    "image": {
+      "src": "/images/spots/tx-marche-akiba-tolim.jpg",
+      "alt": "TXまるしぇの店舗イメージ",
+      "width": 1073,
+      "height": 894,
+      "sourceLabel": "首都圏新都市鉄道 プレスリリース（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000077.000179531.html"
+    }
   }
 ]

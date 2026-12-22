@@ -996,13 +996,11 @@ def kaiten_detail(url):
         d["name"] = re.sub(r"\s*[–—\-|]\s*開店閉店\.com\s*$", "", m.group(2)).strip()
     for i, l in enumerate(lines):
         if l in KAITEN_FIELDS and i + 1 < len(lines) and lines[i + 1] not in KAITEN_FIELDS:
-            val = lines[i + 1]
-            if l == "アクセス":  # access can span several lines until the next label
-                j, vals = i + 1, []
-                while j < len(lines) and lines[j] not in KAITEN_FIELDS and lines[j] not in ("HP", "備考"):
-                    vals.append(lines[j]); j += 1
-                val = " / ".join(vals[:3])
-            d[KAITEN_FIELDS[l]] = val
+            # access / hours often span several lines (ランチ … / ディナー …)
+            j, vals = i + 1, []
+            while j < len(lines) and lines[j] not in KAITEN_FIELDS and lines[j] not in ("HP", "備考", "WEBSITE"):
+                vals.append(lines[j]); j += 1
+            d[KAITEN_FIELDS[l]] = " / ".join(vals[:6])
         dm = re.search(r"(\d{4}年\d{1,2}月\d{1,2}日)[^\s]*\s*(オープン|閉店|移転|リニューアル)", l)
         if dm and "date" not in d:
             d["date"] = dm.group(1)
