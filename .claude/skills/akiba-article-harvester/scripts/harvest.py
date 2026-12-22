@@ -312,22 +312,12 @@ SOURCES = {
         href_filter=lambda h: bool(re.search(r"^/blog_sr/akiba2/20\d\d/\d\d/\d\d/\d+\.html$", h or "")),
         base="https://www.volks.co.jp",
     ),
-    "maach": dict(
-        url="https://www.ecute.jp/maach/",
-        href_filter=lambda h: bool(re.search(r"^/maach/event/\d+$", h or "")),
-        base="https://www.ecute.jp",
-    ),
-    # jrtk.jp redirected every page to a maintenance notice image (notice.png,
-    # "サービス一時停止のお知らせ", 2026-11-20). Temporary — keep the source.
+    # jrtk.jp was in maintenance (every page redirected to notice.png) around
+    # 2026-11-20; listing works again as of 2026-12-22.
     "2k540": dict(
         url="https://www.jrtk.jp/2k540/",
         href_filter=lambda h: bool(re.search(r"^/2k540/info/detail_\d+/$", h or "")),
         base="https://www.jrtk.jp",
-    ),
-    "akiba_or_jp": dict(
-        url="https://akiba.or.jp/",
-        href_filter=lambda h: bool(re.search(r"akiba\.or\.jp/\d+/?$", h or "")),
-        base="",
     ),
 }
 
@@ -336,6 +326,13 @@ CRIME_NOISE_RE = re.compile(r"逮捕|容疑|殺人予備|通り魔|無差別殺�
 ELECTRONICS_STOCK_RE = re.compile(
     r"(円|台)(が|など|から|、).{0,15}(セール|入荷|発売|中古|未使用品|特価|割引|引き)"
 )
+# Shop sales posts with no event angle: gnews_amiami was mostly
+# 「あみあみ秋葉原にて<kit>の抽選販売」/ 予約開始予定 roundups. サイン本
+# lottery posts (shosen) and 福袋 sales stay listed: both can be articles.
+SALES_NOISE_RE = re.compile(r"^(?!.*(サイン|福袋|福耳袋|福箱)).*(抽選販売|予約開始予定|買取)")
+# Google News also indexes Howl.link mirrors of X profiles
+# ("<name> (@id) on X - Howl.link"): no facts, never a source.
+SOCIAL_NOISE_RE = re.compile(r"Howl\.[Ll]ink|\) on X\b")
 AKIBA_EVENT_KEYWORDS_RE = re.compile(
     r"開店|閉店|閉業|オープン|移転|解体|コラボ|イベント|キャンペーン|フェア|POP ?UP|ポップアップ|開催|リニューアル"
 )
@@ -351,7 +348,11 @@ def noise_reason(title):
     filtered, since that's exactly the non-event 出来事 this skill wants."""
     if CRIME_NOISE_RE.search(title):
         return "crime"
-    if not AKIBA_EVENT_KEYWORDS_RE.search(title) and ELECTRONICS_STOCK_RE.search(title):
+    if SOCIAL_NOISE_RE.search(title):
+        return "social"
+    if not AKIBA_EVENT_KEYWORDS_RE.search(title) and (
+        ELECTRONICS_STOCK_RE.search(title) or SALES_NOISE_RE.search(title)
+    ):
         return "stock"
     return None
 
@@ -430,6 +431,8 @@ def filter_rows(rows, skip_known=True):
     suffix = ""
     if noise_counts.get("crime"):
         suffix += f", {noise_counts['crime']} crime-noise filtered"
+    if noise_counts.get("social"):
+        suffix += f", {noise_counts['social']} social-mirror filtered"
     if noise_counts.get("stock"):
         suffix += f", {noise_counts['stock']} stock-noise filtered"
     if known_skipped:
@@ -503,7 +506,24 @@ GNEWS_QUERIES = {
     # AKIBA PC Hotline! shop items directly (gdm.or.jp and ryutsuu.biz pages
     # 403 here, so confirm on PR TIMES, the shop's own site or kaiten_heiten).
     "gnews_shop": '秋葉原 (開店 OR オープン OR 新店舗 OR 閉店 OR 閉業 OR 移転) when:30d',
+    # Added 2026-12-22. Pop-ups outside collabocafe's akihabara tag (コトブキヤ,
+    # ベルファイン, 灯白社, ボークス announcements on game/anime news sites).
+    "gnews_popup": '秋葉原 (POP UP OR ポップアップ) when:14d',
+    # Exhibitions / hands-on events (バンプレスト展覧会, 特設展, 体験会).
+    # Mixed with ポタフェス syndication and figure-preorder roundups.
+    "gnews_exhibit": '秋葉原 (展示会 OR 展覧会 OR 特設展 OR 体験会 OR 体験イベント) when:30d',
+    # 神田明神 (外神田2) and its 文化交流館 EDOCCO / 神田明神ホール host anime
+    # collabs, concerts and festivals; kandamyoujin.or.jp/news/ lists almost
+    # nothing. Drop rows that are only sightseeing / 初詣 roundups.
+    "gnews_kandamyoujin": '"神田明神" when:30d',
+    # ヨドバシAkiba in-store demo / talk events (yodobashi.com has no event list).
+    "gnews_yodobashi": '"ヨドバシAkiba" when:30d',
 }
+
+# 秋葉原電気街振興会 (akiba.or.jp): the home page links only the newest post,
+# so read the WordPress feed (10 posts, a few per month).
+AKIBA_OR_JP_FEED = "https://akiba.or.jp/feed"
+AKIBA_OR_JP_MAX_AGE_DAYS = 120
 
 # 開店閉店.com (kaiten-heiten.com) covers new/closed shops nationwide. Its
 # category pages are prefecture-wide (category/tokyo/ is ~10 Tokyo items per
@@ -574,12 +594,34 @@ def list_kaiten_heiten():
     return rows
 
 
+def list_akiba_or_jp():
+    cutoff = datetime.now(timezone.utc) - timedelta(days=AKIBA_OR_JP_MAX_AGE_DAYS)
+    rows = []
+    for it in re.findall(r"<item>(.*?)</item>", fetch(AKIBA_OR_JP_FEED), re.S):
+        pub = re.search(r"<pubDate>(.*?)</pubDate>", it, re.S)
+        if pub:
+            try:
+                if parsedate_to_datetime(pub.group(1)) < cutoff:
+                    continue
+            except (TypeError, ValueError):
+                pass
+        title = dec(re.search(r"<title>(.*?)</title>", it, re.S).group(1))
+        link = re.search(r"<link>(.*?)</link>", it, re.S).group(1).strip()
+        rows.append((pub.group(1)[:16] if pub else "", title, link))
+    return rows
+
+
+EXTRA_SOURCES = ["walkerplus", "kaiten_heiten", "akiba_or_jp"]
+
+
 def source_rows(name):
     """Raw (extra_or_None, title, url) rows for one source, unfiltered."""
     if name in GNEWS_QUERIES:
         return gnews_rows(GNEWS_QUERIES[name])
     if name == "kaiten_heiten":
         return list_kaiten_heiten()
+    if name == "akiba_or_jp":
+        return list_akiba_or_jp()
     if name == "walkerplus":
         rows = list_walkerplus()
         return rows
@@ -593,7 +635,7 @@ def cmd_list(args):
     args = [a for a in args if a != "--all"]
     target = args[0] if args else "all"
     if target == "all":
-        for name in list(SOURCES) + ["walkerplus", "kaiten_heiten"] + list(GNEWS_QUERIES):
+        for name in list(SOURCES) + EXTRA_SOURCES + list(GNEWS_QUERIES):
             try:
                 list_source(name, skip_known=skip_known)
             except Exception as e:
@@ -870,7 +912,7 @@ def cmd_scan(args):
     and their dedup is unreliable (see SKILL.md gnews note)."""
     out_path = Path(args[0]) if args else REPO_ROOT / "tmp" / "harvest-queue.json"
     idx = dedup_index()
-    names = list(SOURCES) + ["walkerplus", "kaiten_heiten"] + list(GNEWS_QUERIES)
+    names = list(SOURCES) + EXTRA_SOURCES + list(GNEWS_QUERIES)
     queue, errors = [], {}
     with ThreadPoolExecutor(8) as ex:
         futs = {name: ex.submit(source_rows, name) for name in names}

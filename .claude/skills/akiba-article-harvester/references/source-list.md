@@ -46,17 +46,22 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
   - URL: https://www.volks.co.jp/blog_sr/akiba2/
   - Notes: 一次情報源. POP UP SHOP and 6F/7F event-floor announcements (タイトルに「お知らせ」等のカテゴリと日付付き). Skip contest entry-showcase posts (ファレホペイントコンテスト作品紹介 etc.). `harvest.py list volks_akiba2`.
 
-- マーチエキュート神田万世橋 event
-  - URL: https://www.ecute.jp/maach/
-  - Notes: フェア・謎解き・ポップアップ. Skip JRE POINT 常設キャンペーン. `harvest.py list maach`.
-
 - 2k540 AKI-OKA ARTISAN info
   - URL: https://www.jrtk.jp/2k540/
-  - Notes: 御徒町〜秋葉原高架下. 展示・創業祭・ショップ開店. `harvest.py list 2k540`. As of 2026-11-20 every jrtk.jp page redirects to a maintenance notice (サービス一時停止), so it lists 0 items. Kept because it is temporary.
+  - Notes: 御徒町〜秋葉原高架下. 展示・創業祭・ショップ開店. `harvest.py list 2k540`. jrtk.jp was in maintenance around 2026-11-20; listing works again as of 2026-12-22.
 
 - 秋葉原電気街振興会 (akiba.or.jp)
-  - URL: https://akiba.or.jp/
-  - Notes: 【地域のイベント情報】【電気街からのお知らせ】— local festivals, 歩行者天国/社会実験, おもてなしフェア etc. Only a few posts per month. `harvest.py list akiba_or_jp`.
+  - URL: https://akiba.or.jp/feed (WordPress RSS; the home page links only the newest post)
+  - Notes: 【地域のイベント情報】【電気街からのお知らせ】— local festivals, 歩行者天国/社会実験, おもてなしフェア, 御朱印頒布 etc. Only a few posts per month. `harvest.py list akiba_or_jp` keeps posts from the last 120 days.
+
+## Removed / Rejected Sources (2026-12-22 review)
+
+- マーチエキュート神田万世橋 (`maach`, ecute.jp/maach/): removed. The list held only facility notices (年末年始営業時間, JRE POINT) and produced 2 articles in a year; pop-ups there show up on collabocafe and `gnews_popup`.
+- アキバ経済新聞 (akiba.keizai.biz): not added. Its RSS stopped at 2023-04.
+- 秋葉原ラジオ会館 (akihabara-radiokaikan.co.jp): not added. Shop News stopped in 2023; Information is only hours/closure notices.
+- ASCII.jp アキバ (ascii.jp/akiba/): not added. Mostly PC-parts news that AKIBA PC Hotline! already covers.
+- event.sofmap.com, animecenter.jp, akiba-souken.com: the proxy refuses them (502), so they cannot be listed here.
+- The 「"ソフマップ" 秋葉原」, 「"メイドカフェ" 秋葉原」 and 「"秋葉原ラジオ会館"」 Google News queries were tried and dropped: gravure DVD release events, X profile mirrors and あみあみ lottery-sale posts.
 
 ## Aggregator / Discovery Sources
 
@@ -75,6 +80,12 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 - Google News RSS shop query (`gnews_shop`)
   - Query: `秋葉原 (開店 OR オープン OR 新店舗 OR 閉店 OR 閉業 OR 移転) when:30d`
   - Notes: shop openings, closings and relocations. The broad `gnews` sweep mixes these with event and incident news and caps at ~100 rows, so store news drops out. Surfaces 流通ニュース, エルミタージュ「アキバ取材班」 and AKIBA PC Hotline! shop items. gdm.or.jp and ryutsuu.biz pages 403 here: confirm on PR TIMES, the shop's own site, AKIBA PC Hotline! or `kaiten_heiten`.
+
+- Google News RSS topic queries (added 2026-12-22)
+  - `gnews_popup`: `秋葉原 (POP UP OR ポップアップ) when:14d`. Pop-ups that collabocafe's akihabara tag misses (コトブキヤ秋葉原館, ベルファイン, 灯白社, ボークス announcements on game/anime news sites). Mostly overlaps collabocafe, so most rows dedup as maybe_dup.
+  - `gnews_exhibit`: `秋葉原 (展示会 OR 展覧会 OR 特設展 OR 体験会 OR 体験イベント) when:30d`. Exhibitions and hands-on events (バンプレスト展覧会, 特設展, XR体験会). Ignore ポタフェス exhibitor syndication and figure-preorder roundups (あみあみ「予約開始予定」).
+  - `gnews_kandamyoujin`: `"神田明神" when:30d`. 神田明神 (外神田2), 文化交流館 EDOCCO and 神田明神ホール host anime collabs, concerts, festivals and exhibitions; kandamyoujin.or.jp/news/ lists almost nothing. Skip 初詣 roundups, TV/sightseeing pieces and real-estate ads.
+  - `gnews_yodobashi`: `"ヨドバシAkiba" when:30d`. In-store demo and talk events (試聴会, 体験イベント). yodobashi.com has no event list.
 
 - 開店閉店.com (`kaiten_heiten`)
   - URL: https://kaiten-heiten.com/?s=%E7%A7%8B%E8%91%89%E5%8E%9F&feed=rss2 (WordPress search RSS; also 末広町 and 岩本町)
