@@ -1384,15 +1384,6 @@
     "lat": 35.7005,
     "lng": 139.7716,
     "website": "https://www.sofmap.com/pages/?id=esports_studio_akiba",
-    "image": {
-      "src": "/images/spots/esports-studio-akiba.jpg",
-      "alt": "eSports Studio AKIBAの関連ビジュアル",
-      "sourceLabel": "こどもとIT",
-      "sourceUrl": "https://edu.watch.impress.co.jp/docs/news/2116392.html",
-      "width": 1,
-      "height": 1,
-      "copyrightRisk": true
-    },
     "tags": [
       "電気街"
     ]
@@ -3061,15 +3052,6 @@
     "access": "JR秋葉原駅 徒歩6分",
     "hours": "店頭・公式情報要確認",
     "closed": "店頭・公式情報要確認",
-    "image": {
-      "src": "/images/spots/kurukuru-akihabara.jpg",
-      "alt": "クルクル秋葉原店の関連ビジュアル",
-      "sourceLabel": "HOBBY Watch",
-      "sourceUrl": "https://hobby.watch.impress.co.jp/docs/news/2126629.html",
-      "width": 378,
-      "height": 198,
-      "copyrightRisk": true
-    },
     "tags": [
       "中古ホビー",
       "フィギュア",

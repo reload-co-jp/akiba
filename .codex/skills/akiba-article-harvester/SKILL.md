@@ -18,6 +18,10 @@ Find new Akihabara article candidates from a fixed set of sources, avoid duplica
 
 Use this skill before `$event-article-writer` when the user asks to "秋葉原の記事を作成", "秋葉原で起こった出来事を拾う", "秋葉原ニュースを拾う", "イベントを拾う", "新規記事候補を探す", "巡回して追加", or provides one of the source-list pages instead of a specific event page.
 
+## Copyright Rules
+
+Follow `Copyright Rules` in the `event-article-writer` skill; they override anything below. In short: news media and aggregators (`scripts/discovery-only-hosts.json`, including AKIBA PC Hotline!) only tell you that a topic exists. Take facts from official sources, write in your own words, never save media images, and list only the official pages in `sources`. No reachable official source means no article: log it as `insufficient_facts`.
+
 ## Quick Start
 
 1. Read [references/source-list.md](references/source-list.md).
@@ -114,11 +118,11 @@ Additional checks:
 ## Source Recording
 
 - Every article created through this skill must keep discovery and confirmation sources in `sources`.
-- Save all source pages actually used: source-list/discovery page, aggregator page, primary/official page, ticket page, venue page, press release, and official SNS page when it confirms facts.
+- Save the official pages actually used: official page, ticket page, venue page, press release, and official SNS page when it confirms facts. Leave out discovery and aggregator pages.
 - If an official URL, reference URL, ticket URL, venue URL, or official SNS URL exists, add it to `sources`; the site renders these as article links under `公式URL・参考URL`.
-- Always try to find a primary/official URL when the candidate comes from an aggregator. Do not rely on aggregator-only sources unless no official page can be found after searching the exact event title, venue, organizer, and date.
+- Always find a primary/official URL when the candidate comes from an aggregator. If there is none, hold the candidate.
 - When `image.sourceUrl` points to an official/reference page that is not already in `sources`, add the same URL to `sources` too.
-- Prefer putting primary/official sources first, then ticket/venue pages, then aggregators/discovery pages.
+- Order: primary/official first, then ticket/venue.
 - When the same event is found from multiple sources, keep multiple entries in `sources`; do not replace the earlier source.
 - Deduplicate sources by normalized URL. Ignore trailing slashes, tracking parameters, and obvious mobile/desktop variants.
 - Use clear labels such as `公式サイト`, `公式ニュース`, `TIGET イベントページ`, `アトレ秋葉原 公式ニュース`, `店舗公式ブログ`, `PR TIMES プレスリリース`, or `Collabo Cafe 記事`.
@@ -139,7 +143,7 @@ When an aggregator reveals an event but not enough facts, search the exact event
 - **gamers**: `event_fair/list.php` mixes current fairs (detail `id` roughly 7000+) with years-old archived ones (`id` in the low hundreds). Always confirm the actual 開催期間 on the detail page is current/future before treating it as a candidate.
 - **collabocafe**: the `/events/tag/akihabara/` page includes non-Akihabara legs of multi-city tours (Osaka, Nagoya, Shinjuku, Ikebukuro, etc). Confirm the Akihabara venue explicitly in the detail page's `OGDESC`/`FACTS` before writing — don't assume every item tagged "akihabara" is actually there.
 - **walkerplus / enjoytokyo**: area-filtered listings are noisy — many results are Tokyo-wide, not Akihabara-specific. Treat as low-precision; verify venue text explicitly before including.
-- **AKIBA PC Hotline!**: high-value discovery but often aggregates several small items in one article. Split into separate articles only when each item has enough facts and clear reader value; otherwise use as a supporting discovery/source.
+- **AKIBA PC Hotline! / other impress.co.jp sites**: discovery only. The publisher asked for removal of articles based on its coverage. Read the title for the topic, then write from the shop's, maker's or organizer's own page. Never open an article from its text, image or roundup structure.
 - **live house schedules**: include normal live events too, not only anime/game-adjacent ones, as long as the venue is in scope and date, price, performers, and visitor-facing details are clear.
 
 ## Output When Harvesting

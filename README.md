@@ -233,7 +233,7 @@ Related article lookup matches `article.event.venue` against spot `name` and `al
 
 - Article body uses Markdown and is converted with `marked`.
 - Article template usually follows: `概要`, `内容`, `開催情報`, `こんな人におすすめ`.
-- Keep facts tied to `sources`.
+- Keep facts tied to `sources`, which must be official pages. News media and aggregators (`scripts/discovery-only-hosts.json`) are for discovery only: do not reuse their text, facts or images.
 - Use local images under `public/images/articles/` or `public/images/spots/`.
 - Add image `width`/`height` when possible. Run `pnpm update-image-dims` after adding images.
 - Use `tagIds`, not free-form article `tags`, for UI and archives.

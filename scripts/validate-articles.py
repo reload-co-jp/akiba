@@ -15,6 +15,7 @@ import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 ARTICLES_JSON = REPO_ROOT / "data" / "articles.json"
@@ -22,12 +23,38 @@ TAGS_JSON = REPO_ROOT / "data" / "tags.json"
 AUTHORS_JSON = REPO_ROOT / "data" / "authors.json"
 IMAGES_DIR = REPO_ROOT / "public" / "images" / "articles"
 
+DISCOVERY_ONLY_JSON = REPO_ROOT / "scripts" / "discovery-only-hosts.json"
+# Articles published from this date must not rely on news media or aggregators.
+# Older ones only produce a count, because they predate the rule.
+OFFICIAL_SOURCES_SINCE = "2026-12-23"
+
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 REQUIRED_STR_FIELDS = ["title", "slug", "summary", "content", "publishedAt"]
 
 
 def fail(errors, msg):
     errors.append(msg)
+
+
+def is_on_host(url, hosts):
+    host = (urlsplit(url).hostname or "").lower() if isinstance(url, str) else ""
+    return any(host == h or host.endswith("." + h) for h in hosts)
+
+
+def check_copyright(errors, label, article, policy):
+    """Reject AKIBA PC Hotline! content, and media sources in new articles.
+    Returns True when an older article still uses a discovery-only host."""
+    blob = json.dumps(article, ensure_ascii=False).lower()
+    if "akiba pc hotline" in blob or "akiba-pc.watch.impress.co.jp" in blob:
+        fail(errors, f"{label}: uses AKIBA PC Hotline! (removal requested by the publisher)")
+    image = article.get("image")
+    sources = article.get("sources")
+    urls = [image.get("sourceUrl")] if isinstance(image, dict) else []
+    urls += [s.get("url") for s in sources if isinstance(s, dict)] if isinstance(sources, list) else []
+    media = [u for u in urls if is_on_host(u, policy["hosts"])]
+    if media and str(article.get("publishedAt", "")) >= OFFICIAL_SOURCES_SINCE:
+        fail(errors, f"{label}: media/aggregator source or image {media[0]} — use an official source")
+    return bool(media)
 
 
 def main():
@@ -82,6 +109,8 @@ def main():
     else:
         warnings.append(f"{IMAGES_DIR} not found — skipping image.src existence check")
 
+    policy = json.loads(DISCOVERY_ONLY_JSON.read_text(encoding="utf-8"))
+    media_based = 0
     seen_ids = {}
     seen_slugs = {}
 
@@ -111,6 +140,8 @@ def main():
                 fail(errors, f"{label}: slug must be lowercase")
             if not re.match(r"^[a-z0-9]+(-[a-z0-9]+)*$", slug):
                 fail(errors, f"{label}: slug must be lowercase alphanumeric with hyphens only")
+
+        media_based += check_copyright(errors, label, a, policy)
 
         for field in REQUIRED_STR_FIELDS:
             val = a.get(field)
@@ -193,6 +224,9 @@ def main():
                 sd, ed = event.get("startDate"), event.get("endDate")
                 if isinstance(sd, str) and isinstance(ed, str) and DATE_RE.match(sd) and DATE_RE.match(ed) and ed < sd:
                     fail(errors, f"{label}: event.endDate ({ed}) is before event.startDate ({sd})")
+
+    if media_based:
+        warnings.append(f"{media_based} older article(s) still cite news media or aggregators")
 
     print(f"Checked {len(articles)} articles.")
     if warnings:

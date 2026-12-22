@@ -36,6 +36,16 @@ UA = {"User-Agent": USER_AGENT}
 REPO_ROOT = Path(__file__).resolve().parents[4]
 ARTICLES_JSON = REPO_ROOT / "data" / "articles.json"
 IMAGES_DIR = REPO_ROOT / "public" / "images" / "articles"
+
+DISCOVERY_ONLY_HOSTS = json.loads(
+    (REPO_ROOT / "scripts" / "discovery-only-hosts.json").read_text(encoding="utf-8"))["hosts"]
+
+
+def is_discovery_only(url):
+    """News media / aggregators: usable to learn a topic exists, never as a
+    source of text, facts or images (copyright)."""
+    host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    return any(host == h or host.endswith("." + h) for h in DISCOVERY_ONLY_HOSTS)
 FETCH_BACKEND = os.environ.get("HARVEST_FETCH_BACKEND", "urllib").lower()
 CURL_FALLBACK = os.environ.get("HARVEST_CURL_FALLBACK") == "1"
 
@@ -369,6 +379,9 @@ def cmd_detail(args):
             print(f"\n=== {url} ===")
             title = re.search(r"<title>(.*?)</title>", text, re.S)
             print("TITLE:", dec(title.group(1)).strip() if title else "")
+            if is_discovery_only(url):
+                print("WARNING: DISCOVERY ONLY — do not write from this page. Find the official source and run detail on that.")
+                continue
             ogimg = re.search(r'<meta property="og:image" content="([^"]+)"', text)
             print("OGIMG:", ogimg.group(1) if ogimg else "")
             ogdesc = re.search(r'<meta property="og:description" content="([^"]+)"', text)
