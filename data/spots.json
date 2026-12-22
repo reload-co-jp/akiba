@@ -5522,31 +5522,6 @@
     "lastVerified": "2026-12-03"
   },
   {
-    "id": 203,
-    "name": "Akiba ICHI",
-    "slug": "osm-node-3345148204",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
-    "lat": 35.700583,
-    "lng": 139.772473,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/3345148204",
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 1〜3F",
-    "hours": "11:00〜23:00（日曜・祝日は〜22:00）",
-    "tags": [
-      "UDX"
-    ],
-    "image": {
-      "src": "/images/spots/osm-node-3345148204.jpg",
-      "alt": "Akiba ICHIの外観",
-      "width": 3008,
-      "height": 2000,
-      "sourceLabel": "Wikimedia Commons (CC BY 2.0)",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_@_Akiba_Crossfield.jpg"
-    }
-  },
-  {
     "id": 204,
     "name": "C&C",
     "slug": "osm-node-3364718752",
@@ -9571,31 +9546,6 @@
     ]
   },
   {
-    "id": 375,
-    "name": "日乃本比内や",
-    "slug": "osm-node-6068196605",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
-    "lat": 35.700621,
-    "lng": 139.772583,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/6068196605",
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDX AKIBA_ICHI 3F",
-    "addressSource": "gsi-reverse",
-    "hours": "ランチ11:00〜14:00（L.O.14:00）/ ディナー17:00〜23:00（L.O.22:00）",
-    "image": {
-      "src": "/images/spots/hinomoto-hinaiya-sotokanda.jpg",
-      "alt": "日乃本比内やの比内地鶏親子丼",
-      "sourceLabel": "Retty 投稿写真",
-      "sourceUrl": "https://ximg.retty.me/crop/s388x388/q80/das/-/retty/img_repo/2l/01/34644137.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "UDX"
-    ]
-  },
-  {
     "id": 376,
     "name": "メイド喫茶学院フィーユ",
     "slug": "osm-node-6086147632",
@@ -13104,138 +13054,6 @@
     "addressSource": "gsi-reverse",
     "tags": [
       "電気街"
-    ]
-  },
-  {
-    "id": 518,
-    "name": "讃岐うどん伊吹や製麺",
-    "slug": "osm-node-11276600258",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの麺類店",
-    "lat": 35.700459,
-    "lng": 139.77281,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11276600258",
-    "cuisine": [
-      "noodle"
-    ],
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDX2F",
-    "addressSource": "gsi-reverse",
-    "hours": "11:00〜23:00（日曜〜22:00）",
-    "tags": [
-      "UDX"
-    ]
-  },
-  {
-    "id": 519,
-    "name": "築地食堂 源ちゃん AKIBA_ICHI店",
-    "slug": "osm-node-11276600259",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原UDX 2Fにある築地食堂 源ちゃん AKIBA_ICHI店。11:00〜22:00まで営業し、不定休（秋葉原UDXに準ずる）。",
-    "lat": 35.700651,
-    "lng": 139.772828,
-    "tier": "A",
-    "dataSource": "osm",
-    "osmId": "node/11276600259",
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDX2F",
-    "addressSource": "gsi-reverse",
-    "hours": "11:00〜22:00（L.O.）",
-    "closed": "不定休（秋葉原UDXに準ずる）",
-    "website": "https://genchan.jp/",
-    "lastVerified": "2026-09-02",
-    "tags": [
-      "UDX"
-    ],
-    "image": {
-      "src": "/images/spots/osm-node-11276600259.jpg",
-      "alt": "築地食堂 源ちゃん AKIBA_ICHI店の関連ビジュアル",
-      "width": 1200,
-      "height": 630,
-      "sourceLabel": "築地食堂 源ちゃん AKIBA_ICHI店 公式サイト",
-      "sourceUrl": "https://genchan.jp/"
-    }
-  },
-  {
-    "id": 520,
-    "name": "秋葉原拉麺劇場",
-    "slug": "osm-node-11276600261",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原UDX 2階のラーメンフードコート。2016年、UDX「アキバ・イチ」の10周年リニューアルで開業した劇場型フードコートで、開業時は酸辣湯麺が名物の「揚州商人」など秋葉原初出店の3店舗でスタートした。",
-    "lat": 35.700805,
-    "lng": 139.772853,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11276600261",
-    "cuisine": [
-      "ramen"
-    ],
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDXビル2F",
-    "addressSource": "gsi-reverse",
-    "hours": "11:00〜21:30 L.O.（QRコード）・22:00 L.O.（券売機）/ 日祝〜20:30 L.O.・21:00 L.O.",
-    "tags": [
-      "ラーメン",
-      "フードコート",
-      "UDX"
-    ],
-    "lastVerified": "2026-10-16"
-  },
-  {
-    "id": 521,
-    "name": "サパナ",
-    "slug": "osm-node-11276600262",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
-    "lat": 35.700912,
-    "lng": 139.772733,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11276600262",
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDX2F",
-    "addressSource": "gsi-reverse",
-    "hours": "11:00〜23:00（ランチ11:00〜16:00）",
-    "tags": [
-      "UDX"
-    ]
-  },
-  {
-    "id": 522,
-    "name": "鉄板ハンブルグ",
-    "slug": "osm-node-11276600263",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
-    "lat": 35.700915,
-    "lng": 139.772629,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11276600263",
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDXビル2F",
-    "addressSource": "gsi-reverse",
-    "hours": "11:00〜22:00（毎日）",
-    "tags": [
-      "UDX"
-    ]
-  },
-  {
-    "id": 523,
-    "name": "トラットリアアリオリ",
-    "slug": "osm-node-11276600264",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアのイタリアン",
-    "lat": 35.700885,
-    "lng": 139.772545,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/11276600264",
-    "cuisine": [
-      "italian"
-    ],
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDXビル2F",
-    "addressSource": "gsi-reverse",
-    "hours": "平日ランチ11:00〜15:00（L.O.14:45）・ディナー17:00〜22:00（L.O.21:00）/ 土日11:00〜22:00",
-    "closed": "不定休（秋葉原UDXに準ずる）",
-    "tags": [
-      "UDX"
     ]
   },
   {
@@ -23882,6 +23700,475 @@
       "height": 894,
       "sourceLabel": "首都圏新都市鉄道 プレスリリース（PR TIMES）",
       "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000077.000179531.html"
+    }
+  },
+  {
+    "id": 899,
+    "name": "Dippalace",
+    "slug": "dippalace-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "スパイスとハーブを使ったエスニック料理とお酒の店。2026年12月10日、リニューアルした秋葉原UDXの2階に開店した。昼から夜まで通しで営業する。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "closed": "無休",
+    "website": "https://udx.jp/dippalace/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "asian",
+      "bar"
+    ],
+    "tags": [
+      "エスニック",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "ディップパレス"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/dippalace-akihabara-udx.jpg",
+      "alt": "Dippalaceのエスニック料理",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/dippalace/"
+    }
+  },
+  {
+    "id": 900,
+    "name": "PIZZERIA TRATTORIA 裏秋葉原",
+    "slug": "pizzeria-trattoria-ura-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "秋葉原のピザバー「裏秋葉原」が新しいスタイルで出したイタリアン。2026年12月10日に秋葉原UDXの2階に開店した。低温発酵の生地で焼くナポリピザや季節のパスタ、各国のワインをそろえる。36席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（L.O.22:00）",
+    "closed": "無休",
+    "website": "https://udx.jp/uraakihabara/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "italian",
+      "pizza"
+    ],
+    "tags": [
+      "イタリアン",
+      "ワイン",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "裏秋葉原",
+      "ピッツェリアトラットリア裏秋葉原",
+      "ウラアキハバラ"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/pizzeria-trattoria-ura-akihabara-udx.jpg",
+      "alt": "PIZZERIA TRATTORIA 裏秋葉原のピザと料理",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/uraakihabara/"
+    }
+  },
+  {
+    "id": 901,
+    "name": "月島もんじゃ くうや 秋葉原UDX",
+    "slug": "tsukishima-monja-kuuya-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "月島に本店があるもんじゃ焼き店で、UDX初のもんじゃ専門店。2026年12月10日に3階へ開店した。創業店主の家業である明治4年創業の豊洲の水産仲卸から届く海鮮と、自家製のもんじゃだしが自慢。もんじゃはスタッフが目の前の鉄板で焼き上げる。78席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "closed": "無休",
+    "website": "https://kissuigroup.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "teppanyaki",
+      "okonomiyaki"
+    ],
+    "tags": [
+      "もんじゃ",
+      "海鮮",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "月島もんじゃ くうや",
+      "くうや",
+      "月島もんじゃくうや"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/tsukishima-monja-kuuya-akihabara-udx.jpg",
+      "alt": "月島もんじゃ くうやの明太子もちもんじゃ",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/kuuya/"
+    }
+  },
+  {
+    "id": 902,
+    "name": "食堂すゞめ 秋葉原UDX店",
+    "slug": "shokudo-suzume-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "窯炊きご飯と具だくさんの汁物を主役にした御膳処。2026年12月15日に秋葉原UDXの3階に開店した。竜田揚げ御膳（1,180円）からA5ランク黒毛和牛の特選すき焼き御膳（4,780円）まで全15種の御膳があり、全席禁煙。43席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（L.O.22:00）",
+    "closed": "無休",
+    "website": "https://www.instagram.com/shokudo_suzume",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "japanese"
+    ],
+    "tags": [
+      "和食",
+      "定食",
+      "ランチ",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "食堂すゞめ",
+      "食堂 すゞめ",
+      "すゞめ",
+      "食堂すずめ"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/shokudo-suzume-akihabara-udx.jpg",
+      "alt": "食堂すゞめの窯炊きご飯",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/suzume/"
+    }
+  },
+  {
+    "id": 903,
+    "name": "韓国ごはんとお酒 福쌈",
+    "slug": "bokssam-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "「福を包む、おいしいを包む」をコンセプトにした韓国料理の店。2026年12月10日に秋葉原UDXの3階に開店した。A5黒毛和牛のぶっこみ鍋やナッコプセ、サムギョプサル、ポッサムなどを、マッコリや韓国焼酎と楽しめる。42席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "平日 11:00〜15:00（L.O.14:30）・17:00〜23:00（L.O.22:00） / 土日祝 11:00〜23:00（L.O.22:00）",
+    "closed": "無休",
+    "website": "https://eirin-fukuju.jp/shop/brand/g2evsuaat03l",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "korean"
+    ],
+    "tags": [
+      "韓国料理",
+      "鍋",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "福쌈",
+      "ポックサム",
+      "韓国ごはんとお酒 ポックサム"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/bokssam-akihabara-udx.jpg",
+      "alt": "韓国ごはんとお酒 福쌈の韓国料理",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/bokssam/"
+    }
+  },
+  {
+    "id": 904,
+    "name": "上海小籠包 厨房 阿杏",
+    "slug": "shanghai-xiaolongbao-aan-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "職人が店内で一つずつ手包みする小籠包と焼き小籠包が看板の中華料理店。2026年12月10日に秋葉原UDX 2階のフードホールに開店した。国産豚肉の餡を手作りの薄皮で包む。点心のほか麺料理や定食もある。席はフードホールの共用席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（L.O.22:00）",
+    "closed": "無休",
+    "website": "https://udx.jp/aan/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "chinese",
+      "gyoza"
+    ],
+    "tags": [
+      "中華",
+      "小籠包",
+      "フードコート",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "阿杏",
+      "上海小籠包厨房阿杏",
+      "アアン"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/shanghai-xiaolongbao-aan-akihabara-udx.jpg",
+      "alt": "上海小籠包 厨房 阿杏の小籠包",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/aan/"
+    }
+  },
+  {
+    "id": 905,
+    "name": "あなたに会えたらいいな。",
+    "slug": "anata-ni-aetara-iina-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "米と卵にこだわった“ネオ和食”の居酒屋。2026年12月10日に秋葉原UDXの2階に開店した。「鉄板出汁巻き玉子」などの鉄板料理や、おにぎり・どんぶり・あて巻き・炒飯などのごはんものが充実している。昼は定食、夜は飲み放題付きコースがある。94席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "11:00〜23:00（フードL.O.22:00、ドリンクL.O.22:30）",
+    "closed": "無休",
+    "website": "https://udx.jp/anataniaetaraiina/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "izakaya",
+      "japanese"
+    ],
+    "tags": [
+      "居酒屋",
+      "飲み放題",
+      "ランチ",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "あなたに会えたらいいな",
+      "あなあい"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/anata-ni-aetara-iina-akihabara-udx.jpg",
+      "alt": "あなたに会えたらいいな。の料理",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/anataniaetaraiina/"
+    }
+  },
+  {
+    "id": 906,
+    "name": "NIHONBASHI BREWERY. 秋葉原UDX",
+    "slug": "nihonbashi-brewery-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "10種類の樽生クラフトビールと自家製料理を出すオールデイダイニング。2026年12月10日に秋葉原UDXの1階にグランドオープンした。ランチからディナーまで使え、テラス席もある。38席＋テラス。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 1F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "月〜土 11:00〜23:00（L.O.22:30） / 日祝 11:00〜22:00（L.O.21:30）",
+    "closed": "無休",
+    "website": "https://udx.jp/nihonbashi-brewery/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "italian",
+      "bar"
+    ],
+    "tags": [
+      "クラフトビール",
+      "ピザ",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "NIHONBASHI BREWERY.",
+      "NIHONBASHI BREWERY",
+      "日本橋ブルワリー",
+      "ニホンバシブルワリー"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/nihonbashi-brewery-akihabara-udx.jpg",
+      "alt": "NIHONBASHI BREWERY.のクラフトビールと料理",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/nihonbashi-brewery/"
+    }
+  },
+  {
+    "id": 907,
+    "name": "リザラン",
+    "slug": "lizarran-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "ショーケースのピンチョスやタパスを選んで少しずつ楽しむスペインバル。2026年12月10日に秋葉原UDXの2階に開店した。ジョスパーの炭火で焼く肉や魚介、大鍋で仕上げる米料理があり、ワインは少量ずつ試せる。スタンディング30席、カウンター8席、個室1室。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "平日 17:00〜23:00 / 土日 11:00〜23:00",
+    "closed": "無休",
+    "website": "https://udx.jp/gastrolizarran/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "spanish",
+      "bar"
+    ],
+    "tags": [
+      "スペインバル",
+      "ワイン",
+      "個室",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "LIZARRAN",
+      "Lizarran",
+      "ガストロリザラン"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/lizarran-akihabara-udx.jpg",
+      "alt": "リザランのショーケース",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/gastrolizarran/"
+    }
+  },
+  {
+    "id": 908,
+    "name": "シュラスコ&ビアレストラン ALEGRIA 秋葉原UDX",
+    "slug": "alegria-akihabara-udx",
+    "category": "グルメ・カフェ",
+    "description": "20種類のシュラスコ食べ放題が売りのブラジル料理店。2026年12月10日に秋葉原UDXの3階に開店した。専用マシンで焼いた肉や野菜をスタッフがテーブルで切り分ける。イチボや牛肩ロース、焼きパイナップルなどがある。86席。",
+    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 3F",
+    "access": "JR秋葉原駅 電気街口 徒歩3分",
+    "hours": "平日 11:00〜14:30（L.O.14:00）・17:00〜23:00（L.O.22:30） / 土日祝 11:00〜15:00（L.O.14:30）・17:00〜23:00（L.O.22:30）",
+    "closed": "無休",
+    "website": "https://alegria.hapyres.com/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "steak",
+      "buffet"
+    ],
+    "tags": [
+      "シュラスコ",
+      "食べ放題",
+      "電気街",
+      "UDX"
+    ],
+    "aliases": [
+      "ALEGRIA",
+      "アレグリア",
+      "シュラスコ&ビアレストラン ALEGRIA"
+    ],
+    "lat": 35.700231,
+    "lng": 139.772357,
+    "image": {
+      "src": "/images/spots/alegria-akihabara-udx.jpg",
+      "alt": "ALEGRIAのシュラスコ",
+      "width": 1240,
+      "height": 715,
+      "sourceLabel": "秋葉原UDX 公式サイト",
+      "sourceUrl": "https://udx.jp/alegria/"
+    }
+  },
+  {
+    "id": 909,
+    "name": "kiboplay",
+    "slug": "kiboplay-sotokanda",
+    "category": "電気街・PCパーツ",
+    "description": "キーボードとデスク周りのデザインギャラリー兼コンセプトストア。2026年12月12日に開店した。中央のテーブルにJezailFunder、beekeeb、NocFree、ClickBoardなどのキーボードを並べ、実際に打鍵して試せる。営業は当面、土日のみ。",
+    "address": "東京都千代田区外神田2-2-3 京須ビル3F",
+    "access": "JR秋葉原駅 電気街口 徒歩11分 / JR御茶ノ水駅 徒歩6分",
+    "hours": "土日 13:00〜19:00",
+    "closed": "月〜金曜",
+    "website": "https://kiboplay.jp/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "tags": [
+      "キーボード",
+      "PC周辺機器",
+      "電気街"
+    ],
+    "aliases": [
+      "kiboPlay",
+      "KiboPlay",
+      "キボプレイ"
+    ],
+    "lat": 35.699986,
+    "lng": 139.767273,
+    "image": {
+      "src": "/images/spots/kiboplay-sotokanda.jpg",
+      "alt": "kiboplayの公式ビジュアル",
+      "width": 1200,
+      "height": 630,
+      "sourceLabel": "kiboplay 公式サイト",
+      "sourceUrl": "https://kiboplay.jp/"
+    }
+  },
+  {
+    "id": 910,
+    "name": "DUO BURGER 秋葉原店",
+    "slug": "duo-burger-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "ハンバーガーを1個買うともう1個が無料になる「DUO BURGER」の初の実店舗。2026年12月16日に開店した。鈴木ベーカリーのバンズと肉匠ノムラのひれステーキバーグを使い、バーガー2個とサラダ、炭酸ドリンクのセットが2,000円から。イートインのほかテイクアウトとデリバリーにも対応する。",
+    "address": "東京都台東区台東2-5-3 2F",
+    "access": "JR秋葉原駅 昭和通り口 徒歩約8分",
+    "website": "https://www.instagram.com/duoburger.no.1",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-22",
+    "cuisine": [
+      "burger"
+    ],
+    "tags": [
+      "ハンバーガー",
+      "テイクアウト"
+    ],
+    "aliases": [
+      "DUO BURGER",
+      "デュオバーガー"
+    ],
+    "lat": 35.702599,
+    "lng": 139.778076,
+    "image": {
+      "src": "/images/spots/duo-burger-akihabara.jpg",
+      "alt": "DUO BURGERのバーガーセット",
+      "width": 1200,
+      "height": 960,
+      "sourceLabel": "ムーヴ株式会社 PR TIMES",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000019.000010564.html"
     }
   }
 ]
