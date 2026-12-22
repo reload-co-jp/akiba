@@ -19,14 +19,26 @@ Read [references/article-format.md](references/article-format.md) before editing
 6. Add or update the article entry in `data/articles.json`, including the `en` translation field.
 7. Verify the article route and metadata with `pnpm build`.
 
+## Copyright Rules
+
+These override every other instruction in this skill.
+
+- News media and aggregators (hosts in `scripts/discovery-only-hosts.json`: AKIBA PC Hotline! and all other impress.co.jp sites, ASCII.jp, エルミタージュ秋葉原, 電撃ホビーウェブ, Collabo Cafe, 開店閉店.com, etc.) are for discovery only. Take the topic (who, what), nothing else.
+- Take every fact from an official source: the shop, organizer, venue, maker or public body's own site, official SNS, ticket page or press release. If no official source can be reached, do not write the article.
+- Never copy or closely paraphrase a source, including its headline, structure or word order. Write from the confirmed facts in your own sentences. This applies to official pages and press releases too.
+- Do not quote source text as a blockquote. A short official product, menu or event name is fine.
+- Never save an image from a media or aggregator page. Use an image the official source released for publicity (press release material, official event page), or omit `image`; a placeholder is shown.
+- `sources` lists the official pages the facts came from. Do not list a media page, and do not write 「〇〇によると」 to relay its reporting.
+- Impress asked for removal of articles based on AKIBA PC Hotline! in December 2026. Do not recreate those pages from its coverage. `validate:articles` rejects any article that cites it.
+
 ## Source Rules
 
 - Browse the web for event details. Event dates, prices, venues, and reservation rules are time-sensitive.
 - Prefer official event sites, official ticketing pages, official SNS, venue pages, and primary press releases.
-- If the direct source blocks scraping or hides details behind JavaScript, use a reliable secondary page that clearly attributes the event and keep both the original page and the secondary page in `sources` when possible.
-- Keep every source page used to find or confirm the article in `sources`. If multiple sources point to the same event, save all non-duplicate source URLs rather than choosing only one.
-- Add every available official/reference link to `sources`: official event/campaign pages, ticket/reservation pages, venue/shop pages, official SNS posts, primary press releases, and reliable reference articles. The article detail page renders `sources` under `公式URL・参考URL`.
-- When starting from an aggregator or press article, search for the official event/shop/venue URL and include it before the aggregator whenever found.
+- If the official source blocks scraping, look for another official page (press release, official SNS, venue page). Do not fall back to a news article.
+- Keep every official page used to confirm the article in `sources`. Do not list discovery-only pages.
+- Add every available official link to `sources`: event/campaign pages, ticket/reservation pages, venue/shop pages, official SNS posts and primary press releases. The article detail page renders `sources` under `公式URL・参考URL`.
+- When starting from an aggregator or press article, find the official event/shop/venue page and write only from that.
 - If `image.sourceUrl` points to an official/reference page that is not already listed, add the same URL to `sources` too.
 - When updating an existing article because a duplicate was found from a new source, append the new source to `sources` if absent and merge any newly confirmed useful facts into `summary`/`content`/`event`. Do not create a second article for the same event/news item.
 - Keep dates explicit in `YYYY-MM-DD` format inside JSON.
@@ -47,7 +59,7 @@ Read [references/article-format.md](references/article-format.md) before editing
 - Match the existing article voice in `data/articles.json`: concise, factual, and event-guide oriented.
 - Keep the JSON entry shaped like the existing article schema in the reference file.
 - Use a short summary that works in cards and metadata.
-- When a source page contains a notable quote, tagline, or description that captures the event accurately, include it verbatim in `content` as a blockquote (`> text`) with attribution (e.g., `> — 公式サイトより`). Only include quotes that add real reader value; skip boilerplate marketing copy.
+- Do not quote or reuse source sentences, taglines or descriptions. State the facts in your own words.
 - Structure `content` with these sections unless the event genuinely needs a variation:
   - `## 概要`
   - `## 内容`
@@ -55,12 +67,12 @@ Read [references/article-format.md](references/article-format.md) before editing
   - `## こんな人におすすめ`
 - **Section writing guidance:**
   - `## 概要`: 2〜3文の prose で書く。何のイベントか・どこが特徴か・なぜ注目かを文章で説明する。箇条書き禁止。
-  - `## 内容`: 最初に 1〜2文の prose で全体の魅力・性格を説明し、その後にソースページで紹介されている具体的な展示物・コラボメニュー/グッズ・演出・キャンペーン内容・特典などを、ソースの記述に沿ってできるだけ詳細に箇条書きで列挙する。要約しすぎず、ソースが挙げている固有名詞（商品名・メニュー名・演者名など）を落とさない。prose なしで箇条書きだけで始めない。
+  - `## 内容`: 最初に 1〜2文の prose で全体像を説明し、続けて公式情報で確認した展示物・メニュー・グッズ・特典などを箇条書きにする。商品名・メニュー名・演者名などの固有名詞は正確に書き、説明文は自分の言葉で書く。ソースの文章・構成・並び順をなぞらず、読者に必要な項目を選ぶ。prose なしで箇条書きだけで始めない。
   - `## 開催情報`: 日時・会場・料金・予約可否など構造化された箇条書きで書く。
   - `## こんな人におすすめ`: 2〜3の短い箇条書き、または 1〜2文の prose。
 - Put actionable event facts in both `content` and `event`.
-- Add `sources` for every article. Use the clearest human-readable label you can. Order primary/official sources first, then ticket/venue pages, then aggregators or discovery sources.
-- Use labels that clarify link type, such as `公式サイト`, `公式ニュース`, `チケットページ`, `会場公式サイト`, `公式X`, `PR TIMES プレスリリース`, or `Collabo Cafe 記事`.
+- Add `sources` for every article. Use the clearest human-readable label you can. Order primary/official sources first, then ticket/venue pages.
+- Use labels that clarify link type, such as `公式サイト`, `公式ニュース`, `チケットページ`, `会場公式サイト`, `公式X`, `PR TIMES プレスリリース`.
 - Set `authorId` to `1` on every new article.
 
 ## Translation Rules
@@ -75,7 +87,7 @@ Every new article must include an `en` field. See the section heading mapping an
 
 - Save article images under `public/images/articles/`.
 - Name files from the slug, for example `public/images/articles/my-event-2026.webp`.
-- Reuse the source page's lead image or OGP image when practical.
+- Use only images the official source released for publicity. Never use an image from a media or aggregator page; omit `image` instead.
 - After download, check the actual file type with `file` and rename the extension if needed.
 - Set `image.src` to the site path, `image.alt` to a factual description, and `image.sourceLabel` / `image.sourceUrl` when known.
 

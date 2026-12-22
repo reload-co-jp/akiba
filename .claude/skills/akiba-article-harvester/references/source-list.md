@@ -28,7 +28,7 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 
 - あみあみ実店舗イベント
   - URL: https://realstore.amiami.jp/event/
-  - Notes: primary source for あみあみ秋葉原ラジオ会館店 and あみあみ秋葉原フィギュアタワー店 events. It sits behind a Cloudflare challenge that blocks this environment, so `harvest.py` uses the `gnews_amiami` Google News query ("あみあみ秋葉原", last 30 days) instead. Confirm with HOBBY Watch, PR TIMES or other reachable coverage.
+  - Notes: primary source for あみあみ秋葉原ラジオ会館店 and あみあみ秋葉原フィギュアタワー店 events. It sits behind a Cloudflare challenge that blocks this environment, so `harvest.py` uses the `gnews_amiami` Google News query ("あみあみ秋葉原", last 30 days) instead. Confirm with PR TIMES or another official page.
 
 - コトブキヤ イベント一覧
   - URL: https://www.kotobukiya.co.jp/event/
@@ -65,6 +65,8 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 
 ## Aggregator / Discovery Sources
 
+PR TIMES carries press releases issued by the companies themselves, so it counts as an official source. Everything else here is discovery only: see `Copyright Rules` in the `event-article-writer` skill.
+
 - PR TIMES Akihabara search
   - URL: https://prtimes.jp/topics/keywords/%E7%A7%8B%E8%91%89%E5%8E%9F
   - Notes: good discovery for openings, campaigns, pop-ups. Prefer company/event official page after discovery.
@@ -79,7 +81,7 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 
 - Google News RSS shop query (`gnews_shop`)
   - Query: `秋葉原 (開店 OR オープン OR 新店舗 OR 閉店 OR 閉業 OR 移転) when:30d`
-  - Notes: shop openings, closings and relocations. The broad `gnews` sweep mixes these with event and incident news and caps at ~100 rows, so store news drops out. Surfaces 流通ニュース, エルミタージュ「アキバ取材班」 and AKIBA PC Hotline! shop items. gdm.or.jp and ryutsuu.biz pages 403 here: confirm on PR TIMES, the shop's own site, AKIBA PC Hotline! or `kaiten_heiten`.
+  - Notes: shop openings, closings and relocations. The broad `gnews` sweep mixes these with event and incident news and caps at ~100 rows, so store news drops out. Surfaces 流通ニュース, エルミタージュ「アキバ取材班」 and AKIBA PC Hotline! shop items. gdm.or.jp and ryutsuu.biz pages 403 here: confirm on PR TIMES or the shop's own site.
 
 - Google News RSS topic queries (added 2026-12-22)
   - `gnews_popup`: `秋葉原 (POP UP OR ポップアップ) when:14d`. Pop-ups that collabocafe's akihabara tag misses (コトブキヤ秋葉原館, ベルファイン, 灯白社, ボークス announcements on game/anime news sites). Mostly overlaps collabocafe, so most rows dedup as maybe_dup.
@@ -105,11 +107,11 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 
 - AKIBA PC Hotline! 秋葉原情報
   - URL: https://akiba-pc.watch.impress.co.jp/category/info/
-  - Notes: high-value discovery for Akihabara openings, closures, spot updates, food, campaigns, sales, gadget launches, and event roundups. Prefer primary/official source after discovery when available.
+  - Notes: discovery only, by title. Do not use its text, facts or images (removal request from Impress, December 2026). Confirm everything on an official page.
 
 - AKIBA PC Hotline! イベント
   - URL: https://akiba-pc.watch.impress.co.jp/category/event/
-  - Notes: high-value discovery for PC/gadget/hobby events, hands-on demos, store campaigns, and Akihabara event announcements. Confirm event facts before writing.
+  - Notes: discovery only, by title. Do not use its text, facts or images (removal request from Impress, December 2026). Confirm everything on an official page.
 
 - X.com (Twitter) Akihabara search
   - URL: https://x.com/search?q=%E7%A7%8B%E8%91%89%E5%8E%9F+%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&f=live

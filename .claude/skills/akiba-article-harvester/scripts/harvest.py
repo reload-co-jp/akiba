@@ -63,6 +63,16 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 REPO_ROOT = Path(__file__).resolve().parents[4]
 ARTICLES_JSON = REPO_ROOT / "data" / "articles.json"
 IMAGES_DIR = REPO_ROOT / "public" / "images" / "articles"
+
+DISCOVERY_ONLY_HOSTS = json.loads(
+    (REPO_ROOT / "scripts" / "discovery-only-hosts.json").read_text(encoding="utf-8"))["hosts"]
+
+
+def is_discovery_only(url):
+    """News media / aggregators: usable to learn a topic exists, never as a
+    source of text, facts or images (copyright)."""
+    host = (urllib.parse.urlsplit(url).hostname or "").lower()
+    return any(host == h or host.endswith("." + h) for h in DISCOVERY_ONLY_HOSTS)
 EXCLUDED_JSONL = Path(__file__).resolve().parent.parent / "references" / "excluded-candidates.jsonl"
 
 
@@ -666,6 +676,12 @@ def cmd_detail(args):
 def detail_facts(url):
     text = fetch(url)
     title = re.search(r"<title>(.*?)</title>", text, re.S)
+    if is_discovery_only(url):
+        return {
+            "title": dec(title.group(1)).strip() if title else "",
+            "ogimg": "", "ogdesc": "", "facts": [],
+            "warning": "DISCOVERY ONLY — do not write from this page. Find the official source and run detail on that.",
+        }
     ogimg = re.search(r'<meta property="og:image" content="([^"]+)"', text)
     ogdesc = re.search(r'<meta property="og:description" content="([^"]+)"', text)
     body = re.sub(r"<script[\s\S]*?</script>", " ", text)
@@ -926,7 +942,8 @@ def cmd_scan(args):
             continue
         for count, extra, title, url in filter_rows(rows)[0]:
             hits = [h.strip() for h in dedup_check(f"{title}|{url}", idx)]
-            status = "maybe_dup" if hits else ("needs_resolve" if name in GNEWS_QUERIES else "new")
+            status = "maybe_dup" if hits else ("needs_resolve" if name in GNEWS_QUERIES
+                                              else "needs_official" if is_discovery_only(url) else "new")
             queue.append({
                 "source": name, "status": status, "title": title, "url": url,
                 "date": extra or "", "syndicated": count, "matches": hits,
@@ -1146,6 +1163,8 @@ def cmd_image(args):
         print('Usage: python3 harvest.py image "<image-url>" "<slug>"')
         sys.exit(1)
     url, slug = args[:2]
+    if is_discovery_only(url):
+        sys.exit(f"REFUSED: {url} belongs to a news/aggregator site; use an image from the official source or none")
     clash = [p.name for p in IMAGES_DIR.glob(f"{slug}.*")]
     if slug in dedup_index()[3]:
         clash.append(f"articles.json slug {slug}")

@@ -18,10 +18,14 @@ Find new Akihabara article candidates from a fixed set of sources, dedupe, then 
 
 Use before `$event-article-writer` when asked "秋葉原の記事を作成", "秋葉原で起こった出来事を拾う", "秋葉原ニュースを拾う", "イベントを拾う", "新規記事候補を探す", "巡回して追加", or given a source-list page instead of a specific event page.
 
+## Copyright Rules
+
+Follow `Copyright Rules` in the `event-article-writer` skill; they override anything below. In short: news media and aggregators (`scripts/discovery-only-hosts.json`, including AKIBA PC Hotline!) only tell you that a topic exists. Take facts from official sources, write in your own words, never save media images, and list only the official pages in `sources`. No reachable official source means no article: log it as `insufficient_facts`.
+
 ## Quick Start
 
 1. Read [references/source-list.md](references/source-list.md).
-2. Run `pnpm harvest scan` first (no agent needed): lists every primary/aggregator source, dedups each kept row (URL/slug/image tokens + short title keywords, which catches the gnews reworded-title blindspot), fetches `detail` for every `new` row in parallel, and writes `tmp/harvest-queue.json` with `status` = `new` (with `detail`), `maybe_dup` (with `matches` — open the listed slugs and compare venue/dates; also the merge-check queue), or `needs_resolve` (gnews redirect, resolve real URL then `pnpm harvest dedup`). Source fetch errors are in `errors` — rerun with escalated network permissions. Then delegate only the X.com/news discovery and any `needs_resolve`/failed-detail URLs to `web-scraper`. Fallback / manual path: delegate to `web-scraper` agent (see [Scraping Delegation](#scraping-delegation)): run `scripts/harvest.py` (see [Harvest Script](#harvest-script)), not WebFetch — WebFetch here gets redirected/throttled by context-mode and burns tool calls before failing. `python3 .claude/skills/akiba-article-harvester/scripts/harvest.py list all` covers every primary/aggregator source in one pass. Run X.com live search and news/discovery sources separately — the script doesn't cover those.
+2. Run `pnpm harvest scan` first (no agent needed): lists every primary/aggregator source, dedups each kept row (URL/slug/image tokens + short title keywords, which catches the gnews reworded-title blindspot), fetches `detail` for every `new` row in parallel, and writes `tmp/harvest-queue.json` with `status` = `new` (with `detail`), `maybe_dup` (with `matches` — open the listed slugs and compare venue/dates; also the merge-check queue), or `needs_official` (media/aggregator row: find the official page and run `detail` on it), or `needs_resolve` (gnews redirect, resolve real URL then `pnpm harvest dedup`). Source fetch errors are in `errors` — rerun with escalated network permissions. Then delegate only the X.com/news discovery and any `needs_resolve`/failed-detail URLs to `web-scraper`. Fallback / manual path: delegate to `web-scraper` agent (see [Scraping Delegation](#scraping-delegation)): run `scripts/harvest.py` (see [Harvest Script](#harvest-script)), not WebFetch — WebFetch here gets redirected/throttled by context-mode and burns tool calls before failing. `python3 .claude/skills/akiba-article-harvester/scripts/harvest.py list all` covers every primary/aggregator source in one pass. Run X.com live search and news/discovery sources separately — the script doesn't cover those.
 2b. Run `pnpm -s harvest shops` for new/closed shops (spots + opening articles). See [New Shops](#new-shops).
 3. Build a candidate queue. Maximize verified candidates; don't cap at 5-10. Stop only when sources are exhausted or verification is blocked.
 4. Extract candidates clearly tied to Akihabara, adjacent Kanda/Ochanomizu/Iwamotocho, or venues the site already covers. Include both events and non-event local happenings.
@@ -173,32 +177,32 @@ Duplicate candidates frequently carry newer info than the existing article (anno
 
 ## Source Recording
 
-- Every article keeps discovery/confirmation sources in `sources`.
-- Save all source pages actually used: source-list/discovery page, aggregator page, primary/official page, ticket page, venue page, press release, official SNS page when it confirms facts.
+- Every article keeps its official confirmation sources in `sources`.
+- Save the official pages actually used: official page, ticket page, venue page, press release, and official SNS page when it confirms facts. Leave out discovery and aggregator pages.
 - Add official/reference/ticket/venue/SNS URLs to `sources` when they exist — the site renders these under `公式URL・参考URL`.
-- Always try to find a primary/official URL when the candidate comes from an aggregator. Rely on aggregator-only sources only when no official page is found after searching the exact title, venue, organizer, date.
+- Always find a primary/official URL when the candidate comes from an aggregator. If there is none, hold the candidate.
 - When `image.sourceUrl` points to an official/reference page not already in `sources`, add it too.
-- Order: primary/official first, then ticket/venue, then aggregators/discovery.
+- Order: primary/official first, then ticket/venue.
 - Keep multiple `sources` entries when the same event has multiple sources — don't replace the earlier one.
 - Dedupe sources by normalized URL (ignore trailing slashes, tracking params, mobile/desktop variants).
-- Use clear labels: `公式サイト`, `公式ニュース`, `TIGET イベントページ`, `アトレ秋葉原 公式ニュース`, `店舗公式ブログ`, `PR TIMES プレスリリース`, `Collabo Cafe 記事`, etc.
+- Use clear labels: `公式サイト`, `公式ニュース`, `TIGET イベントページ`, `アトレ秋葉原 公式ニュース`, `店舗公式ブログ`, `PR TIMES プレスリリース`, etc.
 
 ## Source Priority
 
 1. Official event/campaign/venue/shop/ticket page, official store/company announcement, public notice.
 2. Official SNS or press release.
-3. Aggregators (WalkerPlus, Enjoy Tokyo, Collabo Cafe, PR TIMES) only when they clearly attribute details.
+3. Aggregators and news media: discovery only, never a source of facts.
 
 When an aggregator reveals an event but not enough facts, search the exact title/venue for a primary source.
 
 ### Per-source gotchas (already baked into `scripts/harvest.py`, matters when reading its output)
 
 - **shosen**: `/event/` listing mixes 書泉ブックタワー (Akihabara, in scope) and 書泉グランデ (Jimbocho, out of scope) without saying which. Always run `harvest.py detail` on the event URL and check for the 神保町/グランデ warning before writing.
-- **gamers / amiami / kotobukiya**: their official sites block this environment (403 / Cloudflare challenge). `gnews_gamers` / `gnews_amiami` / `gnews_kotobukiya` stand in for them; resolve each row like any gnews row and confirm facts on a reachable page (PR TIMES, HOBBY Watch, collabocafe). Don't try to bypass the block (UA spoofing etc.).
+- **gamers / amiami / kotobukiya**: their official sites block this environment (403 / Cloudflare challenge). `gnews_gamers` / `gnews_amiami` / `gnews_kotobukiya` stand in for them; resolve each row like any gnews row and confirm facts on a reachable page (PR TIMES, official SNS). Don't try to bypass the block (UA spoofing etc.).
 - **animate**: `animate_onlyshop` / `animate_gratte` list items with アニメイト秋葉原 among the target stores, but many are multi-store national runs. Confirm the Akihabara store and period on the detail page.
 - **collabocafe**: `/events/tag/akihabara/` includes non-Akihabara legs of multi-city tours (Osaka, Nagoya, Shinjuku, Ikebukuro, etc). Confirm the Akihabara venue explicitly in the detail page's `OGDESC`/`FACTS` — don't assume every "akihabara"-tagged item is actually there.
 - **walkerplus / enjoytokyo**: area-filtered listings are noisy — many results are Tokyo-wide, not Akihabara-specific. Low-precision; verify venue text explicitly.
-- **AKIBA PC Hotline!**: high-value discovery but often aggregates several small items in one article. Split into separate articles only when each has enough facts and clear reader value; otherwise use as supporting discovery/source.
+- **AKIBA PC Hotline! / other impress.co.jp sites**: discovery only. The publisher asked for removal of articles based on its coverage. Read the title for the topic, then write from the shop's, maker's or organizer's own page. Never open an article from its text, image or roundup structure.
 - **kaiten_heiten / gnews_shop**: shop opening/closing discovery. 開店閉店.com pages are summaries and gnews_shop often links to blocked outlets (gdm.or.jp, ryutsuu.biz). Confirm the opening/closing date and location on the press release or the shop's own page before writing. Openings inside a building that already has a roundup article (e.g. UDX DINING＆SHOP) usually go into that article as a merge, not a new one.
 - **live house schedules**: include normal live events too, not only anime/game-adjacent, as long as venue is in scope and date/price/performers/visitor-facing details are clear.
 

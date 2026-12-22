@@ -52,6 +52,8 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 
 ## Aggregator / Discovery Sources
 
+PR TIMES carries press releases issued by the companies themselves, so it counts as an official source. Everything else here is discovery only: see `Copyright Rules` in the `event-article-writer` skill.
+
 - PR TIMES Akihabara search
   - URL: https://prtimes.jp/topics/keywords/%E7%A7%8B%E8%91%89%E5%8E%9F
   - Notes: good discovery for openings, campaigns, pop-ups. Prefer company/event official page after discovery.
@@ -78,11 +80,11 @@ Most sources below (except X.com) are fetched and parsed in one pass by `../scri
 
 - AKIBA PC Hotline! 秋葉原情報
   - URL: https://akiba-pc.watch.impress.co.jp/category/info/
-  - Notes: high-value discovery for Akihabara openings, closures, spot updates, food, campaigns, sales, gadget launches, and event roundups. Prefer primary/official source after discovery when available.
+  - Notes: discovery only, by title. Do not use its text, facts or images (removal request from Impress, December 2026). Confirm everything on an official page.
 
 - AKIBA PC Hotline! イベント
   - URL: https://akiba-pc.watch.impress.co.jp/category/event/
-  - Notes: high-value discovery for PC/gadget/hobby events, hands-on demos, store campaigns, and Akihabara event announcements. Confirm event facts before writing.
+  - Notes: discovery only, by title. Do not use its text, facts or images (removal request from Impress, December 2026). Confirm everything on an official page.
 
 - X.com (Twitter) Akihabara search
   - URL: https://x.com/search?q=%E7%A7%8B%E8%91%89%E5%8E%9F+%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&f=live

@@ -47,6 +47,8 @@ jobs:
             Actually perform the work described by the skill.
             `pnpm harvest scan` has already run: start from tmp/harvest-queue.json
             and do not rerun scan.
+            Follow the Copyright Rules: write only from official sources, in your own
+            words, and never use text or images from news media.
 
       - name: Validate articles
         run: pnpm run validate:articles
