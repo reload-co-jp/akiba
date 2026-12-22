@@ -22,6 +22,7 @@ Use before `$event-article-writer` when asked "秋葉原の記事を作成", "�
 
 1. Read [references/source-list.md](references/source-list.md).
 2. Run `pnpm harvest scan` first (no agent needed): lists every primary/aggregator source, dedups each kept row (URL/slug/image tokens + short title keywords, which catches the gnews reworded-title blindspot), fetches `detail` for every `new` row in parallel, and writes `tmp/harvest-queue.json` with `status` = `new` (with `detail`), `maybe_dup` (with `matches` — open the listed slugs and compare venue/dates; also the merge-check queue), or `needs_resolve` (gnews redirect, resolve real URL then `pnpm harvest dedup`). Source fetch errors are in `errors` — rerun with escalated network permissions. Then delegate only the X.com/news discovery and any `needs_resolve`/failed-detail URLs to `web-scraper`. Fallback / manual path: delegate to `web-scraper` agent (see [Scraping Delegation](#scraping-delegation)): run `scripts/harvest.py` (see [Harvest Script](#harvest-script)), not WebFetch — WebFetch here gets redirected/throttled by context-mode and burns tool calls before failing. `python3 .claude/skills/akiba-article-harvester/scripts/harvest.py list all` covers every primary/aggregator source in one pass. Run X.com live search and news/discovery sources separately — the script doesn't cover those.
+2b. Run `pnpm -s harvest shops` for new/closed shops (spots + opening articles). See [New Shops](#new-shops).
 3. Build a candidate queue. Maximize verified candidates; don't cap at 5-10. Stop only when sources are exhausted or verification is blocked.
 4. Extract candidates clearly tied to Akihabara, adjacent Kanda/Ochanomizu/Iwamotocho, or venues the site already covers. Include both events and non-event local happenings.
 5. Dedupe the whole queue with `harvest.py dedup "<keyword|url>" ...` (see [Duplicate Check](#duplicate-check)) BEFORE deep fact-checking — most rejections happen here. Always include the discovery/confirmation source URL so dedup can compare against `sources[].url`.
@@ -60,6 +61,7 @@ Images: `pnpm harvest image "<image-url>" "<slug>"` — saves `public/images/art
 `scripts/harvest.py` bakes in source-specific parsing fixes from past runs (wrong href shapes, titles hidden in `title=""` attrs, stale archived listings — see script comments). Subcommands (`pnpm harvest <subcommand>` = `python3 .claude/skills/akiba-article-harvester/scripts/harvest.py <subcommand>`):
 
 - `scan [out.json]` — list all → dedup → detail for `new` → `tmp/harvest-queue.json`. See Quick Start step 2.
+- `shops [out.json]` — new/closed shop pass → `tmp/shop-queue.json`. See [New Shops](#new-shops).
 - `image "<url>" "<slug>"` — collision-safe image download.
 
 - `list <source|all>` — candidate `(title, url)` pairs for one source (`atre`, `shosen`, `prtimes`, `walkerplus`, `kaiten_heiten`, `collabocafe`, `enjoytokyo`, `akibapc_info`, `akibapc_event`, `animate_onlyshop`, `animate_gratte`, `mogra`, `club_goodman`, `volks_akiba2`, `2k540`, `akiba_or_jp`, `gnews`, `gnews_gamers`, `gnews_amiami`, `gnews_kotobukiya`, `gnews_bellesalle`, `gnews_udx`, `gnews_gigo`, `gnews_shop`, `gnews_popup`, `gnews_exhibit`, `gnews_kandamyoujin`, `gnews_yodobashi`) or `all`. Collapses syndicated title duplicates (same story, multiple outlets — common on gnews) to one row with `(xN)`, and drops out-of-scope rows per [Candidate Rules](#candidate-rules) (crime/incident with no local-impact angle, routine stock/restock and lottery/preorder sale posts with no event/opening/closing/collab angle, Howl.link mirrors of X profiles). Also auto-skips rows whose URL (normalized) exactly matches an existing article's `sources[].url`/`image.sourceUrl`, or a URL already logged in `references/excluded-candidates.jsonl` — these are rows a prior harvest pass already turned into an article or explicitly held/rejected, so re-listing and re-researching them every pass is wasted work. Header reports `(N shown / M total, K crime-noise filtered, K stock-noise filtered, K already-in-articles.json skipped, K previously-excluded skipped)`. This URL-exact-match skip works well for primary/aggregator sources (collabocafe, kotobukiya, gamers, atre, shosen, animate, ...) since they reuse a stable per-event URL across passes; it rarely fires on the `gnews*` queries because Google News wraps a fresh redirect token per crawl (see [gnews redirect note](#duplicate-check) below) — those still need the full `dedup` batch every pass. Pass `list all --all` (or `list <source> --all`) to disable the skip and see every raw row, e.g. when you suspect the filter itself is hiding something it shouldn't. Heuristic on title text only for the noise filters — if a pass seems to miss something, rerun `list <source>` and check total vs filtered.
@@ -68,6 +70,20 @@ Images: `pnpm harvest image "<image-url>" "<slug>"` — saves `public/images/art
 - `exclude "<url>" "<reason>" "<note>"` — append one held/rejected candidate to `references/excluded-candidates.jsonl`. See [Excluded Candidates Log](#excluded-candidates-log).
 
 If a source's HTML structure changes and extraction breaks, fix the relevant `SOURCES` entry (or `GNEWS_QUERIES`) in the script directly — keeps the fix for future runs.
+
+## New Shops
+
+Run `pnpm -s harvest shops > <scratchpad>/shops.txt 2>&1` on every pass, after `scan`. `scan` alone misses new shops: 開店閉店.com rows dedup as `maybe_dup` against roundup articles (the UDX renewal article names every tenant), and nothing in `scan` checks `data/spots.json`.
+
+`shops` parses each `kaiten_heiten` row's detail page into spot-ready fields (`name`, `kind` 開店/閉店/移転, `date`, `address`, `access`, `hours`, `closed`, `phone`, `website`, `summary`). It then checks the shop against both data files:
+
+- `spot=add`: no spot has this shop. Hand it to `$akiba-spot-adder` with the queue's `detail` and the kaiten URL. Find the official page first: kaiten pages are summaries, and its `website` is often the chain's top page.
+- `spot=exists`: a spot matches by name or URL. When the match says `住所違い=別店舗の可能性`, it is usually another branch of the same chain (e.g. ローストビーフ大野 秋葉原店 vs 秋葉原UDX店). Open both and add the new branch as its own spot if the addresses differ.
+- `spot=check-closed`: a 閉店 row whose shop still has a spot. Report it to the user. Don't delete the spot without asking; spots.json has no closed flag.
+- `article=new`: no article names the shop. Write an opening/closing article when the shop is a standalone story: a notable chain's first Akihabara store, an otaku/electronics shop, a closure of a long-running shop, or a relocation. Skip it when a roundup (mall renewal, AKIBA PC Hotline!「最近の秋葉原」) already covers it and the shop has nothing more to say.
+- `article=covered`: the listed slugs already name the shop. Merge-check them as usual (opening date, hours, price).
+
+The `shop_news` part of the queue lists shop-related rows (開店/閉店/オープン/移転…) from `gnews_shop`, AKIBA PC Hotline!, PR TIMES and アトレ, with article dedup matches. They are title-only: read the shop name from the article, then run `spot.py dedup --name` for the spot side. Many gnews rows are syndicated press releases of shops already in `shops`.
 
 ## Excluded Candidates Log
 

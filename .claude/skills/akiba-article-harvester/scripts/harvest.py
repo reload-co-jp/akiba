@@ -25,6 +25,8 @@ Usage:
                                              # SKILL.md's gnews redirect note).
   python3 harvest.py scan [out.json]         # list all -> dedup -> detail for NEW,
                                              # writes tmp/harvest-queue.json
+  python3 harvest.py shops [out.json]        # new/closed shops -> tmp/shop-queue.json,
+                                             # checked against spots.json AND articles.json
   python3 harvest.py image "<img-url>" "<slug>"
                                              # save to public/images/articles/<slug>.<ext>;
                                              # refuses if slug/image already exists
@@ -944,6 +946,197 @@ def cmd_scan(args):
     print(f"wrote {out_path}: {counts}, source errors: {list(errors) or 'none'}")
 
 
+# ---------------------------------------------------------------- shops
+# `shops` = new/closed shop pass. Shop openings were reaching the queue but
+# never became spots: kaiten_heiten rows dedup as maybe_dup against roundup
+# articles (e.g. the UDX renewal article names every new tenant), and the
+# article queue never checks data/spots.json at all. This command lists shop
+# news only, parses 開店閉店.com detail pages into spot-ready fields, and
+# checks each shop against BOTH spots.json and articles.json.
+
+SHOP_NEWS_RE = re.compile(r"開店|閉店|閉業|オープン|OPEN|新店|出店|移転|営業終了|リニューアル")
+SHOP_NEWS_SOURCES = ["gnews_shop", "akibapc_info", "prtimes", "atre"]
+# Branch / area suffixes stripped to get the shop's core name for matching.
+BRANCH_RE = re.compile(
+    r"\s*(秋葉原|アキバ|AKIBA|Akihabara|末広町|岩本町|神田|御茶ノ水|お茶の水)?\s*"
+    r"(UDX|ＵＤＸ|ラジオ会館|ヨドバシ|駅前|電気街口|昭和通り口|中央通り)?\s*(本店|店|館)?\s*$",
+    re.I,
+)
+AREA_PART_RE = re.compile(
+    r"秋葉原|アキバ|AKIBA|Akihabara|UDX|ＵＤＸ|末広町|岩本町|^(東京|TOKYO|Tokyo|本格|新店舗|焼肉|カフェ|ラーメン|居酒屋|寿司)$"
+)
+KAITEN_FIELDS = {"住所": "address", "電話番号": "phone", "アクセス": "access",
+                 "営業時間": "hours", "定休日": "closed"}
+SHARE_HOST_RE = re.compile(
+    r"facebook\.com/sharer|x\.com/intent|twitter\.com/intent|hatena\.ne\.jp|getpocket|line\.me|"
+    r"rakuten\.co\.jp|amazon\.|a8\.net|valuecommerce|huggingface\.co|google|gravatar|wp\.com|w\.org"
+)
+
+
+def load_spot_module():
+    import importlib.util
+    path = REPO_ROOT / ".claude" / "skills" / "akiba-spot-adder" / "scripts" / "spot.py"
+    spec = importlib.util.spec_from_file_location("akiba_spot", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def kaiten_detail(url):
+    """Spot-ready fields from a 開店閉店.com shop page: kind, name, date,
+    address, phone, access, hours, closed, website, operator text."""
+    text = fetch(url)
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", "", text, flags=re.S)
+    lines = [l.strip() for l in html.unescape(re.sub(r"<[^>]+>", "\n", body)).split("\n") if l.strip()]
+    d = {}
+    title = next((l for l in lines if re.match(r"^【(開店|閉店|移転|リニューアル)[^】]*】", l)), "")
+    m = re.match(r"^【([^】]+)】\s*(.+)$", title)
+    if m:
+        d["kind"] = m.group(1)
+        d["name"] = re.sub(r"\s*[–—\-|]\s*開店閉店\.com\s*$", "", m.group(2)).strip()
+    for i, l in enumerate(lines):
+        if l in KAITEN_FIELDS and i + 1 < len(lines) and lines[i + 1] not in KAITEN_FIELDS:
+            val = lines[i + 1]
+            if l == "アクセス":  # access can span several lines until the next label
+                j, vals = i + 1, []
+                while j < len(lines) and lines[j] not in KAITEN_FIELDS and lines[j] not in ("HP", "備考"):
+                    vals.append(lines[j]); j += 1
+                val = " / ".join(vals[:3])
+            d[KAITEN_FIELDS[l]] = val
+        dm = re.search(r"(\d{4}年\d{1,2}月\d{1,2}日)[^\s]*\s*(オープン|閉店|移転|リニューアル)", l)
+        if dm and "date" not in d:
+            d["date"] = dm.group(1)
+            nxt = lines[i + 1] if i + 1 < len(lines) else ""
+            d["summary"] = trunc(nxt, 160)
+    if d.get("address"):
+        d["address"] = re.sub(r"^〒\d{3}-\d{4}\s*", "", d["address"])
+    hp = re.search(r">\s*HP\s*<.*?href=\"(https?://[^\"]+)\"", body, re.S)
+    if hp and not SHARE_HOST_RE.search(hp.group(1)) and "kaiten-heiten.com" not in hp.group(1):
+        d["website"] = hp.group(1)
+    return d
+
+
+def core_names(name):
+    """Name variants for matching: full name, name minus branch suffix, and
+    distinctive space-separated parts (ローマ字 brand inside a long name)."""
+    name = re.sub(r"\s+", " ", name or "").strip()
+    out = [name]
+    core = BRANCH_RE.sub("", name).strip()
+    if core and core != name:
+        out.append(core)
+    for part in re.split(r"[\s　()（）]+", core):
+        # Area/building words (秋葉原UDX店, 秋葉原店) would match every UDX
+        # tenant and the UDX spot itself; generic words match unrelated text.
+        if len(part) >= 3 and not AREA_PART_RE.search(part):
+            out.append(part)
+    return list(dict.fromkeys(out))
+
+
+def spot_matches(spot_mod, spots, names, website="", address=""):
+    hits = []
+    nurl = spot_mod.normalize_url(website) if website else ""
+    nn = {spot_mod.normalize_name(n) for n in names}
+    nn = {n for n in nn if len(n) >= 3}
+    for sp in spots:
+        why = []
+        urls = {spot_mod.normalize_url(sp.get("website", "")), spot_mod.normalize_url((sp.get("image") or {}).get("sourceUrl", ""))}
+        if nurl and nurl in urls:
+            why.append("URL")
+        sn = {spot_mod.normalize_name(x) for x in [sp["name"], *(sp.get("aliases") or []), (sp.get("en") or {}).get("name", "")] if x}
+        sn = {x for x in sn if len(x) >= 3}
+        if nn & sn:
+            why.append("名前一致")
+        elif any(a in b or b in a for a in nn for b in sn if min(len(a), len(b)) >= 4):
+            why.append("名前部分一致")
+        if why:
+            if address and sp.get("address") and spot_mod.normalize_address(address) != spot_mod.normalize_address(sp["address"]):
+                why.append("住所違い=別店舗の可能性: " + sp["address"])
+            hits.append(f"{sp['slug']}({sp['name']}; {','.join(why)})")
+    return hits
+
+
+def article_matches(spot_mod, articles, names):
+    """Match on spot.py-normalized text so 「JB's」/「JB’s」, spaces and
+    branch suffixes don't hide an existing article."""
+    keys = {spot_mod.normalize_name(n) for n in names}
+    keys = [k for k in keys if len(k) >= 3]
+    hits = []
+    for a in articles:
+        blob = a.get("_norm")
+        if blob is None:
+            blob = a["_norm"] = spot_mod.normalize_name(
+                a.get("title", "") + a.get("summary", "") + a.get("content", "")).replace("’", "'")
+        if any(k.replace("’", "'") in blob for k in keys):
+            hits.append(a["slug"])
+    return hits[:6]
+
+
+def cmd_shops(args):
+    """New/closed shop queue -> tmp/shop-queue.json. Each kaiten_heiten row is
+    parsed into spot fields and tagged with:
+      spot:    add | exists | check-closed (閉店 row that still has a spot)
+      article: new | covered (an article already names the shop)
+    Other shop-news rows (gnews_shop, AKIBA PC Hotline!, PR TIMES, atre) are
+    title-only discovery: the shop name must be read from the article."""
+    out_path = Path(args[0]) if args else REPO_ROOT / "tmp" / "shop-queue.json"
+    spot_mod = load_spot_module()
+    spots = spot_mod.load_spots()
+    articles = json.loads(ARTICLES_JSON.read_text(encoding="utf-8"))
+    rows = list_kaiten_heiten()
+    with ThreadPoolExecutor(6) as ex:
+        details = list(ex.map(lambda r: _safe(kaiten_detail, r[2]), rows))
+    shops = []
+    for (pub, title, url), d in zip(rows, details):
+        m = re.match(r"^【([^】]+)】\s*(.+)$", title)
+        kind = d.get("kind") or (m.group(1) if m else "")
+        name = d.get("name") or (m.group(2).strip() if m else title)
+        names = core_names(name)
+        sp = spot_matches(spot_mod, spots, names, d.get("website", ""), d.get("address", ""))
+        ar = article_matches(spot_mod, articles, names)
+        closing = "閉店" in kind or "閉業" in kind
+        shops.append({
+            "kind": kind, "name": name, "url": url, "listed": pub,
+            "spot": ("check-closed" if sp else "none") if closing else ("exists" if sp else "add"),
+            "spot_matches": sp,
+            "article": "covered" if ar else "new", "article_matches": ar,
+            "detail": d,
+        })
+    other, errors = [], {}
+    idx = dedup_index()
+    for name in SHOP_NEWS_SOURCES:
+        try:
+            src = source_rows(name)
+        except Exception as e:
+            errors[name] = str(e)
+            continue
+        for count, extra, title, url in filter_rows(src)[0]:
+            if not SHOP_NEWS_RE.search(title):
+                continue
+            hits = [h.strip() for h in dedup_check(f"{title}|{url}", idx)]
+            other.append({"source": name, "title": title, "url": url, "date": extra or "",
+                          "syndicated": count, "article_matches": hits})
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps({"errors": errors, "shops": shops, "shop_news": other},
+                                   ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"wrote {out_path}: {len(shops)} kaiten shops, {len(other)} other shop-news rows, "
+          f"source errors: {list(errors) or 'none'}")
+    for s in shops:
+        d = s["detail"]
+        print(f"[{s['kind']}] {s['name']} | {d.get('date', s['listed'])} | {d.get('address', '?')}"
+              f" | spot={s['spot']}{' ' + '; '.join(s['spot_matches'][:2]) if s['spot_matches'] else ''}"
+              f" | article={s['article']}{' ' + ','.join(s['article_matches'][:2]) if s['article_matches'] else ''}")
+    for o in other:
+        tag = "maybe_dup" if o["article_matches"] else "new"
+        print(f"  ({o['source']}/{tag}) {trunc(o['title'], 80)} | {o['url']}")
+
+
+def _safe(fn, *a):
+    try:
+        return fn(*a)
+    except Exception as e:
+        return {"error": str(e)}
+
+
 IMAGE_EXTS = {"image/jpeg": "jpg", "image/png": "png", "image/webp": "webp", "image/gif": "gif"}
 
 
@@ -990,6 +1183,8 @@ def main():
         cmd_scan(args)
     elif cmd == "image":
         cmd_image(args)
+    elif cmd == "shops":
+        cmd_shops(args)
     else:
         print(__doc__)
 

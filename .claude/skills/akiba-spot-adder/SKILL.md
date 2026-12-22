@@ -18,6 +18,16 @@ Helper script (stdlib only): `python3 .claude/skills/akiba-spot-adder/scripts/sp
 
 Redirect long output to a file under the scratchpad and read it if a hook eats stdout.
 
+## Batch From The Shop Queue
+
+When asked to add new shops without URLs (「新規店舗をスポットに」「新店を登録」), run the harvester's shop pass first:
+
+```bash
+pnpm -s harvest shops > <scratchpad>/shops.txt 2>&1
+```
+
+It writes `tmp/shop-queue.json`. Take every `shops[]` entry with `spot: "add"` (and `spot: "exists"` entries flagged `住所違い=別店舗の可能性` after checking the address), and run the workflow below for each. The entry's `detail` already holds the 開店閉店.com address, access, hours, closed days, phone and website. Treat those values as leads: confirm them on the official page and use the 開店閉店.com URL only when nothing better exists. Skip entries whose opening date is still in the future unless the official page confirms the address. Report `spot: "check-closed"` entries to the user instead of editing them.
+
 ## Workflow
 
 1. **Collect facts.** Run `spot.py fetch` on every URL the user gave. If the URL is a listing/aggregator (食べログ, ホットペッパー, Retty, news article), search for the official site or official SNS and fetch it too. If a fetch is blocked or JS-only, delegate to the `web-scraper` agent with the exact fields: name, address (with building/floor), hours, closed days, access, website, og:image, genre, price/admission.
