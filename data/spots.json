@@ -3138,37 +3138,6 @@
     "lng": 139.771667
   },
   {
-    "id": 101,
-    "name": "東京アニメセンター in UDX",
-    "slug": "tokyo-anime-center-udx",
-    "category": "イベント・ライブ",
-    "description": "秋葉原UDX 2階のアニメ情報発信拠点。アニメ作品の展示やPOP UP STOREを入れ替えで開催し、『僕のヒーローアカデミア』ヴィランストアなどの期間限定企画が行われてきた。秋葉原駅電気街口から徒歩すぐ。",
-    "address": "東京都千代田区外神田4-14-1 秋葉原UDX 2F",
-    "access": "JR秋葉原駅 電気街口 徒歩2分",
-    "hours": "店頭・公式情報要確認",
-    "closed": "店頭・公式情報要確認",
-    "aliases": [
-      "東京アニメセンター"
-    ],
-    "image": {
-      "src": "/images/spots/tokyo-anime-center-udx.jpg",
-      "alt": "東京アニメセンター in UDXの関連ビジュアル",
-      "sourceLabel": "Collabo Cafe 記事",
-      "sourceUrl": "https://collabo-cafe.com/events/collabo/heroaca-villain-pop-up-store-tokyo-anime-center-2026/",
-      "width": 1412,
-      "height": 984,
-      "copyrightRisk": true
-    },
-    "tags": [
-      "アニメ",
-      "ポップアップ",
-      "展示",
-      "UDX"
-    ],
-    "lat": 35.699703,
-    "lng": 139.772049
-  },
-  {
     "id": 102,
     "name": "STELLAMAP Cafe",
     "slug": "stellamap-cafe",
