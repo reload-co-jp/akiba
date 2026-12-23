@@ -1874,3 +1874,26 @@
 {"url": "https://www.walkerplus.com/article/67174/", "reason": "event_ended", "note": "うさぎカフェもふれる開店の古い記事がgnewsに再掲", "checked": "2026-12-22"}
 {"url": "https://www.walkerplus.com/article/1291790/", "reason": "low_value", "note": "SANDO LAB TOKYO（ドンキ秋葉原1F）開店は2025年9月の記事。新規性なし", "checked": "2026-12-22"}
 {"url": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164745.html", "reason": "not_akihabara_specific", "note": "主題のKeyTail & DAMESは台東区上野5-4-8。他はコラボ・限定メニューの小ネタ", "checked": "2026-12-22"}
+{"url": "https://www.shosen.co.jp/event/48138/", "reason": "low_value", "note": "書泉 WEBサイン会", "checked": "2026-12-23"}
+{"url": "https://www.shosen.co.jp/event/48228/", "reason": "low_value", "note": "書泉 WEBサイン会", "checked": "2026-12-23"}
+{"url": "https://www.shosen.co.jp/event/48177/", "reason": "out_of_scope_venue", "note": "書泉グランデ（神保町）開催", "checked": "2026-12-23"}
+{"url": "https://www.jrtk.jp/2k540/info/detail_00560/", "reason": "low_value", "note": "カフェアサン メニュー一部リニューアル", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/goo-choco-lantan-shop-tieup-22curry-akihabara-2026-2027/", "reason": "insufficient_facts", "note": "22カレー×ぐ〜チョコランタン 公式X取得不可、公式で日程未確認", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/frieren-irasutoya-bkub-biccamera-animega-fair-2026/", "reason": "insufficient_facts", "note": "フリーレン×いらすとやフェア 公式ページ403/402で秋葉原店舗未確認", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/wutheringwaves-shop-tieup-lawson-campaign-2026/", "reason": "not_akihabara_specific", "note": "鳴潮×ローソン 全国", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/reborn-chocomint-popup-loft-2027/", "reason": "not_akihabara_specific", "note": "ロフト", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/kobitodukan-kobito-fes-aeon-hachioji-takiyama-2027/", "reason": "not_akihabara_specific", "note": "八王子", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/lala-50th-anniversary-exhibition-matsuzakaya-nagoya-2027-add-info/", "reason": "not_akihabara_specific", "note": "名古屋", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/houshinengi-30th-exhibition-tokyo-2027-add-info/", "reason": "not_akihabara_specific", "note": "松屋銀座", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/paru-itagaki-10th-anniversary-beastars-exhibition2026/", "reason": "not_akihabara_specific", "note": "大阪巡回", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/mymelody-sunaoni-ikiteiru-ten-ginza-2027/", "reason": "not_akihabara_specific", "note": "銀座", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/kimetsu-kengeki-mobile-app-2027/", "reason": "not_akihabara_specific", "note": "アプリ", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/kimetsu-mcdonalds-crew-set-2026/", "reason": "not_akihabara_specific", "note": "マクドナルド全国", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/eyeshield21-jf2027-kadokawa-anime-store-goods2026/", "reason": "not_akihabara_specific", "note": "事後通販", "checked": "2026-12-23"}
+{"url": "https://www.curemaid.jp/collab_cafe/miyamurayuko2026/", "reason": "event_ended", "note": "宮村優子コラボ 12/20終了", "checked": "2026-12-23"}
+{"url": "https://www.nippachifactory.jp/events/nippachifest2026", "reason": "event_ended", "note": "ニッパチ祭 12/12終了", "checked": "2026-12-23"}
+{"url": "https://prtimes.com/main/html/rd/p/000000099.000076451.html", "reason": "event_ended", "note": "Topps WBC 2026年3月", "checked": "2026-12-23"}
+{"url": "https://atpress.ne.jp/news/657301", "reason": "not_akihabara_specific", "note": "ストグラ×GiGO 全国GiGO", "checked": "2026-12-23"}
+{"url": "https://prtimes.com/main/html/rd/p/000001245.000034930.html", "reason": "not_akihabara_specific", "note": "黒子のバスケ×GiGO 本会場池袋、秋葉原2号館はスタンドのみ", "checked": "2026-12-23"}
+{"url": "https://prtimes.com/main/html/rd/p/000000936.000014510.html", "reason": "low_value", "note": "FUJIYAMA寿司食べ放題 12月分、1月分の公式未発表", "checked": "2026-12-23"}
+{"url": "https://collabo-cafe.com/events/collabo/grayparkaservice-pop-up-store-akihabara-2026/", "reason": "insufficient_facts", "note": "GRAY PARKA SERVICE エキュート秋葉原 公式ページ接続不可、再確認余地あり", "checked": "2026-12-23"}
