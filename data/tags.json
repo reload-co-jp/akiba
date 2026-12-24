@@ -197,7 +197,8 @@
   {
     "id": 40,
     "name": "ゆめ∞みた",
-    "nameEn": "Yume∞Mita"
+    "nameEn": "Yume∞Mita",
+    "kind": "work"
   },
   {
     "id": 41,
@@ -678,7 +679,8 @@
   {
     "id": 136,
     "name": "ユニコ",
-    "nameEn": "Unico"
+    "nameEn": "Unico",
+    "kind": "work"
   },
   {
     "id": 137,
@@ -1787,6 +1789,66 @@
     "id": 330,
     "name": "ハコネクト",
     "nameEn": "Haconect",
+    "kind": "work"
+  },
+  {
+    "id": 331,
+    "name": "ゴブリン・ノーム・ホーン",
+    "nameEn": "Goblin Gnome Horn",
+    "kind": "work"
+  },
+  {
+    "id": 332,
+    "name": "SAKAMOTO DAYS",
+    "nameEn": "SAKAMOTO DAYS",
+    "kind": "work"
+  },
+  {
+    "id": 333,
+    "name": "魔法少女が終わらない!!",
+    "nameEn": "魔法少女が終わらない!!",
+    "kind": "work"
+  },
+  {
+    "id": 334,
+    "name": "探偵はもう、死んでいる。",
+    "nameEn": "The Detective Is Already Dead",
+    "kind": "work"
+  },
+  {
+    "id": 335,
+    "name": "NEEDY GIRL OVERDOSE",
+    "nameEn": "NEEDY GIRL OVERDOSE",
+    "kind": "work"
+  },
+  {
+    "id": 336,
+    "name": "白銀の城",
+    "nameEn": "Silver Palace",
+    "kind": "work"
+  },
+  {
+    "id": 337,
+    "name": "STRANGER THAN HEAVEN",
+    "nameEn": "STRANGER THAN HEAVEN",
+    "kind": "work"
+  },
+  {
+    "id": 338,
+    "name": "とんがり帽子のアトリエ",
+    "nameEn": "Witch Hat Atelier",
+    "kind": "work"
+  },
+  {
+    "id": 339,
+    "name": "鬼の花嫁",
+    "nameEn": "鬼の花嫁",
+    "kind": "work"
+  },
+  {
+    "id": 340,
+    "name": "グロウアップショウ",
+    "nameEn": "Grow Up Show",
     "kind": "work"
   }
 ]
