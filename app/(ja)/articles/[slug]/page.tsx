@@ -11,6 +11,7 @@ import { marked } from "marked"
 import { ArticleImagePreview } from "components/article-image-preview"
 import { ArticleVenueMap } from "components/article-venue-map"
 import { EditorCommentBlock } from "components/editor-comment"
+import { ShareButtons } from "components/share-buttons"
 import { WantToGoButton } from "components/want-to-go-button"
 import {
   formatDate,
@@ -469,7 +470,15 @@ const Page = async ({ params }: Props) => {
           {formatDateTime(article)}
         </time>
 
-        <div style={{ display: "flex", margin: "0 0 1.25rem" }}>
+        <div
+          style={{
+            alignItems: "center",
+            display: "flex",
+            flexWrap: "wrap",
+            gap: ".75rem",
+            margin: "0 0 1.25rem",
+          }}
+        >
           <WantToGoButton
             article={{
               id: article.id,
@@ -487,6 +496,7 @@ const Page = async ({ params }: Props) => {
                 : {}),
             }}
           />
+          <ShareButtons url={articleUrl} title={article.title} />
         </div>
 
         <figure className="article-hero-image">
@@ -647,6 +657,10 @@ const Page = async ({ params }: Props) => {
         {article.editorComment && (
           <EditorCommentBlock comment={article.editorComment} />
         )}
+
+        <div style={{ margin: "1.5rem 0" }}>
+          <ShareButtons url={articleUrl} title={article.title} showLabel />
+        </div>
 
         {venuePoint && article.event && (
           <div style={{ marginBottom: "1.5rem" }}>
