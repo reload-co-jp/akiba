@@ -197,7 +197,8 @@
   {
     "id": 40,
     "name": "ゆめ∞みた",
-    "nameEn": "Yume∞Mita"
+    "nameEn": "Yume∞Mita",
+    "kind": "work"
   },
   {
     "id": 41,
@@ -678,7 +679,8 @@
   {
     "id": 136,
     "name": "ユニコ",
-    "nameEn": "Unico"
+    "nameEn": "Unico",
+    "kind": "work"
   },
   {
     "id": 137,
@@ -1787,6 +1789,1233 @@
     "id": 330,
     "name": "ハコネクト",
     "nameEn": "Haconect",
+    "kind": "work"
+  },
+  {
+    "id": 331,
+    "name": "ゴブリン・ノーム・ホーン",
+    "nameEn": "Goblin Gnome Horn",
+    "kind": "work"
+  },
+  {
+    "id": 332,
+    "name": "SAKAMOTO DAYS",
+    "nameEn": "SAKAMOTO DAYS",
+    "kind": "work"
+  },
+  {
+    "id": 333,
+    "name": "魔法少女が終わらない!!",
+    "nameEn": "魔法少女が終わらない!!",
+    "kind": "work"
+  },
+  {
+    "id": 334,
+    "name": "探偵はもう、死んでいる。",
+    "nameEn": "The Detective Is Already Dead",
+    "kind": "work"
+  },
+  {
+    "id": 335,
+    "name": "NEEDY GIRL OVERDOSE",
+    "nameEn": "NEEDY GIRL OVERDOSE",
+    "kind": "work"
+  },
+  {
+    "id": 336,
+    "name": "白銀の城",
+    "nameEn": "Silver Palace",
+    "kind": "work"
+  },
+  {
+    "id": 337,
+    "name": "STRANGER THAN HEAVEN",
+    "nameEn": "STRANGER THAN HEAVEN",
+    "kind": "work"
+  },
+  {
+    "id": 338,
+    "name": "とんがり帽子のアトリエ",
+    "nameEn": "Witch Hat Atelier",
+    "kind": "work"
+  },
+  {
+    "id": 339,
+    "name": "鬼の花嫁",
+    "nameEn": "鬼の花嫁",
+    "kind": "work"
+  },
+  {
+    "id": 340,
+    "name": "グロウアップショウ",
+    "nameEn": "Grow Up Show",
+    "kind": "work"
+  },
+  {
+    "id": 341,
+    "name": "ゴジラ",
+    "nameEn": "Godzilla",
+    "kind": "work"
+  },
+  {
+    "id": 342,
+    "name": "IdentityV 第五人格",
+    "nameEn": "Identity V",
+    "kind": "work"
+  },
+  {
+    "id": 343,
+    "name": "ブラッククローバー",
+    "nameEn": "Black Clover",
+    "kind": "work"
+  },
+  {
+    "id": 344,
+    "name": "終天教団",
+    "nameEn": "Shuten Kyodan",
+    "kind": "work"
+  },
+  {
+    "id": 345,
+    "name": "地縛少年花子くん",
+    "nameEn": "Toilet-Bound Hanako-kun",
+    "kind": "work"
+  },
+  {
+    "id": 346,
+    "name": "羅小黒戦記",
+    "nameEn": "The Legend of Hei",
+    "kind": "work"
+  },
+  {
+    "id": 347,
+    "name": "NTE: Neverness to Everness",
+    "nameEn": "NTE: Neverness to Everness",
+    "kind": "work"
+  },
+  {
+    "id": 348,
+    "name": "ダンジョン飯",
+    "nameEn": "Delicious in Dungeon",
+    "kind": "work"
+  },
+  {
+    "id": 349,
+    "name": "夢喰いメリー",
+    "nameEn": "Yumekui Merry",
+    "kind": "work"
+  },
+  {
+    "id": 350,
+    "name": "ナツイロココロログ",
+    "nameEn": "Natsuiro Kokorolog",
+    "kind": "work"
+  },
+  {
+    "id": 351,
+    "name": "シャインポスト",
+    "nameEn": "Shine Post",
+    "kind": "work"
+  },
+  {
+    "id": 352,
+    "name": "ステラソラ",
+    "nameEn": "Stella Sora",
+    "kind": "work"
+  },
+  {
+    "id": 353,
+    "name": "ぼっち・ざ・ろっく！",
+    "nameEn": "Bocchi the Rock!",
+    "kind": "work"
+  },
+  {
+    "id": 354,
+    "name": "でびるコネクショん",
+    "nameEn": "Devil Connection",
+    "kind": "work"
+  },
+  {
+    "id": 355,
+    "name": "CHAOS;HEAD／CHAOS;CHILD",
+    "nameEn": "CHAOS;HEAD / CHAOS;CHILD",
+    "kind": "work",
+    "amazonKeyword": "CHAOS;CHILD"
+  },
+  {
+    "id": 356,
+    "name": "グリム・ガーディアンズ",
+    "nameEn": "Grim Guardians",
+    "kind": "work"
+  },
+  {
+    "id": 357,
+    "name": "ケロロ軍曹",
+    "nameEn": "Sgt. Frog",
+    "kind": "work"
+  },
+  {
+    "id": 358,
+    "name": "【推しの子】",
+    "nameEn": "Oshi no Ko",
+    "kind": "work"
+  },
+  {
+    "id": 359,
+    "name": "回復術士のやり直し",
+    "nameEn": "Redo of Healer",
+    "kind": "work"
+  },
+  {
+    "id": 360,
+    "name": "プリティーシリーズ",
+    "nameEn": "Pretty Series",
+    "kind": "work"
+  },
+  {
+    "id": 361,
+    "name": "クソハムちゃん",
+    "nameEn": "Kuso Ham-chan",
+    "kind": "work"
+  },
+  {
+    "id": 362,
+    "name": "真夜中ハートチューン",
+    "nameEn": "Tune In to the Midnight Heart",
+    "kind": "work"
+  },
+  {
+    "id": 363,
+    "name": "お茶犬",
+    "nameEn": "Ochaken",
+    "kind": "work"
+  },
+  {
+    "id": 364,
+    "name": "鮫升コモリ",
+    "nameEn": "鮫升コモリ",
+    "kind": "work"
+  },
+  {
+    "id": 365,
+    "name": "I.ADORE",
+    "nameEn": "I.ADORE",
+    "kind": "work"
+  },
+  {
+    "id": 366,
+    "name": "ヒカルの碁",
+    "nameEn": "Hikaru no Go",
+    "kind": "work"
+  },
+  {
+    "id": 367,
+    "name": "楽園追放",
+    "nameEn": "Expelled from Paradise",
+    "kind": "work"
+  },
+  {
+    "id": 368,
+    "name": "メタファー：リファンタジオ",
+    "nameEn": "Metaphor: ReFantazio",
+    "kind": "work"
+  },
+  {
+    "id": 369,
+    "name": "神椿市建設中。",
+    "nameEn": "Kamitsubaki City Under Construction",
+    "kind": "work"
+  },
+  {
+    "id": 370,
+    "name": "ヘタリア",
+    "nameEn": "Hetalia",
+    "kind": "work"
+  },
+  {
+    "id": 371,
+    "name": "転生したらスライムだった件",
+    "nameEn": "That Time I Got Reincarnated as a Slime",
+    "kind": "work"
+  },
+  {
+    "id": 372,
+    "name": "ドルフィンウェーブ",
+    "nameEn": "Dolphin Wave",
+    "kind": "work"
+  },
+  {
+    "id": 373,
+    "name": "わたしが恋人になれるわけないじゃん、ムリムリ！",
+    "nameEn": "There's No Freaking Way I'll Be Your Lover! Unless...",
+    "kind": "work"
+  },
+  {
+    "id": 374,
+    "name": "カオスゼロナイトメア",
+    "nameEn": "Chaos Zero Nightmare",
+    "kind": "work"
+  },
+  {
+    "id": 375,
+    "name": "9-nine-",
+    "nameEn": "9-nine-",
+    "kind": "work"
+  },
+  {
+    "id": 376,
+    "name": "あおぎり高校",
+    "nameEn": "Aogiri High School",
+    "kind": "work"
+  },
+  {
+    "id": 377,
+    "name": "アイドリッシュセブン",
+    "nameEn": "IDOLiSH7",
+    "kind": "work"
+  },
+  {
+    "id": 378,
+    "name": "らんま1/2",
+    "nameEn": "Ranma 1/2",
+    "kind": "work"
+  },
+  {
+    "id": 379,
+    "name": "ガールズ&パンツァー",
+    "nameEn": "Girls und Panzer",
+    "kind": "work"
+  },
+  {
+    "id": 380,
+    "name": "異世界旅行手帳",
+    "nameEn": "異世界旅行手帳",
+    "kind": "work"
+  },
+  {
+    "id": 381,
+    "name": "地球防衛軍",
+    "nameEn": "Earth Defense Force",
+    "kind": "work"
+  },
+  {
+    "id": 382,
+    "name": "がっこうぐらし！",
+    "nameEn": "School-Live!",
+    "kind": "work"
+  },
+  {
+    "id": 383,
+    "name": "勇者刑に処す",
+    "nameEn": "Sentenced to Be a Hero",
+    "kind": "work"
+  },
+  {
+    "id": 384,
+    "name": "ふつつかな悪女ではございますが",
+    "nameEn": "Though I Am an Inept Villainess",
+    "kind": "work"
+  },
+  {
+    "id": 385,
+    "name": "刀剣乱舞",
+    "nameEn": "Touken Ranbu",
+    "kind": "work"
+  },
+  {
+    "id": 386,
+    "name": "オンゲキ",
+    "nameEn": "ONGEKI",
+    "kind": "work"
+  },
+  {
+    "id": 387,
+    "name": "吸血姫美夕",
+    "nameEn": "Vampire Princess Miyu",
+    "kind": "work"
+  },
+  {
+    "id": 388,
+    "name": "プラグマタ",
+    "nameEn": "PRAGMATA",
+    "kind": "work"
+  },
+  {
+    "id": 389,
+    "name": "負けヒロインが多すぎる！",
+    "nameEn": "Makeine: Too Many Losing Heroines!",
+    "kind": "work"
+  },
+  {
+    "id": 390,
+    "name": "遊☆戯☆王",
+    "nameEn": "Yu-Gi-Oh!",
+    "kind": "work"
+  },
+  {
+    "id": 391,
+    "name": "ルミナスウィッチーズ",
+    "nameEn": "Luminous Witches",
+    "kind": "work"
+  },
+  {
+    "id": 392,
+    "name": "ナイトメアー・ビフォア・クリスマス",
+    "nameEn": "The Nightmare Before Christmas",
+    "kind": "work"
+  },
+  {
+    "id": 393,
+    "name": "軌跡シリーズ",
+    "nameEn": "Trails Series",
+    "kind": "work",
+    "amazonKeyword": "空の軌跡"
+  },
+  {
+    "id": 394,
+    "name": "すくらっぷ・ブック",
+    "nameEn": "すくらっぷ・ブック",
+    "kind": "work"
+  },
+  {
+    "id": 395,
+    "name": "ハイスクールD×D",
+    "nameEn": "High School DxD",
+    "kind": "work"
+  },
+  {
+    "id": 396,
+    "name": "ハイキュー!!",
+    "nameEn": "Haikyu!!",
+    "kind": "work"
+  },
+  {
+    "id": 397,
+    "name": "ドールズフロントライン2",
+    "nameEn": "Girls' Frontline 2",
+    "kind": "work"
+  },
+  {
+    "id": 398,
+    "name": "運命の巻戻士",
+    "nameEn": "運命の巻戻士",
+    "kind": "work"
+  },
+  {
+    "id": 399,
+    "name": "はぴだんぶい",
+    "nameEn": "Hapidanbui",
+    "kind": "work"
+  },
+  {
+    "id": 400,
+    "name": "白昼夢の青写真",
+    "nameEn": "Cyanotype Daydream",
+    "kind": "work"
+  },
+  {
+    "id": 401,
+    "name": "黄泉のツガイ",
+    "nameEn": "Daemons of the Shadow Realm",
+    "kind": "work"
+  },
+  {
+    "id": 402,
+    "name": "アサシン＆シンデレラ",
+    "nameEn": "Assassin & Cinderella",
+    "kind": "work"
+  },
+  {
+    "id": 403,
+    "name": "サイバーフォーミュラ",
+    "nameEn": "Future GPX Cyber Formula",
+    "kind": "work"
+  },
+  {
+    "id": 404,
+    "name": "死亡遊戯で飯を食う。",
+    "nameEn": "SHIBOYUGI: Playing Death Games to Put Food on the Table",
+    "kind": "work"
+  },
+  {
+    "id": 405,
+    "name": "あなたを殺す旅",
+    "nameEn": "あなたを殺す旅",
+    "kind": "work"
+  },
+  {
+    "id": 406,
+    "name": "正反対な君と僕",
+    "nameEn": "You and I Are Polar Opposites",
+    "kind": "work"
+  },
+  {
+    "id": 407,
+    "name": "ムーミン",
+    "nameEn": "Moomin",
+    "kind": "work"
+  },
+  {
+    "id": 408,
+    "name": "やはり俺の青春ラブコメはまちがっている。",
+    "nameEn": "My Teen Romantic Comedy SNAFU",
+    "kind": "work"
+  },
+  {
+    "id": 409,
+    "name": "転生した大聖女は、聖女であることをひた隠す",
+    "nameEn": "A Tale of the Secret Saint",
+    "kind": "work"
+  },
+  {
+    "id": 410,
+    "name": "私を喰べたい、ひとでなし",
+    "nameEn": "This Monster Wants to Eat Me",
+    "kind": "work"
+  },
+  {
+    "id": 411,
+    "name": "LIVE A LIVE",
+    "nameEn": "LIVE A LIVE",
+    "kind": "work"
+  },
+  {
+    "id": 412,
+    "name": "モブサイコ100",
+    "nameEn": "Mob Psycho 100",
+    "kind": "work"
+  },
+  {
+    "id": 413,
+    "name": "バニーガーデン",
+    "nameEn": "Bunny Garden",
+    "kind": "work"
+  },
+  {
+    "id": 414,
+    "name": "ようこそ実力至上主義の教室へ",
+    "nameEn": "Classroom of the Elite",
+    "kind": "work"
+  },
+  {
+    "id": 415,
+    "name": "少女☆歌劇 レヴュースタァライト",
+    "nameEn": "Revue Starlight",
+    "kind": "work"
+  },
+  {
+    "id": 416,
+    "name": "水樹奈々",
+    "nameEn": "Nana Mizuki",
+    "kind": "work"
+  },
+  {
+    "id": 417,
+    "name": "からかい上手の高木さん",
+    "nameEn": "Teasing Master Takagi-san",
+    "kind": "work"
+  },
+  {
+    "id": 418,
+    "name": "対ありでした。",
+    "nameEn": "Young Ladies Don't Play Fighting Games",
+    "kind": "work"
+  },
+  {
+    "id": 419,
+    "name": "らき☆すた",
+    "nameEn": "Lucky Star",
+    "kind": "work"
+  },
+  {
+    "id": 420,
+    "name": "ぬきたし",
+    "nameEn": "Nukitashi",
+    "kind": "work"
+  },
+  {
+    "id": 421,
+    "name": "海月雲ろあ",
+    "nameEn": "海月雲ろあ",
+    "kind": "work"
+  },
+  {
+    "id": 422,
+    "name": "にじさんじ",
+    "nameEn": "NIJISANJI",
+    "kind": "work"
+  },
+  {
+    "id": 423,
+    "name": "ノーゲーム・ノーライフ",
+    "nameEn": "No Game No Life",
+    "kind": "work"
+  },
+  {
+    "id": 424,
+    "name": "弱虫ペダル",
+    "nameEn": "Yowamushi Pedal",
+    "kind": "work"
+  },
+  {
+    "id": 425,
+    "name": "2.5次元の誘惑",
+    "nameEn": "2.5 Dimensional Seduction",
+    "kind": "work"
+  },
+  {
+    "id": 426,
+    "name": "BLACK TORCH",
+    "nameEn": "BLACK TORCH",
+    "kind": "work"
+  },
+  {
+    "id": 427,
+    "name": "魔法科高校の劣等生",
+    "nameEn": "The Irregular at Magic High School",
+    "kind": "work"
+  },
+  {
+    "id": 428,
+    "name": "あすか120%",
+    "nameEn": "Asuka 120%",
+    "kind": "work"
+  },
+  {
+    "id": 429,
+    "name": "ボンバーガール",
+    "nameEn": "Bombergirl",
+    "kind": "work"
+  },
+  {
+    "id": 430,
+    "name": "BLACK LAGOON",
+    "nameEn": "BLACK LAGOON",
+    "kind": "work"
+  },
+  {
+    "id": 431,
+    "name": "ガチアクタ",
+    "nameEn": "Gachiakuta",
+    "kind": "work"
+  },
+  {
+    "id": 432,
+    "name": "きみが死ぬまで恋をしたい",
+    "nameEn": "I Want to Love You Till Your Dying Day",
+    "kind": "work"
+  },
+  {
+    "id": 433,
+    "name": "僕は友達が少ない",
+    "nameEn": "Haganai: I Don't Have Many Friends",
+    "kind": "work"
+  },
+  {
+    "id": 434,
+    "name": "都市伝説解体センター",
+    "nameEn": "Urban Myth Dissolution Center",
+    "kind": "work"
+  },
+  {
+    "id": 435,
+    "name": "アークナイツ：エンドフィールド",
+    "nameEn": "Arknights: Endfield",
+    "kind": "work"
+  },
+  {
+    "id": 436,
+    "name": "ボル恋",
+    "nameEn": "ボル恋",
+    "kind": "work"
+  },
+  {
+    "id": 437,
+    "name": "パルワールド",
+    "nameEn": "Palworld",
+    "kind": "work"
+  },
+  {
+    "id": 438,
+    "name": "しゅごキャラ！",
+    "nameEn": "Shugo Chara!",
+    "kind": "work"
+  },
+  {
+    "id": 439,
+    "name": "邪神ちゃんドロップキック",
+    "nameEn": "Dropkick on My Devil!",
+    "kind": "work"
+  },
+  {
+    "id": 440,
+    "name": "TATSUJIN EXTREME",
+    "nameEn": "TATSUJIN EXTREME",
+    "kind": "work"
+  },
+  {
+    "id": 441,
+    "name": "鬼灯の冷徹",
+    "nameEn": "Hozuki's Coolheadedness",
+    "kind": "work"
+  },
+  {
+    "id": 442,
+    "name": "G線上の魔王",
+    "nameEn": "G Senjou no Maou",
+    "kind": "work"
+  },
+  {
+    "id": 443,
+    "name": "ウマ娘 プリティーダービー",
+    "nameEn": "Umamusume: Pretty Derby",
+    "kind": "work"
+  },
+  {
+    "id": 444,
+    "name": "僕のヒーローアカデミア",
+    "nameEn": "My Hero Academia",
+    "kind": "work"
+  },
+  {
+    "id": 445,
+    "name": "大穢",
+    "nameEn": "大穢",
+    "kind": "work"
+  },
+  {
+    "id": 446,
+    "name": "HUNDRED LINE -最終防衛学園-",
+    "nameEn": "The Hundred Line: Last Defense Academy",
+    "kind": "work"
+  },
+  {
+    "id": 447,
+    "name": "バブルボブル",
+    "nameEn": "Bubble Bobble",
+    "kind": "work"
+  },
+  {
+    "id": 448,
+    "name": "マイスウィートピアノ",
+    "nameEn": "My Sweet Piano",
+    "kind": "work"
+  },
+  {
+    "id": 449,
+    "name": "アリス・ギア・アイギス",
+    "nameEn": "Alice Gear Aegis",
+    "kind": "work"
+  },
+  {
+    "id": 450,
+    "name": "しぐれうい",
+    "nameEn": "Shigure Ui",
+    "kind": "work"
+  },
+  {
+    "id": 451,
+    "name": "魔法世界の受付嬢になりたいです",
+    "nameEn": "魔法世界の受付嬢になりたいです",
+    "kind": "work"
+  },
+  {
+    "id": 452,
+    "name": "きんいろモザイク",
+    "nameEn": "Kin-iro Mosaic",
+    "kind": "work"
+  },
+  {
+    "id": 453,
+    "name": "妹はシスコン兄がめんどくさい",
+    "nameEn": "妹はシスコン兄がめんどくさい",
+    "kind": "work"
+  },
+  {
+    "id": 454,
+    "name": "絶対無敵ライジンオー",
+    "nameEn": "Zettai Muteki Raijin-Oh",
+    "kind": "work"
+  },
+  {
+    "id": 455,
+    "name": "カードファイト!! ヴァンガード",
+    "nameEn": "Cardfight!! Vanguard",
+    "kind": "work"
+  },
+  {
+    "id": 456,
+    "name": "千歳くんはラムネ瓶のなか",
+    "nameEn": "Chitose Is in the Ramune Bottle",
+    "kind": "work"
+  },
+  {
+    "id": 457,
+    "name": "透明な夜に駆ける君と、目に見えない恋をした。",
+    "nameEn": "透明な夜に駆ける君と、目に見えない恋をした。",
+    "kind": "work"
+  },
+  {
+    "id": 458,
+    "name": "この素晴らしい世界に祝福を！",
+    "nameEn": "KonoSuba",
+    "kind": "work"
+  },
+  {
+    "id": 459,
+    "name": "前橋ウィッチーズ",
+    "nameEn": "Maebashi Witches",
+    "kind": "work"
+  },
+  {
+    "id": 460,
+    "name": "スノウボールアース",
+    "nameEn": "Snowball Earth",
+    "kind": "work"
+  },
+  {
+    "id": 461,
+    "name": "Gold Guardian Gun Girl",
+    "nameEn": "Gold Guardian Gun Girl",
+    "kind": "work"
+  },
+  {
+    "id": 462,
+    "name": "君のことが大大大大大好きな100人の彼女",
+    "nameEn": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+    "kind": "work"
+  },
+  {
+    "id": 463,
+    "name": "グランブルーファンタジー",
+    "nameEn": "Granblue Fantasy",
+    "kind": "work"
+  },
+  {
+    "id": 464,
+    "name": "白き鋼鉄のX",
+    "nameEn": "Gunvolt Chronicles: Luminous Avenger iX",
+    "kind": "work"
+  },
+  {
+    "id": 465,
+    "name": "宇崎ちゃんは遊びたい！",
+    "nameEn": "Uzaki-chan Wants to Hang Out!",
+    "kind": "work"
+  },
+  {
+    "id": 466,
+    "name": "BEYBLADE X",
+    "nameEn": "BEYBLADE X",
+    "kind": "work"
+  },
+  {
+    "id": 467,
+    "name": "超次元ゲイム ネプテューヌ",
+    "nameEn": "Hyperdimension Neptunia",
+    "kind": "work"
+  },
+  {
+    "id": 468,
+    "name": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
+    "nameEn": "ヒロイン？聖女？いいえ、オールワークスメイドです（誇）！",
+    "kind": "work"
+  },
+  {
+    "id": 469,
+    "name": "メイドさんは食べるだけ",
+    "nameEn": "メイドさんは食べるだけ",
+    "kind": "work"
+  },
+  {
+    "id": 470,
+    "name": "ヴィンランド・サガ",
+    "nameEn": "Vinland Saga",
+    "kind": "work"
+  },
+  {
+    "id": 471,
+    "name": "求愛婚",
+    "nameEn": "求愛婚",
+    "kind": "work"
+  },
+  {
+    "id": 472,
+    "name": "薔薇と椿",
+    "nameEn": "Rose & Camellia",
+    "kind": "work"
+  },
+  {
+    "id": 473,
+    "name": "アポカリプスホテル",
+    "nameEn": "Apocalypse Hotel",
+    "kind": "work"
+  },
+  {
+    "id": 474,
+    "name": "ゼロの使い魔",
+    "nameEn": "The Familiar of Zero",
+    "kind": "work"
+  },
+  {
+    "id": 475,
+    "name": "ドットアビス",
+    "nameEn": "ドットアビス",
+    "kind": "work"
+  },
+  {
+    "id": 476,
+    "name": "Shadowverse",
+    "nameEn": "Shadowverse",
+    "kind": "work"
+  },
+  {
+    "id": 477,
+    "name": "ストリートファイター",
+    "nameEn": "Street Fighter",
+    "kind": "work"
+  },
+  {
+    "id": 478,
+    "name": "ぷよぷよ",
+    "nameEn": "Puyo Puyo",
+    "kind": "work"
+  },
+  {
+    "id": 479,
+    "name": "速水螺旋人の馬車馬大作戦",
+    "nameEn": "速水螺旋人の馬車馬大作戦",
+    "kind": "work"
+  },
+  {
+    "id": 480,
+    "name": "Starry☆Sky",
+    "nameEn": "Starry☆Sky",
+    "kind": "work"
+  },
+  {
+    "id": 481,
+    "name": "VS AMBIVALENZ",
+    "nameEn": "VS AMBIVALENZ",
+    "kind": "work"
+  },
+  {
+    "id": 482,
+    "name": "千銃士",
+    "nameEn": "Senjyushi",
+    "kind": "work"
+  },
+  {
+    "id": 483,
+    "name": "悲劇の元凶となる最強外道ラスボス女王は民の為に尽くします。",
+    "nameEn": "The Most Heretical Last Boss Queen",
+    "kind": "work"
+  },
+  {
+    "id": 484,
+    "name": "テニスの王子様",
+    "nameEn": "The Prince of Tennis",
+    "kind": "work"
+  },
+  {
+    "id": 485,
+    "name": "ALIEN STAGE",
+    "nameEn": "ALIEN STAGE",
+    "kind": "work"
+  },
+  {
+    "id": 486,
+    "name": "SAEKO",
+    "nameEn": "SAEKO: Giantess Dating Sim",
+    "kind": "work"
+  },
+  {
+    "id": 487,
+    "name": "DYNAMIC CHORD",
+    "nameEn": "DYNAMIC CHORD",
+    "kind": "work"
+  },
+  {
+    "id": 488,
+    "name": "Blackish House",
+    "nameEn": "Blackish House",
+    "kind": "work"
+  },
+  {
+    "id": 489,
+    "name": "恋と深空",
+    "nameEn": "Love and Deepspace",
+    "kind": "work"
+  },
+  {
+    "id": 490,
+    "name": "Zerowake GATES",
+    "nameEn": "Zerowake GATES",
+    "kind": "work"
+  },
+  {
+    "id": 491,
+    "name": "コレクター・ユイ",
+    "nameEn": "Corrector Yui",
+    "kind": "work"
+  },
+  {
+    "id": 492,
+    "name": "愛日と花嫁",
+    "nameEn": "愛日と花嫁",
+    "kind": "work"
+  },
+  {
+    "id": 493,
+    "name": "ときめきメモリアル",
+    "nameEn": "Tokimeki Memorial",
+    "kind": "work"
+  },
+  {
+    "id": 494,
+    "name": "ソニック・ザ・ヘッジホッグ",
+    "nameEn": "Sonic the Hedgehog",
+    "kind": "work"
+  },
+  {
+    "id": 495,
+    "name": "プリンセスコネクト！Re:Dive",
+    "nameEn": "Princess Connect! Re: Dive",
+    "kind": "work"
+  },
+  {
+    "id": 496,
+    "name": "HUNTER×HUNTER",
+    "nameEn": "HUNTER×HUNTER",
+    "kind": "work"
+  },
+  {
+    "id": 497,
+    "name": "葛葉ライドウ",
+    "nameEn": "Raidou",
+    "kind": "work"
+  },
+  {
+    "id": 498,
+    "name": "カナン様はあくまでチョロい",
+    "nameEn": "カナン様はあくまでチョロい",
+    "kind": "work"
+  },
+  {
+    "id": 499,
+    "name": "ポケモン",
+    "nameEn": "Pokémon",
+    "kind": "work"
+  },
+  {
+    "id": 500,
+    "name": "ドラえもん",
+    "nameEn": "Doraemon",
+    "kind": "work"
+  },
+  {
+    "id": 501,
+    "name": "ダンダダン",
+    "nameEn": "DAN DA DAN",
+    "kind": "work"
+  },
+  {
+    "id": 502,
+    "name": "はるまきごはん",
+    "nameEn": "Harumaki Gohan",
+    "kind": "work"
+  },
+  {
+    "id": 503,
+    "name": "ダイヤのA",
+    "nameEn": "Ace of the Diamond",
+    "kind": "work"
+  },
+  {
+    "id": 504,
+    "name": "ファイブスター物語",
+    "nameEn": "The Five Star Stories",
+    "kind": "work"
+  },
+  {
+    "id": 505,
+    "name": "石神戦記",
+    "nameEn": "石神戦記",
+    "kind": "work"
+  },
+  {
+    "id": 506,
+    "name": "緋弾のアリア",
+    "nameEn": "Aria the Scarlet Ammo",
+    "kind": "work"
+  },
+  {
+    "id": 507,
+    "name": "やさぐれ召喚者は動かない",
+    "nameEn": "やさぐれ召喚者は動かない",
+    "kind": "work"
+  },
+  {
+    "id": 508,
+    "name": "教生カンケイ",
+    "nameEn": "教生カンケイ",
+    "kind": "work"
+  },
+  {
+    "id": 509,
+    "name": "天蓋のヴォールト",
+    "nameEn": "天蓋のヴォールト",
+    "kind": "work"
+  },
+  {
+    "id": 510,
+    "name": "anemoi",
+    "nameEn": "anemoi",
+    "kind": "work"
+  },
+  {
+    "id": 511,
+    "name": "第四境界",
+    "nameEn": "第四境界",
+    "kind": "work"
+  },
+  {
+    "id": 512,
+    "name": "TRIGUN",
+    "nameEn": "TRIGUN",
+    "kind": "work"
+  },
+  {
+    "id": 513,
+    "name": "光が死んだ夏",
+    "nameEn": "The Summer Hikaru Died",
+    "kind": "work"
+  },
+  {
+    "id": 514,
+    "name": "体感予報",
+    "nameEn": "体感予報",
+    "kind": "work"
+  },
+  {
+    "id": 515,
+    "name": "文豪ストレイドッグス",
+    "nameEn": "Bungo Stray Dogs",
+    "kind": "work"
+  },
+  {
+    "id": 516,
+    "name": "因幡はねる",
+    "nameEn": "Haneru Inaba",
+    "kind": "work"
+  },
+  {
+    "id": 517,
+    "name": "ミズダコちゃんからは逃げられない！",
+    "nameEn": "ミズダコちゃんからは逃げられない！",
+    "kind": "work"
+  },
+  {
+    "id": 518,
+    "name": "魔女は満月に咲く",
+    "nameEn": "魔女は満月に咲く",
+    "kind": "work"
+  },
+  {
+    "id": 519,
+    "name": "霧尾ファンクラブ",
+    "nameEn": "Kirio Fan Club",
+    "kind": "work"
+  },
+  {
+    "id": 520,
+    "name": "ストラテジックラバーズ",
+    "nameEn": "ストラテジックラバーズ",
+    "kind": "work"
+  },
+  {
+    "id": 521,
+    "name": "ENDER LILIES／ENDER MAGNOLIA",
+    "nameEn": "ENDER LILIES / ENDER MAGNOLIA",
+    "kind": "work",
+    "amazonKeyword": "ENDER LILIES"
+  },
+  {
+    "id": 522,
+    "name": "花織さんは転生しても喧嘩がしたい",
+    "nameEn": "花織さんは転生しても喧嘩がしたい",
+    "kind": "work"
+  },
+  {
+    "id": 523,
+    "name": "令和のダラさん",
+    "nameEn": "令和のダラさん",
+    "kind": "work"
+  },
+  {
+    "id": 524,
+    "name": "あかね噺",
+    "nameEn": "Akane-banashi",
+    "kind": "work"
+  },
+  {
+    "id": 525,
+    "name": "しろたん",
+    "nameEn": "Sirotan",
+    "kind": "work"
+  },
+  {
+    "id": 526,
+    "name": "ブラウンダスト",
+    "nameEn": "Brown Dust",
+    "kind": "work"
+  },
+  {
+    "id": 527,
+    "name": "バニースーツ プランニング",
+    "nameEn": "Bunny Suit Planning",
+    "kind": "work"
+  },
+  {
+    "id": 528,
+    "name": "万能女中コニー・ヴィレ",
+    "nameEn": "万能女中コニー・ヴィレ",
+    "kind": "work"
+  },
+  {
+    "id": 529,
+    "name": "崖っぷち令嬢は騎士様の求愛に気づかない",
+    "nameEn": "崖っぷち令嬢は騎士様の求愛に気づかない",
+    "kind": "work"
+  },
+  {
+    "id": 530,
+    "name": "Kの支配者",
+    "nameEn": "Kの支配者",
+    "kind": "work"
+  },
+  {
+    "id": 531,
+    "name": "ファントムルース",
+    "nameEn": "ファントムルース",
+    "kind": "work"
+  },
+  {
+    "id": 532,
+    "name": "続ひとりぶらりごはん",
+    "nameEn": "続ひとりぶらりごはん",
+    "kind": "work"
+  },
+  {
+    "id": 533,
+    "name": "クラスで2番目に可愛い女の子と友だちになった",
+    "nameEn": "I Made Friends with the Second Prettiest Girl in My Class",
+    "kind": "work"
+  },
+  {
+    "id": 534,
+    "name": "すみっコぐらし",
+    "nameEn": "Sumikko Gurashi",
     "kind": "work"
   }
 ]
