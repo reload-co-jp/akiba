@@ -29,7 +29,15 @@ const copy = {
   },
 }
 
+declare global {
+  interface Window {
+    /** Google Analytics。本番のみ読み込まれ、広告ブロッカー等で未定義になりうる */
+    gtag?: (...args: unknown[]) => void
+  }
+}
+
 type Props = {
+  slug: string
   url: string
   title: string
   lang?: keyof typeof copy
@@ -38,6 +46,7 @@ type Props = {
 }
 
 export const ShareButtons = ({
+  slug,
   url,
   title,
   lang = "ja",
@@ -52,14 +61,25 @@ export const ShareButtons = ({
     return () => clearTimeout(timer)
   }, [copied])
 
+  // GA4 の推奨イベント share
+  const trackShare = (method: string) => {
+    window.gtag?.("event", "share", {
+      method,
+      content_type: "article",
+      item_id: slug,
+    })
+  }
+
   const copyLink = async () => {
     try {
       await navigator.clipboard.writeText(url)
-      setCopied(true)
     } catch {
       // クリップボードが使えない環境では手動コピー用にURLを表示する
       window.prompt(t.copyLink, url)
+      return
     }
+    setCopied(true)
+    trackShare("copy_link")
   }
 
   const encodedUrl = encodeURIComponent(url)
@@ -114,6 +134,7 @@ export const ShareButtons = ({
           rel="noopener noreferrer"
           aria-label={link.label}
           title={link.label}
+          onClick={() => trackShare(link.id)}
         >
           {link.icon}
         </a>

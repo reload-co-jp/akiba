@@ -496,7 +496,7 @@ const Page = async ({ params }: Props) => {
                 : {}),
             }}
           />
-          <ShareButtons url={articleUrl} title={article.title} />
+          <ShareButtons slug={slug} url={articleUrl} title={article.title} />
         </div>
 
         <figure className="article-hero-image">
@@ -659,7 +659,12 @@ const Page = async ({ params }: Props) => {
         )}
 
         <div style={{ margin: "1.5rem 0" }}>
-          <ShareButtons url={articleUrl} title={article.title} showLabel />
+          <ShareButtons
+            slug={slug}
+            url={articleUrl}
+            title={article.title}
+            showLabel
+          />
         </div>
 
         {venuePoint && article.event && (

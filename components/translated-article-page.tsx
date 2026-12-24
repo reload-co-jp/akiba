@@ -420,6 +420,7 @@ export const createTranslatedArticlePage = (lang: TranslatedLang) => {
 
           <div style={{ margin: "0 0 1.25rem" }}>
             <ShareButtons
+              slug={slug}
               url={articleUrl}
               title={localized.title}
               lang={lang}
@@ -524,6 +525,7 @@ export const createTranslatedArticlePage = (lang: TranslatedLang) => {
 
           <div style={{ margin: "1.5rem 0" }}>
             <ShareButtons
+              slug={slug}
               url={articleUrl}
               title={localized.title}
               lang={lang}
