@@ -9,6 +9,7 @@ import { AmazonWorkLinks } from "components/amazon-work-links"
 import { marked } from "marked"
 import { ArticleImagePreview } from "components/article-image-preview"
 import { ArticleVenueMap } from "components/article-venue-map"
+import { ShareButtons } from "components/share-buttons"
 import {
   formatDate,
   formatDateTime,
@@ -411,11 +412,20 @@ export const createTranslatedArticlePage = (lang: TranslatedLang) => {
               fontSize: ".75rem",
               color: "#8a6f63",
               display: "block",
-              marginBottom: "1.5rem",
+              marginBottom: ".75rem",
             }}
           >
             {formatDateTime(article)}
           </time>
+
+          <div style={{ margin: "0 0 1.25rem" }}>
+            <ShareButtons
+              slug={slug}
+              url={articleUrl}
+              title={localized.title}
+              lang={lang}
+            />
+          </div>
 
           <figure className="article-hero-image">
             {isPlaceholderImage ? (
@@ -512,6 +522,16 @@ export const createTranslatedArticlePage = (lang: TranslatedLang) => {
             className="article-content"
             dangerouslySetInnerHTML={{ __html: contentHtml }}
           />
+
+          <div style={{ margin: "1.5rem 0" }}>
+            <ShareButtons
+              slug={slug}
+              url={articleUrl}
+              title={localized.title}
+              lang={lang}
+              showLabel
+            />
+          </div>
 
           {venuePoint && article.event && (
             <div style={{ marginBottom: "1.5rem" }}>
