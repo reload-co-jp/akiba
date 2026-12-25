@@ -26710,5 +26710,70 @@
       "sourceLabel": "SEEKBASE 公式サイト",
       "sourceUrl": "https://www.jrtk.jp/seekbase/shop/"
     }
+  },
+  {
+    "id": 985,
+    "name": "LAVINO 秋葉原",
+    "slug": "lavino-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "目の前で切り分けるシュラスコと肉寿司の食べ放題を看板にする肉バル。和牛や赤身肉のステーキ、ローストビーフのチーズフォンデュなども出す。総席数68席で、2名から使える個室がある。住所は上野だが、秋葉原駅と御徒町駅の中間にある。",
+    "address": "東京都台東区上野5-1-2 第一協立ビル",
+    "access": "秋葉原駅 A3出口 徒歩5分 / 東京メトロ銀座線 末広町駅 2番出口 徒歩5分 / JR御徒町駅 南口 徒歩7分",
+    "hours": "11:00〜翌0:00（L.O.23:30）",
+    "closed": "無休",
+    "website": "https://www.hotpepper.jp/strJ003762773/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-25",
+    "cuisine": [
+      "izakaya"
+    ],
+    "tags": [
+      "肉料理",
+      "シュラスコ",
+      "肉寿司",
+      "食べ放題",
+      "個室"
+    ],
+    "aliases": [
+      "LAVINO",
+      "ラビーノ",
+      "LAVINO ラビーノ 秋葉原"
+    ],
+    "lat": 35.702861,
+    "lng": 139.775282
+  },
+  {
+    "id": 986,
+    "name": "ミートスパイス Amigo 秋葉原店",
+    "slug": "meat-spice-amigo-akihabara",
+    "category": "グルメ・カフェ",
+    "description": "第一協立ビル1階の肉ビストロ。牛・豚・鶏などの串肉をテーブルで切り分けるシュラスコの食べ放題を中心に、ランプ肉の炙り寿司やローストビーフを出す。総席数45席で、2名から使える個室がある。食べ飲み放題は3,600円から。",
+    "address": "東京都台東区上野5-1-2 第一協立ビル1F",
+    "access": "秋葉原駅 徒歩5分 / 御徒町駅 徒歩5分",
+    "hours": "11:00〜翌0:00（L.O.23:30）",
+    "closed": "無休",
+    "website": "https://www.hotpepper.jp/strJ004766621/",
+    "tier": "A",
+    "dataSource": "manual",
+    "lastVerified": "2026-12-25",
+    "cuisine": [
+      "izakaya"
+    ],
+    "tags": [
+      "肉料理",
+      "シュラスコ",
+      "食べ放題",
+      "飲み放題",
+      "個室"
+    ],
+    "aliases": [
+      "ミートスパイス Amigo",
+      "Amigoグリル",
+      "アミーゴグリル",
+      "アミーゴ"
+    ],
+    "lat": 35.702861,
+    "lng": 139.775277
   }
 ]
