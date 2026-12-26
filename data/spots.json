@@ -1485,8 +1485,8 @@
     "hours": "テナントにより異なる",
     "closed": "不定休",
     "website": "https://www.jrtk.jp/seekbase/",
-    "lat": 35.7011,
-    "lng": 139.7767,
+    "lat": 35.70071,
+    "lng": 139.774033,
     "image": {
       "src": "/images/spots/seekbase-akihabara.png",
       "alt": "秋葉原 SEEKBASEの公式ビジュアル",
@@ -11269,31 +11269,6 @@
     ]
   },
   {
-    "id": 447,
-    "name": "KI・CHI・RI",
-    "slug": "osm-node-9103752890",
-    "category": "グルメ・カフェ",
-    "description": "秋葉原エリアの飲食店",
-    "lat": 35.697869,
-    "lng": 139.7742,
-    "tier": "B",
-    "dataSource": "osm",
-    "osmId": "node/9103752890",
-    "address": "東京都千代田区神田佐久間町1-13",
-    "addressSource": "gsi-reverse",
-    "hours": "月木日17:00〜23:00 / 金17:00〜翌1:00 / 土16:00〜23:00 / 祝17:00〜23:00 / 祝前日17:00〜翌1:00",
-    "image": {
-      "src": "/images/spots/kichiri-kandasakumacho.jpg",
-      "alt": "KI・CHI・RIの店内",
-      "sourceLabel": "Retty 投稿写真",
-      "sourceUrl": "https://ximg.retty.me/crop/s388x388/q80/das/-/retty/img_ebisu/restaurant/100000040859/archive/3862723-69436c47c4ebc.jpg",
-      "copyrightRisk": true
-    },
-    "tags": [
-      "昭和通り"
-    ]
-  },
-  {
     "id": 448,
     "name": "REGALO 秋葉原駅前店",
     "slug": "osm-node-9103752892",
@@ -15883,7 +15858,7 @@
     "slug": "hotaru-akihabara",
     "category": "グルメ・カフェ",
     "description": "秋葉原駅徒歩1分の全席個室居酒屋。京出汁で炊くおでんを看板に、炉端焼き、天麩羅、鮮魚のお造りなどをそろえる。厚切り牛タンのおでんを含む飲み放題付きコースもある。総席数は約100席で、2名から使える個室を備え、昼13時から営業する。",
-    "address": "東京都千代田区神田佐久間町1-13 チョムチョム秋葉原8F",
+    "address": "東京都千代田区神田佐久間町1-24 GATO秋葉原ビル4F",
     "hours": "13:00〜24:00（L.O.料理23:00、ドリンク23:30）",
     "tags": [
       "個室",
@@ -15896,9 +15871,17 @@
       "izakaya"
     ],
     "tier": "A",
-    "lastVerified": "2026-12-02",
-    "lat": 35.6978,
-    "lng": 139.7744
+    "lastVerified": "2026-12-26",
+    "lat": 35.698386,
+    "lng": 139.77513,
+    "access": "JR秋葉原駅 徒歩1分",
+    "closed": "無休",
+    "website": "https://r.gnavi.co.jp/gb4e211/",
+    "aliases": [
+      "ほたる 秋葉原店",
+      "京出汁おでん 炉端 ほたる",
+      "京出汁おでん ROBATA ほたる"
+    ]
   },
   {
     "id": 639,
@@ -17265,19 +17248,27 @@
     "slug": "umi-baru-nikuzakaba-310-akihabara",
     "category": "グルメ・カフェ",
     "description": "秋葉原駅から徒歩約10秒。個室・半個室を多数備え、肉料理、魚料理、野菜料理など幅広いメニューを楽しめる肉バル・海鮮居酒屋。",
-    "address": "東京都千代田区神田佐久間町1-13 チョムチョム秋葉原8F",
+    "address": "東京都千代田区神田佐久間町1-19 山中ビル2F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-26",
     "cuisine": [
       "izakaya",
       "seafood",
       "bar"
     ],
-    "lat": 35.6978,
-    "lng": 139.7744,
+    "lat": 35.697934,
+    "lng": 139.775092,
     "tags": [
       "昭和通り"
+    ],
+    "access": "秋葉原駅 昭和通り口 徒歩1分",
+    "hours": "月〜金 15:00〜23:30 / 土 12:00〜23:30 / 日・祝 12:00〜22:00",
+    "closed": "無休",
+    "website": "https://r.gnavi.co.jp/gf34807/",
+    "aliases": [
+      "サンイチマル",
+      "310 サンイチマル 秋葉原本店"
     ]
   },
   {
@@ -18273,7 +18264,8 @@
     "aliases": [
       "KI・CHI・RI",
       "キチリ"
-    ]
+    ],
+    "osmId": "node/9103752890"
   },
   {
     "id": 719,
@@ -18333,18 +18325,26 @@
     "slug": "oideya-hormone-akihabara",
     "category": "グルメ・カフェ",
     "description": "ホルモン・焼肉を中心とした居酒屋。気軽な価格帯でジューシーな肉料理を楽しめる大衆的な店舗。",
-    "address": "東京都千代田区神田佐久間町1-24 GATO秋葉原ビル4F",
+    "address": "東京都千代田区外神田1-13-3 ヒューリック秋葉原中央通りビル7F",
     "tier": "A",
     "dataSource": "manual",
-    "lastVerified": "2026-09-02",
+    "lastVerified": "2026-12-26",
     "cuisine": [
       "yakiniku",
       "izakaya"
     ],
-    "lat": 35.6985,
-    "lng": 139.7752,
+    "lat": 35.699131,
+    "lng": 139.77163,
     "tags": [
-      "昭和通り"
+      "電気街"
+    ],
+    "access": "JR秋葉原駅 電気街口 徒歩2分",
+    "hours": "月〜金 17:00〜翌0:00 / 土・日・祝 12:00〜翌0:00",
+    "closed": "無休",
+    "website": "https://shop.monteroza.co.jp/detail/845135/",
+    "aliases": [
+      "おいで屋",
+      "おいで屋 秋葉原ホルモン"
     ]
   },
   {
