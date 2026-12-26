@@ -248,6 +248,10 @@
     },
     "sources": [
       {
+        "label": "PR TIMES プレスリリース（ゲーマーズ）",
+        "url": "https://prtimes.jp/main/html/rd/p/000009277.000016756.html"
+      },
+      {
         "label": "Holiday Travel 記事",
         "url": "https://www.haveagood-holiday.com/en/articles/comic-gardo-10th-anniversary-popup-store-gamers-2026"
       }
@@ -46217,6 +46221,106 @@
     ],
     "event": {
       "venue": "ボークス秋葉原ホビー天国2",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-31",
+      "price": "入場無料（グッズは有料）",
+      "reservation": false,
+      "category": "popup"
+    },
+    "authorId": 1
+  },
+  {
+    "id": 1298,
+    "title": "「ルーンファクトリー」20周年記念ポップアップストアがAKIHABARAゲーマーズ本店で2027年1月9日から開催",
+    "slug": "rune-factory-20th-popup-gamers-akihabara-2027",
+    "summary": "ゲーム「ルーンファクトリー」シリーズの20周年を記念したポップアップストアが、2027年1月9日（土）から1月24日（日）までAKIHABARAゲーマーズ本店5Fで開催。新作グッズや受注商品を販売し、関連商品2,200円ごとに特典ブロマイドを配布する。",
+    "content": "## 概要\n\nゲーム「ルーンファクトリー」シリーズの20周年を記念したポップアップストアが、2027年1月9日（土）から1月24日（日）までAKIHABARAゲーマーズ本店5Fで開催される。その後2月6日（土）から2月21日（日）まではゲーマーズ名古屋店・仙台店に場所を移す。ゲーマーズオンラインショップでも同時に通信販売を行う。\n\n## 内容\n\nシリーズ関連の新作グッズを販売する。\n\n- **販売商品**: ぬいぐるみ（レオン、ディラス）各5,500円、トレーディング缶バッジ（男性キャラ10種・女性キャラ12種）各660円、缶バッジ5個セット3,520円、アクリルスタンド各1,980円、厚くて大きめアクリルスタンド各4,950円、ロゴアクリルブロック各2,200円、パッケージアクリルパネル各2,420円、布ポスター各3,300円、卓上カレンダー2027 3,300円、マルチデスクマット3,850円など\n- **店舗限定**: チョコタルト1,296円（オンラインショップでの取り扱いなし）\n- **受注商品**: キャラファイングラフ15,400円、特大アクリルボード各8,800円。受注期間は2027年1月9日〜2月21日、2027年4月中に発売・受け渡し予定\n- **購入特典**: 会場で関連商品を2,200円購入するごとに特典ブロマイド（全7種）をランダムで1枚。なくなり次第終了\n\n※価格はすべて税込\n\n## 開催情報\n\n- **会場**: AKIHABARAゲーマーズ本店 5F\n- **期間**: 2027年1月9日（土）〜1月24日（日）\n- **営業時間**: 平日11:00〜21:00／土日祝10:00〜21:00\n- **料金**: 入場無料（グッズは有料）\n- **予約**: 不要\n\n## こんな人におすすめ\n\n- 「ルーンファクトリー」シリーズのファン\n- 20周年記念のグッズを秋葉原で手に入れたい方",
+    "publishedAt": "2026-12-26",
+    "tagIds": [
+      72,
+      129,
+      74,
+      207,
+      537
+    ],
+    "en": {
+      "title": "Rune Factory 20th anniversary pop-up store at AKIHABARA Gamers Main Store from January 9, 2027",
+      "summary": "A pop-up store celebrating the 20th anniversary of the Rune Factory game series will run from January 9 (Sat) to January 24 (Sun), 2027 on the 5F of AKIHABARA Gamers Main Store. New goods and made-to-order items are sold, and a bonus bromide is given for every ¥2,200 spent on related products.",
+      "content": "## Overview\n\nA pop-up store celebrating the 20th anniversary of the Rune Factory game series will run from January 9 (Sat) to January 24 (Sun), 2027 on the 5F of AKIHABARA Gamers Main Store. It then moves to Gamers Nagoya and Sendai from February 6 (Sat) to February 21 (Sun). The Gamers Online Shop sells the goods at the same time.\n\n## Highlights\n\nNew goods related to the series are on sale.\n\n- **Goods**: Plush toys ¥5,500 each, trading can badges (10 male and 12 female characters) ¥660 each, a set of 5 can badges ¥3,520, acrylic stands ¥1,980 each, thick large acrylic stands ¥4,950 each, logo acrylic blocks ¥2,200 each, package acrylic panels ¥2,420 each, fabric posters ¥3,300 each, a 2027 desk calendar ¥3,300, a multi desk mat ¥3,850 and more\n- **Store-only**: Chocolate tart ¥1,296 (not sold online)\n- **Made-to-order**: Chara-fine-graph ¥15,400, extra-large acrylic boards ¥8,800 each. Orders are taken January 9 - February 21, 2027, with release and delivery planned in April 2027\n- **Purchase bonus**: One random bonus bromide (7 designs) for every ¥2,200 spent on related products at the venue, while supplies last\n\n*All prices include tax\n\n## Event Details\n\n- **Venue**: AKIHABARA Gamers Main Store 5F\n- **Dates**: January 9 (Sat) - January 24 (Sun), 2027\n- **Hours**: Weekdays 11:00-21:00 / Weekends and holidays 10:00-21:00\n- **Price**: Free entry (goods sold separately)\n- **Reservation**: Not required\n\n## Recommended For\n\n- Fans of the Rune Factory series\n- Anyone wanting 20th anniversary goods in Akihabara"
+    },
+    "zh": {
+      "title": "「符文工房」20周年纪念快闪店2027年1月9日起在AKIHABARA Gamers本店举办",
+      "summary": "为纪念游戏「符文工房」系列20周年，快闪店将于2027年1月9日（周六）至1月24日（周日）在AKIHABARA Gamers本店5楼举办。销售新周边及接单商品，每购买相关商品2,200日元赠送特典照片卡。",
+      "content": "## 概要\n\n为纪念游戏「符文工房」系列20周年，快闪店将于2027年1月9日（周六）至1月24日（周日）在AKIHABARA Gamers本店5楼举办。之后于2月6日（周六）至2月21日（周日）移至Gamers名古屋店・仙台店。Gamers网店同步销售。\n\n## 内容\n\n销售系列相关的新周边。\n\n- **销售商品**: 毛绒玩偶各5,500日元、交换徽章（男性角色10种・女性角色12种）各660日元、徽章5个套装3,520日元、亚克力立牌各1,980日元、加厚大号亚克力立牌各4,950日元、标志亚克力块各2,200日元、包装亚克力板各2,420日元、布海报各3,300日元、2027台历3,300日元、多用途桌垫3,850日元等\n- **店铺限定**: 巧克力挞1,296日元（网店不售）\n- **接单商品**: Chara-fine-graph 15,400日元、特大亚克力板各8,800日元。接单期间为2027年1月9日～2月21日，预计2027年4月发售及交付\n- **购买特典**: 在会场每购买相关商品2,200日元，随机赠送特典照片卡（全7种）1张，送完即止\n\n※价格均含税\n\n## 活动信息\n\n- **会场**: AKIHABARA Gamers本店 5楼\n- **日期**: 2027年1月9日（周六）～1月24日（周日）\n- **营业时间**: 工作日11:00～21:00／周末及节假日10:00～21:00\n- **费用**: 免费入场（周边另售）\n- **预约**: 无需预约\n\n## 推荐给\n\n- 「符文工房」系列的粉丝\n- 想在秋叶原购买20周年纪念周边的人"
+    },
+    "image": {
+      "src": "/images/articles/rune-factory-20th-popup-gamers-akihabara-2027.jpg",
+      "alt": "ルーンファクトリー20周年記念ポップアップストアの告知ビジュアル",
+      "sourceLabel": "PR TIMES プレスリリース",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000009312.000016756.html",
+      "width": 2297,
+      "height": 1228
+    },
+    "sources": [
+      {
+        "label": "PR TIMES プレスリリース（ゲーマーズ）",
+        "url": "https://prtimes.jp/main/html/rd/p/000009312.000016756.html"
+      },
+      {
+        "label": "ゲーマーズ 特集ページ",
+        "url": "https://www.gamers.co.jp/contents/event_fair/detail.php?id=8121"
+      }
+    ],
+    "event": {
+      "venue": "AKIHABARAゲーマーズ本店 5F",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-24",
+      "price": "入場無料（グッズは有料）",
+      "reservation": false,
+      "category": "popup"
+    },
+    "authorId": 1
+  },
+  {
+    "id": 1299,
+    "title": "「蓮ノ空」金沢ゲーマーズ出張所がAKIHABARAゲーマーズ本店で2027年1月16日から開催",
+    "slug": "hasunosora-kanazawa-gamers-branch-akihabara-2027",
+    "summary": "石川県×「ラブライブ！蓮ノ空女学院スクールアイドルクラブ」第五弾コラボの金沢ゲーマーズ出張所が、2027年1月16日（土）から1月31日（日）までAKIHABARAゲーマーズ本店5Fスクールアイドルスペースで開催。関連グッズ1,500円ごとに旅券風カードを配布する。",
+    "content": "## 概要\n\n石川県と「ラブライブ！蓮ノ空女学院スクールアイドルクラブ」の第五弾コラボ「おいでよ！石川大観光Ⅱ」が、「～いこうよ！石川～ オフィシャルタイアップショップ金沢ゲーマーズ出張所」として、2027年1月16日（土）から1月31日（日）までAKIHABARAゲーマーズ本店5Fのスクールアイドルスペースで開催される。2月6日（土）から2月14日（日）まではゲーマーズ名古屋店・仙台店でも開かれる。\n\n## 内容\n\n- **購入特典**: 期間中、蓮ノ空関連グッズを1,500円購入するごとに旅券風カード（全8種）を1枚配布\n- **スタンプ連動**: 旅券風カードは、1月16日から金沢ゲーマーズに設置予定の看板娘・百生吟子のスタンプと連動したスタンプカードになる\n\n## 開催情報\n\n- **会場**: AKIHABARAゲーマーズ本店 5F スクールアイドルスペース\n- **期間**: 2027年1月16日（土）〜1月31日（日）\n- **料金**: 入場無料（グッズは有料）\n- **予約**: 不要\n\n## こんな人におすすめ\n\n- 「ラブライブ！蓮ノ空女学院スクールアイドルクラブ」のファン\n- 石川県とのコラボグッズを秋葉原で手に入れたい方",
+    "publishedAt": "2026-12-26",
+    "tagIds": [
+      72,
+      129,
+      141,
+      219,
+      207
+    ],
+    "en": {
+      "title": "Hasunosora \"Kanazawa Gamers Branch\" at AKIHABARA Gamers Main Store from January 16, 2027",
+      "summary": "The Kanazawa Gamers branch shop for the fifth Ishikawa Prefecture × Love Live! Hasunosora Girls' High School Idol Club collaboration will run from January 16 (Sat) to January 31 (Sun), 2027 in the School Idol Space on the 5F of AKIHABARA Gamers Main Store. A passport-style card is given for every ¥1,500 spent on related goods.",
+      "content": "## Overview\n\nThe fifth collaboration between Ishikawa Prefecture and Love Live! Hasunosora Girls' High School Idol Club, \"Oide yo! Ishikawa Daikanko II,\" comes to Akihabara as the official tie-up shop \"Kanazawa Gamers Branch.\" It runs from January 16 (Sat) to January 31 (Sun), 2027 in the School Idol Space on the 5F of AKIHABARA Gamers Main Store, then at Gamers Nagoya and Sendai from February 6 (Sat) to February 14 (Sun).\n\n## Highlights\n\n- **Purchase bonus**: One passport-style card (8 designs) for every ¥1,500 spent on Hasunosora goods during the period\n- **Stamp tie-in**: The passport-style card doubles as a stamp card linked to a stamp of signboard girl Ginko Momose, to be placed at Kanazawa Gamers from January 16\n\n## Event Details\n\n- **Venue**: AKIHABARA Gamers Main Store 5F, School Idol Space\n- **Dates**: January 16 (Sat) - January 31 (Sun), 2027\n- **Price**: Free entry (goods sold separately)\n- **Reservation**: Not required\n\n## Recommended For\n\n- Fans of Love Live! Hasunosora Girls' High School Idol Club\n- Anyone wanting the Ishikawa collaboration goods in Akihabara"
+    },
+    "zh": {
+      "title": "「莲之空」金泽Gamers出张所2027年1月16日起在AKIHABARA Gamers本店举办",
+      "summary": "石川县×「LoveLive!莲之空女学院学园偶像俱乐部」第五弹联动的金泽Gamers出张所，将于2027年1月16日（周六）至1月31日（周日）在AKIHABARA Gamers本店5楼学园偶像空间举办。每购买相关周边1,500日元赠送护照风卡片。",
+      "content": "## 概要\n\n石川县与「LoveLive!莲之空女学院学园偶像俱乐部」的第五弹联动「来吧！石川大观光Ⅱ」，将以「金泽Gamers出张所」的形式，于2027年1月16日（周六）至1月31日（周日）在AKIHABARA Gamers本店5楼学园偶像空间举办。2月6日（周六）至2月14日（周日）还将在Gamers名古屋店・仙台店举办。\n\n## 内容\n\n- **购买特典**: 期间内每购买莲之空相关周边1,500日元，赠送护照风卡片（全8种）1张\n- **印章联动**: 护照风卡片可作为印章卡，与1月16日起预计设置在金泽Gamers的看板娘百生吟子印章联动\n\n## 活动信息\n\n- **会场**: AKIHABARA Gamers本店 5楼 学园偶像空间\n- **日期**: 2027年1月16日（周六）～1月31日（周日）\n- **费用**: 免费入场（周边另售）\n- **预约**: 无需预约\n\n## 推荐给\n\n- 「LoveLive!莲之空女学院学园偶像俱乐部」的粉丝\n- 想在秋叶原购买石川联动周边的人"
+    },
+    "image": {
+      "src": "/images/articles/hasunosora-kanazawa-gamers-branch-akihabara-2027.gif",
+      "alt": "蓮ノ空女学院スクールアイドルクラブ 金沢ゲーマーズ出張所の告知ビジュアル",
+      "sourceLabel": "ラブライブ！シリーズ公式サイト",
+      "sourceUrl": "https://www.lovelive-anime.jp/news/01_6988.html",
+      "width": 810,
+      "height": 425
+    },
+    "sources": [
+      {
+        "label": "ラブライブ！シリーズ公式サイト",
+        "url": "https://www.lovelive-anime.jp/news/01_6988.html"
+      }
+    ],
+    "event": {
+      "venue": "AKIHABARAゲーマーズ本店 5F スクールアイドルスペース",
       "startDate": "2027-01-16",
       "endDate": "2027-01-31",
       "price": "入場無料（グッズは有料）",

@@ -1960,3 +1960,6 @@
 {"url": "https://www.shosen.co.jp/event/48144/", "reason": "low_value", "note": "書泉 WEBサイン会（通販、来店イベントではない）", "checked": "2026-12-24"}
 {"url": "https://www.shosen.co.jp/event/47947/", "reason": "low_value", "note": "書泉WEBサイン会（通販扱い、来店型でない）", "checked": "2026-12-25"}
 {"url": "https://www.jrtk.jp/2k540/info/detail_00561/", "reason": "low_value", "note": "2k540 Partina 移転のため2027-01-31閉店。移転先未記載・スポット/記事なし", "checked": "2026-12-26"}
+{"url": "https://prtimes.jp/main/html/rd/p/000009276.000016756.html", "reason": "not_akihabara_specific", "note": "シノビガミ ゲーマーズ限定フェア 全国店舗・通販、秋葉原個別情報なし", "checked": "2026-12-26"}
+{"url": "https://prtimes.jp/main/html/rd/p/000009221.000016756.html", "reason": "low_value", "note": "桜降る代に決闘を POP UP 本店7F 12/12-12/27、残り1日で見送り", "checked": "2026-12-26"}
+{"url": "https://prtimes.jp/main/html/rd/p/000001291.000012048.html", "reason": "not_akihabara_specific", "note": "アズールレーン びそくぜんしんっ eeo Store 池袋本店・通販、秋葉原開催なし", "checked": "2026-12-26"}
