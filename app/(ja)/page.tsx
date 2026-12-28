@@ -19,6 +19,7 @@ import AdsenseInArticleAd from "components/adsense-in-article-ad"
 import AdsenseDisplayAd from "components/adsense-display-ad"
 import { getPagedScenes } from "lib/gourmet"
 import { getCuisineLabel, getPagedCuisines } from "lib/spots"
+import { getPagedGuides } from "lib/spot-guides"
 import {
   getCalendarWindow,
   isInCalendarWindow,
@@ -225,6 +226,31 @@ const Page = () => {
                   className="home-keyword-list__item"
                 >
                   {tag.name}
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          <section
+            className="home-widget"
+            aria-labelledby="home-widget-guides"
+          >
+            <div className="home-widget__header">
+              <h2 id="home-widget-guides" className="home-widget__title">
+                秋葉原ショップ・スポット
+              </h2>
+              <Link href="/spots/" className="home-widget__more">
+                もっと見る
+              </Link>
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+              {getPagedGuides().map((guide) => (
+                <Link
+                  key={guide.slug}
+                  href={`/spots/guide/${guide.slug}/`}
+                  className="home-keyword-list__item"
+                >
+                  {guide.label}
                 </Link>
               ))}
             </div>

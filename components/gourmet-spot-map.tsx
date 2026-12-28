@@ -25,6 +25,9 @@ const GsiTileLayer = dynamic(
 
 type Props = {
   spots: Spot[]
+  kicker?: string
+  title?: string
+  mapLabel?: string
 }
 
 const PIN_SIZE = 16
@@ -35,7 +38,12 @@ const PIN_SIZE_ACTIVE = 20
  * that's unreadable — so this only plots the tier-A spots that have their
  * own detail page, and links to it from the selected-spot panel.
  */
-export const GourmetSpotMap = ({ spots }: Props) => {
+export const GourmetSpotMap = ({
+  spots,
+  kicker = "Gourmet map",
+  title = "お店の場所",
+  mapLabel = "秋葉原グルメスポットの地図",
+}: Props) => {
   const pinned = useMemo(
     () =>
       spots.filter((s) => hasDetailPage(s) && s.lat != null && s.lng != null),
@@ -91,9 +99,9 @@ export const GourmetSpotMap = ({ spots }: Props) => {
             textTransform: "uppercase",
           }}
         >
-          Gourmet map
+          {kicker}
         </p>
-        <h2 id="gourmet-map-title">お店の場所</h2>
+        <h2 id="gourmet-map-title">{title}</h2>
       </div>
       <div className="gourmet-map__frame">
         <MapContainer
@@ -102,7 +110,7 @@ export const GourmetSpotMap = ({ spots }: Props) => {
             [mapBounds.north, mapBounds.east],
           ]}
           scrollWheelZoom={false}
-          aria-label="秋葉原グルメスポットの地図"
+          aria-label={mapLabel}
         >
           <GsiTileLayer />
           {icons &&

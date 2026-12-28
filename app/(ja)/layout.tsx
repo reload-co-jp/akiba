@@ -293,6 +293,15 @@ const JaLayout = ({ children }: { children: React.ReactNode }) => {
               <Link href="/spots/" className="site-sidebar__link">
                 観光スポット
               </Link>
+              <Link
+                href="/spots/guide/trading-card/"
+                className="site-sidebar__link"
+              >
+                トレカショップ
+              </Link>
+              <Link href="/spots/guide/figure/" className="site-sidebar__link">
+                フィギュアショップ
+              </Link>
               <Link href="/articles/month/" className="site-sidebar__link">
                 月別アーカイブ
               </Link>

@@ -3,6 +3,7 @@ import {
   distanceFromStation,
   getCuisineLabel,
   hasDetailPage,
+  placeholderSpotImage,
   spotAreas,
   type Spot,
 } from "lib/spots"
@@ -24,6 +25,7 @@ const PLACEHOLDER_IMAGE = {
   width: 1365,
   height: 768,
 }
+const isGourmet = (spot: Spot) => spot.category === "グルメ・カフェ"
 const HIDDEN_TAGS = new Set<string>([...spotAreas, "グルメ"])
 const MAX_TAGS = 4
 
@@ -42,14 +44,23 @@ export const GourmetSpotList = ({ spots }: { spots: Spot[] }) => (
           : undefined
       const meta = [
         ["住所", spot.address],
-        ["営業時間", spot.hours],
+        [
+          spot.category === "ホテル・宿泊"
+            ? "チェックイン・アウト"
+            : "営業時間",
+          spot.hours,
+        ],
         ["定休日", spot.closed],
       ].filter(([, value]) => value) as [string, string][]
       const tags = (spot.tags ?? [])
         .filter((t) => !HIDDEN_TAGS.has(t) && !cuisines.includes(t))
         .slice(0, MAX_TAGS)
       const href = hasDetailPage(spot) ? `/spots/${spot.slug}/` : undefined
-      const image = spot.image ?? PLACEHOLDER_IMAGE
+      const image = 
+        spot.image ??
+        (isGourmet(spot)
+          ? PLACEHOLDER_IMAGE
+          : { ...placeholderSpotImage, alt: "" })
 
       return (
         <li key={spot.id} className="gourmet-feature__item">
@@ -100,7 +111,7 @@ export const GourmetSpotList = ({ spots }: { spots: Spot[] }) => (
             )}
             {href && (
               <Link href={href} className="gourmet-feature__more">
-                店舗の詳細を見る →
+                {isGourmet(spot) ? "店舗の" : ""}詳細を見る →
               </Link>
             )}
           </div>

@@ -69,6 +69,8 @@ The value is normalized without a trailing slash in `lib/site.ts`.
 - `/articles/month/[month]/` month archive
 - `/spots/` sightseeing spot list
 - `/spots/[slug]/` sightseeing spot detail
+- `/spots/guide/[guide]/` search-intent spot guides (trading cards, figures, live houses, …), defined in `lib/spot-guides.ts`
+- `/spots/gourmet/scene/[scene]/` search-intent gourmet guides, defined in `lib/gourmet.ts`
 - `/search/` article search
 - `/about/`, `/terms/`, `/privacy/`
 - `/rss.xml`, `/atom.xml`
