@@ -29,6 +29,7 @@ import {
   parseHourRanges,
   schemaOpeningHours,
 } from "lib/gourmet"
+import { getGuidesForSpot } from "lib/spot-guides"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import { ArticleVenueMap } from "components/article-venue-map"
 import { EditorCommentBlock } from "components/editor-comment"
@@ -166,6 +167,7 @@ const Page = async ({ params }: Props) => {
   const isEatery = spot.category === "グルメ・カフェ"
   const isHotel = spot.category === "ホテル・宿泊"
   const scenes = isEatery ? getScenesForSpot(spot) : []
+  const guides = getGuidesForSpot(spot)
   const overview = isEatery ? buildEateryOverview(spot) : undefined
 
   const jsonLd = {
@@ -536,6 +538,23 @@ const Page = async ({ params }: Props) => {
               </p>
             )}
           </section>
+        )}
+
+        {guides.length > 0 && (
+          <p style={{ fontSize: ".875rem", margin: "1rem 0 0" }}>
+            このスポットが載っている特集：
+            {guides.map((guide, i) => (
+              <span key={guide.slug}>
+                {i > 0 && "／"}
+                <Link
+                  href={`/spots/guide/${guide.slug}/`}
+                  style={{ color: "#b94a3a" }}
+                >
+                  {guide.title}
+                </Link>
+              </span>
+            ))}
+          </p>
         )}
 
         {spot.editorComment && (

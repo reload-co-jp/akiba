@@ -6,6 +6,7 @@ import {
   getArticleTagNames,
 } from "lib/articles"
 import { absoluteUrl, siteDescription, siteName } from "lib/site"
+import { getPagedGuides } from "lib/spot-guides"
 
 const escapeMarkdown = (value: string) =>
   value.replace(/\[/g, "\\[").replace(/\]/g, "\\]").replace(/\n+/g, " ").trim()
@@ -74,6 +75,10 @@ export const buildLlmsTxt = (articles = getAllArticles()) => {
     `- Pop-up stores: ${absoluteUrl("/events/popup/")}`,
     `- Collaborations & collab cafes in Akihabara: ${absoluteUrl("/events/collab-cafe/")}`,
     `- Sightseeing spots: ${absoluteUrl("/spots/")}`,
+    ...getPagedGuides().map(
+      (guide) =>
+        `- ${guide.title}: ${absoluteUrl(`/spots/guide/${guide.slug}/`)}`,
+    ),
     `- RSS: ${absoluteUrl("/rss.xml")}`,
     `- Atom: ${absoluteUrl("/atom.xml")}`,
     `- Full LLM index: ${absoluteUrl("/llms-full.txt")}`,

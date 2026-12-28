@@ -19,6 +19,7 @@ import {
   getPagedGourmetAreas,
 } from "lib/spots"
 import { getPagedScenes } from "lib/gourmet"
+import { getPagedGuides } from "lib/spot-guides"
 import { absoluteUrl } from "lib/site"
 import { getVenueLandingSpots, getWorkLandingTags } from "lib/event-landings"
 
@@ -126,6 +127,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latestDate,
       changeFrequency: "weekly" as const,
       priority: 0.8,
+    })),
+    ...getPagedGuides().map((guide) => ({
+      url: absoluteUrl(`/spots/guide/${guide.slug}/`),
+      changeFrequency: "weekly" as const,
+      priority: 0.75,
     })),
     ...getPagedScenes().map((scene) => ({
       url: absoluteUrl(`/spots/gourmet/scene/${scene.slug}/`),

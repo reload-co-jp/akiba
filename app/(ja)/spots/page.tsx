@@ -14,6 +14,7 @@ import type { Spot, SpotCategory } from "lib/spots"
 import { absoluteUrl } from "lib/site"
 import { jsonLdScript } from "lib/json-ld"
 import { getTagColorClass } from "lib/articles"
+import { SpotGuideNav } from "components/spot-guide-nav"
 
 const categoryGuide: {
   category: SpotCategory
@@ -313,6 +314,9 @@ const Page = () => {
           <p>
             秋葉原は、世界有数の電気街として発展し、いまではアニメ・マンガ・ゲームなどのポップカルチャーの聖地として国内外から観光客が訪れる街です。JR秋葉原駅の電気街口を出て中央通りを歩けば、大型アニメショップやゲームセンター、フィギュア専門店が立ち並びます。末広町・神田・御徒町方面まで足をのばすと、老舗の専門店や名物グルメにも出会えます。
           </p>
+          <h3 className="spots-intro__subtitle">目的から探す</h3>
+          <SpotGuideNav />
+          <h3 className="spots-intro__subtitle">エリアから探す</h3>
           <nav aria-label="エリア別一覧" className="spots-areas">
             {areas.map((area) => (
               <Link
