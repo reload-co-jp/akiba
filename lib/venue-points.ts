@@ -69,6 +69,7 @@ export const venuePoints: Record<string, VenuePoint> = {
   "つくばエクスプレス秋葉原駅": { lat: 35.6981, lng: 139.7727 },
   "秋葉原 SEEKBASE": { lat: 35.70071, lng: 139.774033 },
   "SHOSEN BASE LAB": { lat: 35.70071, lng: 139.774033 },
+  "POP ＠P CAFE -AKIHABARA-": { lat: 35.70071, lng: 139.774033 },
   "2k540 AKI-OKA ARTISAN": { lat: 35.7054, lng: 139.7737 },
   "2k540 AKI-OKA ARTISAN イベントスペースC": { lat: 35.7054, lng: 139.7737 },
   "2k540 AKI-OKA ARTISAN イベントスペースC・D": { lat: 35.7054, lng: 139.7737 },
