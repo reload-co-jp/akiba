@@ -35,6 +35,47 @@ export type SpotDataSource =
   /** Town-level address derived from coordinates — no block or building number. */
   | "gsi-reverse"
 
+export type SpotMenuItem = {
+  name: string
+  /** Yen. Omitted when the source lists the dish without a price. */
+  price?: number
+  /** true = "◯◯円〜" (varies by size or branch). */
+  priceFrom?: boolean
+  note?: string
+}
+
+export const formatMenuPrice = ({ price, priceFrom }: SpotMenuItem) =>
+  price == null
+    ? undefined
+    : `${price.toLocaleString("ja-JP")}円${priceFrom ? "〜" : ""}`
+
+/** 代表的なメニューの抜粋。価格は変わるため、出典と確認日を必ず持たせる。 */
+export type SpotMenu = {
+  items: SpotMenuItem[]
+  /** Omitted when the source doesn't say, or mixes both. */
+  tax?: "included" | "excluded"
+  sourceLabel: string
+  sourceUrl: string
+  /** Date the source itself says its menu was last updated. */
+  sourceUpdated?: string
+  /** ISO date we last checked the source. */
+  checkedAt: string
+}
+
+/** 予算・席・支払い方法など、来店前に知りたい情報。 */
+export type SpotFacilities = {
+  budget?: { lunch?: string; dinner?: string }
+  seats?: number
+  smoking?: "全席禁煙" | "分煙" | "全席喫煙可"
+  privateRoom?: boolean
+  payment?: string[]
+  kids?: boolean
+  wifi?: boolean
+  sourceLabel: string
+  sourceUrl: string
+  checkedAt: string
+}
+
 export type Spot = {
   id: number
   name: string
@@ -66,6 +107,8 @@ export type Spot = {
   /** Cuisine keys, roughly following the OSM `cuisine` tag (ramen, curry, …). */
   cuisine?: string[]
   priceRange?: string
+  menu?: SpotMenu
+  facilities?: SpotFacilities
   tier?: SpotTier
   /** OSM element id (e.g. "node/1234567"), used to re-match on refresh. */
   osmId?: string
@@ -176,7 +219,9 @@ export const getSpotHeadline = (spot: Spot) => {
       spot.cuisine?.map((c) => cuisineLabels[c]).find(Boolean) ?? "グルメ"
     return {
       heading: `${spot.name}｜秋葉原の${genre}・アクセス`,
-      title: `${spot.name}（秋葉原の${genre}）営業時間・アクセス`,
+      title: `${spot.name}（秋葉原の${genre}）${
+        spot.menu ? "メニュー・" : ""
+      }営業時間・アクセス`,
       description,
     }
   }
@@ -215,6 +260,22 @@ export const getSpotAccess = (spot: Spot): string | undefined => {
  */
 export const MIN_SPOTS_PER_CUISINE_PAGE = 5
 
+/**
+ * Genres people search by name even though few places serve them. They get a
+ * page from three entries up, and must have their own intro in
+ * lib/gourmet-guides.ts so the page isn't just a short list.
+ */
+const SMALL_CUISINE_PAGES = new Set([
+  "korean",
+  "unagi",
+  "udon",
+  "beef_bowl",
+  "chicken",
+  "fried_food",
+  "bubble_tea",
+])
+const MIN_SPOTS_PER_SMALL_CUISINE_PAGE = 3
+
 /** Gourmet spots of every tier — the source for the gourmet index pages. */
 export const getGourmetSpots = (): Spot[] =>
   (spotsData as Spot[]).filter((s) => s.category === "グルメ・カフェ")
@@ -231,7 +292,10 @@ export const getPagedCuisines = (): string[] =>
     .filter(
       (c) =>
         cuisineLabels[c] !== undefined &&
-        getSpotsByCuisine(c).length >= MIN_SPOTS_PER_CUISINE_PAGE,
+        getSpotsByCuisine(c).length >=
+          (SMALL_CUISINE_PAGES.has(c)
+            ? MIN_SPOTS_PER_SMALL_CUISINE_PAGE
+            : MIN_SPOTS_PER_CUISINE_PAGE),
     )
     .sort((a, b) => getSpotsByCuisine(b).length - getSpotsByCuisine(a).length)
 
@@ -392,6 +456,7 @@ const toSearchable = (spot: Spot): SearchableSpot => {
         spot.category,
         ...cuisines,
         ...(spot.tags ?? []),
+        ...(spot.menu?.items.map((item) => item.name) ?? []),
         spot.address ?? "",
         spot.description,
       ].join("\n"),

@@ -143,6 +143,28 @@ def main():
                 elif not lo <= val <= hi:
                     warnings.append(f"{label}: {coord} {val} is outside the Akihabara area")
 
+        menu = spot.get("menu")
+        if menu is not None:
+            if not menu.get("items"):
+                errors.append(f"{label}: menu.items must not be empty")
+            for item in menu.get("items", []):
+                if not item.get("name"):
+                    errors.append(f"{label}: menu item without a name")
+                price = item.get("price")
+                if price is not None and (type(price) is not int or price <= 0):
+                    errors.append(f"{label}: menu price must be a positive integer (yen): {item}")
+            if menu.get("tax") not in (None, "included", "excluded"):
+                errors.append(f"{label}: menu.tax must be 'included' or 'excluded'")
+        for key in ("menu", "facilities"):
+            block = spot.get(key)
+            if block is None:
+                continue
+            if not has_detail_page:
+                errors.append(f"{label}: '{key}' is only shown on detail pages (tier A)")
+            for field in ("sourceLabel", "sourceUrl", "checkedAt"):
+                if not block.get(field):
+                    errors.append(f"{label}: {key}.{field} is required")
+
         image = spot.get("image")
         if isinstance(image, dict):
             src = image.get("src")

@@ -15,58 +15,69 @@ import { absoluteUrl } from "lib/site"
 import { jsonLdScript } from "lib/json-ld"
 import { getTagColorClass } from "lib/articles"
 import { SpotGuideNav } from "components/spot-guide-nav"
+import { getPagedGuides, getSpotsByGuide } from "lib/spot-guides"
 
 const categoryGuide: {
   category: SpotCategory
   id: string
+  /** Slugs of the genre guides (lib/spot-guides.ts) that go deeper. */
+  guides: string[]
   heading: string
   lead: string
 }[] = [
   {
     category: "観光・名所",
     id: "sightseeing",
+    guides: ["shrine-history"],
     heading: "神社・名所・街歩き",
     lead: "電気街のすぐそばには、神田明神やニコライ堂、湯島聖堂といった歴史ある名所が点在します。日曜午後の中央通り歩行者天国とあわせて、ショップめぐりの合間に足をのばしてみてください。",
   },
   {
     category: "アニメ・マンガ・同人",
     id: "anime",
+    guides: ["anime-shop", "doujinshi", "bookstore"],
     heading: "アニメ・マンガ・同人ショップ",
     lead: "秋葉原観光の定番。大型アニメショップや同人誌専門店が中央通り周辺に集まり、新刊・限定グッズ探しやコラボ企画めぐりが楽しめます。",
   },
   {
     category: "ゲーム・フィギュア",
     id: "game",
+    guides: ["game-center", "retro-game", "trading-card"],
     heading: "ゲーム・フィギュア・ホビー",
     lead: "レトロゲームから最新タイトル、プライズフィギュアまで。ゲームセンターや中古ショップをはしごするのがアキバ流です。",
   },
   {
     category: "フィギュア・模型",
     id: "hobby",
+    guides: ["figure"],
     heading: "フィギュア・模型専門店",
     lead: "プラモデルやスケールフィギュアの専門店。限定品や海外では手に入りにくいアイテムを探す観光客にも人気です。",
   },
   {
     category: "電気街・PCパーツ",
     id: "electronics",
+    guides: ["pc-parts", "electronic-parts"],
     heading: "電気街・PCパーツ",
     lead: "「電気街」と呼ばれる秋葉原の原点。家電量販店から電子部品の老舗まで、ものづくり好きにはたまらないエリアです。",
   },
   {
     category: "イベント・ライブ",
     id: "event",
+    guides: ["live-house", "event-space"],
     heading: "イベント・ライブ会場",
     lead: "アイドルライブやトークショー、ポップアップが開催される会場。訪問前にイベントスケジュールをチェックしておくのがおすすめです。",
   },
   {
     category: "ショッピング",
     id: "shopping",
+    guides: ["shopping-mall", "used-shop"],
     heading: "ショッピング・商業施設",
     lead: "駅前の大型商業施設や高架下のショップなど、雨の日でも楽しめる買い物スポットをまとめました。",
   },
   {
     category: "ホテル・宿泊",
     id: "hotel",
+    guides: ["hotel"],
     heading: "ホテル・宿泊",
     lead: "駅直結のホテルから大浴場付きのホテル、高架下のホテルまで。イベント遠征や早朝からの物販待ちには、秋葉原駅周辺に泊まると移動が楽です。",
   },
@@ -350,6 +361,26 @@ const Page = () => {
                 <span className="spots-section__count">{s.total}件</span>
               </div>
               <p className="spots-section__lead">{s.lead}</p>
+              <nav
+                aria-label={`${s.heading}のジャンル別ガイド`}
+                className="spots-areas"
+                style={{ marginBottom: "1.25rem" }}
+              >
+                {getPagedGuides()
+                  .filter((guide) => s.guides.includes(guide.slug))
+                  .map((guide) => (
+                    <Link
+                      key={guide.slug}
+                      href={`/spots/guide/${guide.slug}/`}
+                      className="gourmet-cuisine-nav__link"
+                    >
+                      {guide.label}ガイド
+                      <span className="gourmet-cuisine-nav__count">
+                        {getSpotsByGuide(guide).length}
+                      </span>
+                    </Link>
+                  ))}
+              </nav>
               <ul className="spots-grid">
                 {s.shown.map((spot) => (
                   <SpotCard key={spot.id} spot={spot} />

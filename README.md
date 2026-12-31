@@ -70,6 +70,7 @@ The value is normalized without a trailing slash in `lib/site.ts`.
 - `/spots/` sightseeing spot list
 - `/spots/[slug]/` sightseeing spot detail
 - `/spots/guide/[guide]/` search-intent spot guides (trading cards, figures, live houses, …), defined in `lib/spot-guides.ts`
+- `/spots/gourmet/[cuisine]/` gourmet genre guides; intro copy, sub-genres and menu filters live in `lib/gourmet-guides.ts`, and `lib/spots.ts` decides which genres have enough spots for a page
 - `/spots/gourmet/scene/[scene]/` search-intent gourmet guides, defined in `lib/gourmet.ts`
 - `/search/` article search
 - `/about/`, `/terms/`, `/privacy/`
@@ -228,6 +229,40 @@ Spot shape is defined in `lib/spots.ts`.
   "aliases": ["別名"]
 }
 ```
+
+### Menu and facilities
+
+Optional on tier A eateries. Prices change, so both always carry their source and the date it was checked.
+
+```json
+"menu": {
+  "items": [
+    { "name": "担々刀削麺", "price": 950 },
+    { "name": "名物ビフテキ", "price": 319, "priceFrom": true, "note": "ランチ" }
+  ],
+  "tax": "included",
+  "sourceLabel": "店名 公式サイト",
+  "sourceUrl": "https://example.com/menu/",
+  "checkedAt": "2026-12-31"
+},
+"facilities": {
+  "budget": { "lunch": "501〜1000円", "dinner": "3001〜4000円" },
+  "seats": 42,
+  "smoking": "全席禁煙",
+  "privateRoom": false,
+  "payment": ["クレジットカード", "QRコード決済"],
+  "kids": true,
+  "wifi": true,
+  "sourceLabel": "ホットペッパーグルメ",
+  "sourceUrl": "https://example.com/",
+  "checkedAt": "2026-12-31"
+}
+```
+
+- `menu.items`: up to about 5 signature dishes. Use the tax-included price when the source gives both; omit `price` when the source has none.
+- `menu.tax`: `included` / `excluded`; omit when the source does not say.
+- `menu.sourceUpdated`: the menu's own update date, when the source shows one.
+- Omit any facility the source does not state.
 
 Related article lookup matches `article.event.venue` against spot `name` and `aliases`.
 
