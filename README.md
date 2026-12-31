@@ -70,6 +70,7 @@ The value is normalized without a trailing slash in `lib/site.ts`.
 - `/spots/` sightseeing spot list
 - `/spots/[slug]/` sightseeing spot detail
 - `/spots/guide/[guide]/` search-intent spot guides (trading cards, figures, live houses, …), defined in `lib/spot-guides.ts`
+- `/spots/gourmet/[cuisine]/` gourmet genre guides; intro copy, sub-genres and menu filters live in `lib/gourmet-guides.ts`, and `lib/spots.ts` decides which genres have enough spots for a page
 - `/spots/gourmet/scene/[scene]/` search-intent gourmet guides, defined in `lib/gourmet.ts`
 - `/search/` article search
 - `/about/`, `/terms/`, `/privacy/`

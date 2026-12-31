@@ -44,6 +44,11 @@ export type SpotMenuItem = {
   note?: string
 }
 
+export const formatMenuPrice = ({ price, priceFrom }: SpotMenuItem) =>
+  price == null
+    ? undefined
+    : `${price.toLocaleString("ja-JP")}円${priceFrom ? "〜" : ""}`
+
 /** 代表的なメニューの抜粋。価格は変わるため、出典と確認日を必ず持たせる。 */
 export type SpotMenu = {
   items: SpotMenuItem[]
@@ -255,6 +260,22 @@ export const getSpotAccess = (spot: Spot): string | undefined => {
  */
 export const MIN_SPOTS_PER_CUISINE_PAGE = 5
 
+/**
+ * Genres people search by name even though few places serve them. They get a
+ * page from three entries up, and must have their own intro in
+ * lib/gourmet-guides.ts so the page isn't just a short list.
+ */
+const SMALL_CUISINE_PAGES = new Set([
+  "korean",
+  "unagi",
+  "udon",
+  "beef_bowl",
+  "chicken",
+  "fried_food",
+  "bubble_tea",
+])
+const MIN_SPOTS_PER_SMALL_CUISINE_PAGE = 3
+
 /** Gourmet spots of every tier — the source for the gourmet index pages. */
 export const getGourmetSpots = (): Spot[] =>
   (spotsData as Spot[]).filter((s) => s.category === "グルメ・カフェ")
@@ -271,7 +292,10 @@ export const getPagedCuisines = (): string[] =>
     .filter(
       (c) =>
         cuisineLabels[c] !== undefined &&
-        getSpotsByCuisine(c).length >= MIN_SPOTS_PER_CUISINE_PAGE,
+        getSpotsByCuisine(c).length >=
+          (SMALL_CUISINE_PAGES.has(c)
+            ? MIN_SPOTS_PER_SMALL_CUISINE_PAGE
+            : MIN_SPOTS_PER_CUISINE_PAGE),
     )
     .sort((a, b) => getSpotsByCuisine(b).length - getSpotsByCuisine(a).length)
 

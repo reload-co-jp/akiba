@@ -14,9 +14,11 @@ import { GourmetSpotList, OsmAttribution } from "components/gourmet-spot-list"
 import { GourmetSpotMap } from "components/gourmet-spot-map"
 import { GourmetGuide, isLateNight } from "components/gourmet-guide"
 import { GourmetPickCarousel } from "components/gourmet-pick-carousel"
+import { GourmetMenuDigest } from "components/gourmet-menu-digest"
 import { GourmetNav } from "components/gourmet-nav"
 import {
   cuisineIntros,
+  cuisineStyles,
   genericAreaNotes,
   genericIntro,
   genericStyles,
@@ -94,6 +96,7 @@ const Page = async ({ params }: Props) => {
 
   const spots = sortGourmetSpots(getSpotsByCuisine(cuisine))
   const label = getCuisineLabel(cuisine)
+  const intro = cuisineIntros[cuisine] ?? genericIntro(label)
   const title = buildTitle(cuisine, spots.length)
   const description = buildDescription(cuisine)
   const pickSpots = spots.filter((s) => hasDetailPage(s) && s.image)
@@ -176,6 +179,11 @@ const Page = async ({ params }: Props) => {
           <h1 className="home-articles__title">{buildHeading(cuisine)}</h1>
         </div>
 
+        {intro.map((text) => (
+          <p key={text} className="gourmet-lead">
+            {text}
+          </p>
+        ))}
         <p className="gourmet-lead">
           秋葉原エリアの{label}を{spots.length}件、
           秋葉原駅から近い順に掲載しています。
@@ -188,6 +196,8 @@ const Page = async ({ params }: Props) => {
           </>
         )}
 
+        <GourmetMenuDigest cuisine={cuisine} label={label} spots={spots} />
+
         <h2 style={h2Style}>地図で見る</h2>
         <GourmetSpotMap spots={spots} />
 
@@ -199,9 +209,9 @@ const Page = async ({ params }: Props) => {
         <GourmetGuide
           label={label}
           spots={spots}
-          intro={cuisineIntros[cuisine] ?? genericIntro(label)}
+          intro={[]}
           areaNotes={genericAreaNotes}
-          styles={genericStyles}
+          styles={[...(cuisineStyles[cuisine] ?? []), ...genericStyles]}
         />
 
         <GourmetNav currentCuisine={cuisine} />

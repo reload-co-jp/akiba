@@ -1,5 +1,5 @@
 import type { ReactNode } from "react"
-import type { SpotFacilities, SpotMenu, SpotMenuItem } from "lib/spots"
+import { formatMenuPrice, type SpotFacilities, type SpotMenu } from "lib/spots"
 
 const headingStyle = {
   fontSize: "1rem",
@@ -20,11 +20,6 @@ const taxNotes = {
 }
 
 const slashDate = (iso: string) => iso.replaceAll("-", "/")
-
-const formatPrice = ({ price, priceFrom }: SpotMenuItem) =>
-  price == null
-    ? undefined
-    : `${price.toLocaleString("ja-JP")}円${priceFrom ? "〜" : ""}`
 
 const SourceNote = ({
   source,
@@ -90,7 +85,7 @@ export const SpotMenuBlock = ({
               )}
             </span>
             {item.price != null && (
-              <span style={{ whiteSpace: "nowrap" }}>{formatPrice(item)}</span>
+              <span style={{ whiteSpace: "nowrap" }}>{formatMenuPrice(item)}</span>
             )}
           </li>
         ))}

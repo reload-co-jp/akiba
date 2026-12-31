@@ -113,6 +113,16 @@ export const GourmetGuide = ({
     }))
     .filter((g) => g.spots.length > 0)
 
+  // The most common dinner band, only when enough shops state one.
+  const dinnerBudgets = spots.flatMap((s) => s.facilities?.budget?.dinner ?? [])
+  const budgetCounts = Map.groupBy(dinnerBudgets, (b) => b)
+  const topBudget = [...budgetCounts]
+    .map(([band, hits]) => ({ band, count: hits.length }))
+    .sort((a, b) => b.count - a.count)[0]
+  const privateRooms = spots.filter(
+    (s) => s.facilities?.privateRoom || s.tags?.includes("個室")
+  )
+
   const topArea = areas[0]
   const faqs = [
     {
@@ -143,6 +153,27 @@ export const GourmetGuide = ({
             )}などがあります。営業時間は変更される場合があるため、来店前に公式情報をご確認ください。`
         : `23時以降まで営業している掲載店は確認できていません。営業時間は来店前に公式情報をご確認ください。`,
     },
+    ...(dinnerBudgets.length >= 5 && topBudget.count >= 2
+      ? [
+          {
+            q: `秋葉原の${label}の予算はどれくらい？`,
+            a: `夜の予算の目安を確認できた${dinnerBudgets.length}件では、${topBudget.band}の店が${topBudget.count}件で最も多くなっています。各店の予算は店舗ページに掲載しています。`,
+          },
+        ]
+      : []),
+    ...(privateRooms.length > 0
+      ? [
+          {
+            q: `秋葉原で個室のある${label}は？`,
+            a: `個室ありと確認できた掲載店は${privateRooms.length}件で、${privateRooms
+              .slice(0, 3)
+              .map((s) => s.name)
+              .join("、")}${
+              privateRooms.length > 3 ? "など" : ""
+            }があります。利用人数や予約の要否は店舗にご確認ください。`,
+          },
+        ]
+      : []),
   ]
 
   const faqLd = {

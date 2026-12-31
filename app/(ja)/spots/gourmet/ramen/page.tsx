@@ -19,6 +19,7 @@ import { GourmetSpotList, OsmAttribution } from "components/gourmet-spot-list"
 import { GourmetSpotMap } from "components/gourmet-spot-map"
 import { GourmetGuide } from "components/gourmet-guide"
 import { GourmetPickCarousel } from "components/gourmet-pick-carousel"
+import { GourmetMenuDigest } from "components/gourmet-menu-digest"
 import { GourmetNav } from "components/gourmet-nav"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 
@@ -227,6 +228,8 @@ const Page = () => {
             <GourmetPickCarousel spots={pickSpots} />
           </>
         )}
+
+        <GourmetMenuDigest cuisine="ramen" label="ラーメン店" spots={spots} />
 
         <h2
           style={{
