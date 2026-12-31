@@ -558,7 +558,31 @@
       "MAID MADE",
       "メイドメイド",
       "MAID√MADE"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "オエカキ・デミ・オムライス",
+          "price": 1958
+        },
+        {
+          "name": "時空転送パフェ",
+          "price": 1705
+        },
+        {
+          "name": "使い魔パンケーキ",
+          "price": 1540
+        },
+        {
+          "name": "グリモワールケーキ",
+          "price": 1375
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "メイドカフェ MAID√MADE 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://made-maid.com/service",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 15,
@@ -601,7 +625,35 @@
       "maid_cafe",
       "bar",
       "concept_cafe"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "ホワイトオムライス（1号店）",
+          "price": 1650,
+          "note": "ケチャップのお絵かき付き"
+        },
+        {
+          "name": "ねこ鉄板ハンバーグ（A.D.1912）",
+          "price": 1540
+        },
+        {
+          "name": "ピンクラーメン（1号店）",
+          "price": 1320
+        },
+        {
+          "name": "ユニコーンパフェ（1号店）",
+          "price": 1210
+        },
+        {
+          "name": "絶対領域ケーキ（各店）",
+          "price": 1045
+        }
+      ],
+      "sourceLabel": "アキバ絶対領域 公式サイト",
+      "sourceUrl": "https://akibazettai.com/system/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 16,
@@ -645,7 +697,27 @@
     "cuisine": [
       "maid_cafe",
       "cafe"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "ダージリン",
+          "price": 770
+        },
+        {
+          "name": "アールグレイ",
+          "price": 770
+        },
+        {
+          "name": "スパークリングティー",
+          "price": 600
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "CURE MAID CAFÉ（キュアメイドカフェ） 公式サイト",
+      "sourceUrl": "https://www.curemaid.jp/menu/tea/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 17,
@@ -1018,7 +1090,37 @@
     "cuisine": [
       "cafe",
       "sweets"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "スフレホットケーキ Rサイズ",
+          "price": 2200,
+          "note": "注文後に焼き上げ、約40分"
+        },
+        {
+          "name": "スフレホットケーキ Sサイズ",
+          "price": 1650,
+          "note": "焼き上がりまで約30分"
+        },
+        {
+          "name": "スパイシーチキンカレー",
+          "price": 800
+        },
+        {
+          "name": "ガパオライス",
+          "price": 800
+        },
+        {
+          "name": "フォンダンショコラ",
+          "price": 700
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "Cafe ASAN 公式サイト",
+      "sourceUrl": "http://www.cafeasan.jp/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 27,
@@ -1713,7 +1815,54 @@
       "Meat Winery",
       "ミートワイナリー"
     ],
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-03",
+    "menu": {
+      "items": [
+        {
+          "name": "特選！熟成肉の2種盛り合わせ（100g×2種）",
+          "price": 3800
+        },
+        {
+          "name": "24日間熟成豚ロースステーキ（200g）",
+          "price": 3200
+        },
+        {
+          "name": "15日間熟成牛サーロイン（200g）",
+          "price": 4200
+        },
+        {
+          "name": "サーロインステーキ（300g）",
+          "price": 3500
+        },
+        {
+          "name": "特選牛ハラミのステーキ（200g）",
+          "price": 2800
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "Meat Winery 秋葉原店 公式サイト",
+      "sourceUrl": "https://meatwinery.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "5001〜6000円"
+      },
+      "seats": 42,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "Meat Winery 秋葉原店 公式サイト",
+      "sourceUrl": "https://meatwinery.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 52,
@@ -2217,7 +2366,31 @@
       "width": 1200,
       "height": 630
     },
-    "website": "https://rakuspa.com/kanda/"
+    "website": "https://rakuspa.com/kanda/",
+    "menu": {
+      "items": [
+        {
+          "name": "ローストビーフユッケ",
+          "price": 858
+        },
+        {
+          "name": "クリスピーなクラストのマルゲリータピザ",
+          "price": 1738
+        },
+        {
+          "name": "濃厚な海老の旨みのソースのビスククリームピザ",
+          "price": 2178
+        },
+        {
+          "name": "近江牛ミンチを使用したビーフガーリックピザ",
+          "price": 2178
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "RAKU SPA 1010 神田 公式サイト",
+      "sourceUrl": "https://rakuspa.com/kanda/facilities/food/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 72,
@@ -2305,7 +2478,35 @@
     "website": "https://www.akindo-sushiro.co.jp/shop/detail.php?id=2773",
     "tags": [
       "電気街"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "天然本鮪7貫盛り",
+          "price": 1370
+        },
+        {
+          "name": "神戸牛ローストビーフにぎり",
+          "price": 390
+        },
+        {
+          "name": "国産ほたて貝柱食べ比べ",
+          "price": 390
+        },
+        {
+          "name": "とろとろ濃厚鶏ラーメン",
+          "price": 560
+        },
+        {
+          "name": "贅沢ショコラムースブラウニーケーキ",
+          "price": 530
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "スシロー 秋葉原中央通り店 公式サイト",
+      "sourceUrl": "https://www.akindo-sushiro.co.jp/menu/menu_detail/?s_id=1020",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 75,
@@ -2830,7 +3031,27 @@
       "sushi"
     ],
     "lat": 35.697723,
-    "lng": 139.771393
+    "lng": 139.771393,
+    "menu": {
+      "items": [
+        {
+          "name": "本まぐろ三昧",
+          "price": 660
+        },
+        {
+          "name": "生サーモン",
+          "price": 275
+        },
+        {
+          "name": "つぶがいマヨ（軍艦）",
+          "price": 176
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "元祖寿司 秋葉原万世橋店 公式サイト",
+      "sourceUrl": "https://gansozushi.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 91,
@@ -2868,7 +3089,24 @@
       "すし酒場 フジヤマ 秋葉原本店",
       "FUJIYAMA TOKYO 秋葉原本店"
     ],
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-03",
+    "facilities": {
+      "budget": {
+        "lunch": "3001〜4000円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 60,
+      "smoking": "全席禁煙",
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "すし酒場 FUJIYAMA TOKYO 秋葉原本店 公式サイト",
+      "sourceUrl": "https://fujiyama-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 92,
@@ -3644,7 +3882,26 @@
       "牛角"
     ],
     "lastVerified": "2026-12-03",
-    "closed": "無休"
+    "closed": "無休",
+    "facilities": {
+      "budget": {
+        "lunch": "1501〜2000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 70,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "牛角 秋葉原電気街口店 公式サイト",
+      "sourceUrl": "https://gyukaku-akiba-denkigaiguchi.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 126,
@@ -3729,7 +3986,35 @@
       "電気街"
     ],
     "access": "JR秋葉原駅 電気街口 徒歩1分",
-    "lastVerified": "2026-10-16"
+    "lastVerified": "2026-10-16",
+    "menu": {
+      "items": [
+        {
+          "name": "つけ麺（並盛〜大盛）",
+          "price": 1080,
+          "note": "並盛・中盛・大盛が同価格"
+        },
+        {
+          "name": "味玉",
+          "price": 150
+        },
+        {
+          "name": "水餃子",
+          "price": 200
+        },
+        {
+          "name": "チャーシュー",
+          "price": 620
+        },
+        {
+          "name": "半チャーシュー",
+          "price": 350
+        }
+      ],
+      "sourceLabel": "つけ麺屋やすべえ 公式サイト",
+      "sourceUrl": "https://www.yasubee.com/menu",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 131,
@@ -3993,6 +4278,29 @@
     "editorComment": {
       "text": "いつも行列ができています。",
       "authorId": 2
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "九州じゃんがら",
+          "note": "豚骨・鶏ガラ・野菜を合わせたマイルド豚骨"
+        },
+        {
+          "name": "ぼんしゃん",
+          "note": "豚骨中心のクリーミー豚骨"
+        },
+        {
+          "name": "こぼんしゃん",
+          "note": "自家製マー油仕立ての中濃豚骨"
+        },
+        {
+          "name": "からぼん",
+          "note": "十数種類のスパイスを使った辛い豚骨"
+        }
+      ],
+      "sourceLabel": "九州じゃんがら 秋葉原本店 公式サイト",
+      "sourceUrl": "https://kyushujangara.co.jp/menu/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -4026,7 +4334,20 @@
     },
     "access": "東京メトロ銀座線 末広町駅 徒歩4分 / JR秋葉原駅 電気街口 徒歩6分",
     "closed": "無休",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-01",
+    "menu": {
+      "items": [
+        {
+          "name": "すた丼 元祖盛り",
+          "price": 930,
+          "note": "普通のどんぶり店の大盛りほどの量"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "伝説のすた丼屋 秋葉原店 公式サイト",
+      "sourceUrl": "https://sutadonya.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 145,
@@ -4082,7 +4403,22 @@
       "電気街"
     ],
     "closed": "無休",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-01",
+    "menu": {
+      "items": [
+        {
+          "name": "ドネルケバブ",
+          "note": "チキン・ビーフと野菜をピタパンに詰めた定番"
+        },
+        {
+          "name": "シャワルマ",
+          "note": "具材をフラットブレッドでラップ"
+        }
+      ],
+      "sourceLabel": "モーゼスさんのケバブ 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://www.moseskebab.shop/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 147,
@@ -4115,7 +4451,35 @@
     "access": "東京メトロ銀座線 末広町駅 徒歩2分 / JR秋葉原駅 電気街口 徒歩7分",
     "hours": "11:30〜18:00（木曜は15:00まで）",
     "closed": "月曜",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-01",
+    "menu": {
+      "items": [
+        {
+          "name": "担々刀削麺",
+          "price": 950
+        },
+        {
+          "name": "麻辣刀削麺",
+          "price": 980
+        },
+        {
+          "name": "汁なし麻辣刀削麺",
+          "price": 950
+        },
+        {
+          "name": "トロ肉のせ刀削麺",
+          "price": 1200
+        },
+        {
+          "name": "濃厚ねりごま担々刀削麺",
+          "price": 1050
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "刀削麺荘 唐家 秋葉原本店 公式サイト",
+      "sourceUrl": "https://www.kara-ya.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 148,
@@ -4275,7 +4639,35 @@
       "電気街"
     ],
     "access": "東京メトロ銀座線 末広町駅3番出口 徒歩2分 / JR秋葉原駅 電気街口 徒歩5分",
-    "lastVerified": "2026-12-01"
+    "lastVerified": "2026-12-01",
+    "menu": {
+      "items": [
+        {
+          "name": "肉汁麺 レベル1（肉量130g）",
+          "price": 800
+        },
+        {
+          "name": "肉汁麺 レベル2（肉量200g）",
+          "price": 900
+        },
+        {
+          "name": "肉汁麺 レベル3（肉量270g）",
+          "price": 1000
+        },
+        {
+          "name": "肉汁麺 レベルMAX（肉量800g）",
+          "price": 2000
+        },
+        {
+          "name": "辛い肉汁麺 レベル1（肉量130g）",
+          "price": 900
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "肉汁麺ススム 秋葉原本店 公式サイト",
+      "sourceUrl": "http://susumu.me/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 153,
@@ -4629,7 +5021,35 @@
     "lastVerified": "2026-09-02",
     "tags": [
       "昭和通り"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "清流若どり 骨付モモ一本グローブ揚げ",
+          "price": 1098
+        },
+        {
+          "name": "半熟玉子の明太ポテトサラダ",
+          "price": 438
+        },
+        {
+          "name": "馬刺し赤身",
+          "price": 658
+        },
+        {
+          "name": "やみつき清流よだれ鶏",
+          "price": 548
+        },
+        {
+          "name": "九州三元豚 ローストポーク",
+          "price": 548
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "旨唐揚げと居酒メシ ミライザカ 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://miraizaka.com/akihabaraekimae/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 166,
@@ -4791,7 +5211,30 @@
     "aliases": [
       "ばんから"
     ],
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-03",
+    "menu": {
+      "items": [
+        {
+          "name": "角煮ばんから",
+          "note": "店の名物で人気No.1"
+        },
+        {
+          "name": "味玉ばんから"
+        },
+        {
+          "name": "辛ねぎばんから"
+        },
+        {
+          "name": "さんこいち"
+        },
+        {
+          "name": "角煮つけめん"
+        }
+      ],
+      "sourceLabel": "東京豚骨拉麺 ばんから 秋葉原店 公式サイト",
+      "sourceUrl": "https://hanaken.co.jp/ramen-bankara/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 172,
@@ -5186,7 +5629,27 @@
     },
     "tags": [
       "電気街"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "とんこつラーメン",
+          "price": 580,
+          "note": "替え玉2玉無料"
+        },
+        {
+          "name": "とんこつセット（明太子ご飯付き）",
+          "price": 730
+        },
+        {
+          "name": "辛ラーメン",
+          "price": 680
+        }
+      ],
+      "sourceLabel": "とんこつラーメン 博多風龍 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://fu-ryu.net/menu",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 190,
@@ -5570,7 +6033,27 @@
     "hours": "11:00〜翌2:00（日・祝は〜20:40 L.O.）",
     "tags": [
       "電気街"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "とんこつラーメン",
+          "price": 580,
+          "note": "替え玉2玉無料"
+        },
+        {
+          "name": "とんこつセット（明太子ご飯付き）",
+          "price": 730
+        },
+        {
+          "name": "辛ラーメン",
+          "price": 680
+        }
+      ],
+      "sourceLabel": "とんこつラーメン 博多風龍 秋葉原総本店 公式サイト",
+      "sourceUrl": "https://fu-ryu.net/menu",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 208,
@@ -5630,7 +6113,25 @@
     ],
     "lastVerified": "2026-12-25",
     "website": "https://gyukaku-akiba-showadori.owst.jp/",
-    "closed": "無休"
+    "closed": "無休",
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 72,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "牛角 秋葉原昭和通り口店 公式サイト",
+      "sourceUrl": "https://gyukaku-akiba-showadori.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 213,
@@ -5841,7 +6342,25 @@
       "ヒーローズ",
       "HERO'S",
       "ヒーローズステーキハウス"
-    ]
+    ],
+    "facilities": {
+      "budget": {
+        "lunch": "1501〜2000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 22,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001066911/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 220,
@@ -6091,7 +6610,40 @@
     "aliases": [
       "サイゼリヤ"
     ],
-    "lastVerified": "2026-12-03"
+    "lastVerified": "2026-12-03",
+    "menu": {
+      "items": [
+        {
+          "name": "辛味チキン",
+          "price": 320,
+          "priceFrom": true
+        },
+        {
+          "name": "生ハム",
+          "price": 320,
+          "priceFrom": true
+        },
+        {
+          "name": "バッファローモッツァレラのカプレーゼ",
+          "price": 460,
+          "priceFrom": true
+        },
+        {
+          "name": "キャロットラペ",
+          "price": 210,
+          "priceFrom": true
+        },
+        {
+          "name": "柔らか青豆の温サラダ",
+          "price": 210,
+          "priceFrom": true
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "サイゼリヤ 秋葉原中央通り店 公式サイト",
+      "sourceUrl": "https://www.saizeriya.co.jp/menu-popular/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 232,
@@ -8160,7 +8712,54 @@
       "ビストロバル TERIYAKI"
     ],
     "lastVerified": "2026-12-25",
-    "website": "https://www.hotpepper.jp/strJ001186268/"
+    "website": "https://www.hotpepper.jp/strJ001186268/",
+    "menu": {
+      "items": [
+        {
+          "name": "極上！プレミア黒毛和牛の塩レアカツ",
+          "price": 1870,
+          "note": "高温で短時間揚げる看板メニュー"
+        },
+        {
+          "name": "黒毛和牛の2種プレート",
+          "price": 2860
+        },
+        {
+          "name": "黒毛和牛のプレミアムローストビーフ",
+          "price": 1650
+        },
+        {
+          "name": "牛タンのカルパッチョ",
+          "price": 1650
+        },
+        {
+          "name": "TERIYAKIグリルチキン",
+          "price": 990
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001186268/food/",
+      "sourceUpdated": "2026-09-24",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 56,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001186268/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 313,
@@ -8260,7 +8859,52 @@
       "電気街"
     ],
     "access": "JR秋葉原駅 電気街口 徒歩5分",
-    "closed": "無休"
+    "closed": "無休",
+    "menu": {
+      "items": [
+        {
+          "name": "おまかせ串焼盛合せ 5本",
+          "price": 660
+        },
+        {
+          "name": "豚キムチ",
+          "price": 418
+        },
+        {
+          "name": "ポテトサラダ",
+          "price": 110
+        },
+        {
+          "name": "冷奴",
+          "price": 110
+        },
+        {
+          "name": "ごぼうチップス",
+          "price": 198
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "大衆酒場ちばチャン 秋葉原中央通り店 公式サイト",
+      "sourceUrl": "https://chibachan-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 150,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "大衆酒場ちばチャン 秋葉原中央通り店 公式サイト",
+      "sourceUrl": "https://chibachan-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 317,
@@ -8783,7 +9427,35 @@
     ],
     "aliases": [
       "フルーフ・デゥ・セゾン"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "特製イチゴパフェ",
+          "price": 3500
+        },
+        {
+          "name": "フルーツパフェ",
+          "price": 2800
+        },
+        {
+          "name": "宮崎マンゴーパフェ",
+          "price": 3500
+        },
+        {
+          "name": "噂のメロンパフェ",
+          "price": 3300
+        },
+        {
+          "name": "桃パフェ",
+          "price": 3500
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "フルーフ デゥ セゾン 公式サイト",
+      "sourceUrl": "https://fruits-de-saison.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 342,
@@ -9372,6 +10044,22 @@
       "height": 600,
       "sourceLabel": "とら八 公式サイト",
       "sourceUrl": "https://torahachi.jp/store/akihabara/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "和牛すじ煮込み豆腐",
+          "price": 650
+        },
+        {
+          "name": "煮きゃべつみそ",
+          "price": 420
+        }
+      ],
+      "tax": "excluded",
+      "sourceLabel": "やきとん酒場 秋葉原とら八 公式サイト",
+      "sourceUrl": "https://torahachi.jp/menu/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -9849,7 +10537,35 @@
     "tags": [
       "電気街"
     ],
-    "closed": "日曜・祝日"
+    "closed": "日曜・祝日",
+    "menu": {
+      "items": [
+        {
+          "name": "鰹の炭たたき",
+          "price": 1180
+        },
+        {
+          "name": "水蛸昆布〆炭たたき",
+          "price": 880
+        },
+        {
+          "name": "さばにんにく芥子焼き",
+          "price": 780
+        },
+        {
+          "name": "銀だら西京焼き",
+          "price": 880
+        },
+        {
+          "name": "大山どりとビーツの深み醤油",
+          "price": 680
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "虎連坊 秋葉原店 公式サイト",
+      "sourceUrl": "https://www.dynacjapan.com/brands/torarenbou/shops/akihabara/menu/tabs/73rWpzwY0bsklAgte3Y6/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 387,
@@ -9892,7 +10608,20 @@
     "closed": "不定休（ビル休館日に準じる）",
     "aliases": [
       "福寿 秋葉原店"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "石焼牛カルビチャーハン",
+          "price": 1210,
+          "note": "季節のおすすめランチ"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "焼肉 福寿 秋葉原店 公式サイト",
+      "sourceUrl": "https://fukuju-akihabara.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 389,
@@ -9918,7 +10647,25 @@
       "copyrightRisk": true
     },
     "website": "https://akihabarawagougyouza.owst.jp/",
-    "lastVerified": "2026-09-02"
+    "lastVerified": "2026-09-02",
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 120,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "和合餃子 秋葉原3号店 公式サイト",
+      "sourceUrl": "https://akihabarawagougyouza.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 390,
@@ -10964,7 +11711,23 @@
     "closed": "無休",
     "aliases": [
       "CoCo都可"
-    ]
+    ],
+    "facilities": {
+      "budget": {
+        "dinner": "501〜1000円"
+      },
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001284343/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 437,
@@ -11266,7 +12029,48 @@
       "海底撈火鍋",
       "海底撈",
       "ハイディラオ"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "【パフォーマンス】カンフー麺",
+          "price": 429,
+          "note": "スタッフが席の前で麺のパフォーマンスを披露"
+        },
+        {
+          "name": "四川風豚のからあげ",
+          "price": 869
+        },
+        {
+          "name": "特撰ラム",
+          "price": 1980
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001275173/food/",
+      "sourceUpdated": "2025-08-16",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 100,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001275173/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 448,
@@ -12335,7 +13139,23 @@
     "closed": "無休",
     "aliases": [
       "ゴーゴーカレー"
-    ]
+    ],
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "1001〜1500円"
+      },
+      "seats": 21,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "現金のみ"
+      ],
+      "kids": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000814084/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 489,
@@ -12501,7 +13321,37 @@
     "website": "https://xn--8mr310gi6g60ae74g.com/",
     "tags": [
       "昭和通り"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "鹿児島黒豚つくね 1本",
+          "price": 462
+        },
+        {
+          "name": "もも・胸焼き合い盛り",
+          "price": 1958
+        },
+        {
+          "name": "霜降り馬刺し",
+          "price": 1320
+        },
+        {
+          "name": "奄美鶏飯（チキン南蛮付）",
+          "price": 1200,
+          "note": "ランチ"
+        },
+        {
+          "name": "桜島御膳",
+          "price": 2000,
+          "note": "ランチ"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "麹蔵 秋葉原店 公式サイト",
+      "sourceUrl": "https://xn--8mr310gi6g60ae74g.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 494,
@@ -12973,7 +13823,52 @@
       "パーツ街・ジャンク街"
     ],
     "access": "JR秋葉原駅 電気街口 徒歩2分",
-    "closed": "無休"
+    "closed": "無休",
+    "menu": {
+      "items": [
+        {
+          "name": "おまかせ串焼盛合せ 5本",
+          "price": 660
+        },
+        {
+          "name": "豚キムチ",
+          "price": 418
+        },
+        {
+          "name": "ポテトサラダ",
+          "price": 110
+        },
+        {
+          "name": "冷奴",
+          "price": 110
+        },
+        {
+          "name": "ごぼうチップス",
+          "price": 198
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "大衆酒場 ちばチャン 秋葉原電気街口店 公式サイト",
+      "sourceUrl": "https://chibachan-akihabara2.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 230,
+      "smoking": "分煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "大衆酒場 ちばチャン 秋葉原電気街口店 公式サイト",
+      "sourceUrl": "https://chibachan-akihabara2.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 510,
@@ -13001,7 +13896,55 @@
     "lastVerified": "2026-09-02",
     "tags": [
       "電気街"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "本日のおすすめ5本盛り合わせ",
+          "price": 891
+        },
+        {
+          "name": "手ごねつくね串",
+          "price": 264,
+          "note": "大葉と軟骨入り"
+        },
+        {
+          "name": "香州鶏ねぎレバー串",
+          "price": 231
+        },
+        {
+          "name": "ピーマン肉詰めチーズ巻き串",
+          "price": 385
+        },
+        {
+          "name": "新鮮レタスの豚バラ巻き串",
+          "price": 385
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "東京串焼倶楽部 秋葉原店 公式サイト",
+      "sourceUrl": "https://tokyokushiyakiclub-akb.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 79,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "東京串焼倶楽部 秋葉原店 公式サイト",
+      "sourceUrl": "https://tokyokushiyakiclub-akb.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 511,
@@ -13526,7 +14469,23 @@
     "website": "https://www.hotpepper.jp/strJ004544002/",
     "lastVerified": "2026-12-25",
     "closed": "無休",
-    "aliases": []
+    "aliases": [],
+    "facilities": {
+      "budget": {
+        "lunch": "3001〜4000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 13,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "現金のみ"
+      ],
+      "kids": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004544002/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 541,
@@ -13743,7 +14702,54 @@
       "sourceUrl": "https://onyasai-akihabarashouwadoori.owst.jp/"
     },
     "access": "JR秋葉原駅 昭和通り口 徒歩1分",
-    "closed": "無休"
+    "closed": "無休",
+    "menu": {
+      "items": [
+        {
+          "name": "豚しゃぶ御膳",
+          "price": 1958
+        },
+        {
+          "name": "霜降り黒毛和牛（くらした）",
+          "price": 1210
+        },
+        {
+          "name": "特選牛しゃぶ",
+          "price": 660
+        },
+        {
+          "name": "三元豚しゃぶ",
+          "price": 495
+        },
+        {
+          "name": "竹筒鶏つみれ",
+          "price": 385
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "しゃぶしゃぶ温野菜 秋葉原昭和通り口店 公式サイト",
+      "sourceUrl": "https://onyasai-akihabarashouwadoori.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1501〜2000円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 102,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "しゃぶしゃぶ温野菜 秋葉原昭和通り口店 公式サイト",
+      "sourceUrl": "https://onyasai-akihabarashouwadoori.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 551,
@@ -14133,7 +15139,35 @@
     "lastVerified": "2026-09-02",
     "tags": [
       "岩本町"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "林ローストポーク 200g",
+          "price": 1720,
+          "note": "千葉県産の銘柄豚「林SPFポーク」を使用"
+        },
+        {
+          "name": "1ポンド極極厚ローストポーク",
+          "price": 3880
+        },
+        {
+          "name": "とんかつ（ロース200g）",
+          "price": 1820
+        },
+        {
+          "name": "溶岩石串焼き（2本）",
+          "price": 499
+        },
+        {
+          "name": "脂じゅわっと豚トロ串",
+          "price": 280
+        }
+      ],
+      "sourceLabel": "Bistro ZAKI 公式サイト",
+      "sourceUrl": "https://akiba-zaki.com/menu.html",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 570,
@@ -14552,7 +15586,45 @@
     "closed": "不定休",
     "aliases": [
       "GOOD ステーキ"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "よくばりミックス300g",
+          "price": 1000
+        },
+        {
+          "name": "黒毛和牛ハンバーグ200g",
+          "price": 1000
+        },
+        {
+          "name": "チキン200g＋ハラミ100g",
+          "price": 1000
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003736807/",
+      "sourceUpdated": "2025-09-12",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "1001〜1500円"
+      },
+      "seats": 28,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "現金のみ"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003736807/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 587,
@@ -14786,6 +15858,31 @@
       "height": 600,
       "sourceLabel": "陳家私菜 公式サイト",
       "sourceUrl": "https://chin-z.com/秋葉原店/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "元祖頂天石焼麻婆豆腐"
+        },
+        {
+          "name": "元祖本場四川 皇帝よだれ鶏"
+        },
+        {
+          "name": "元祖痺れる麻辣刀削麺"
+        },
+        {
+          "name": "元祖頂天石焼麻婆刀削麺"
+        },
+        {
+          "name": "元祖汁なし麻辣坦々刀削麺"
+        },
+        {
+          "name": "元祖 鉄鍋胡麻棒餃子"
+        }
+      ],
+      "sourceLabel": "陳家私菜 秋葉原店 公式サイト",
+      "sourceUrl": "https://chin-z.com/秋葉原店/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -15093,6 +16190,25 @@
       "sourceUrl": "https://shinpukusaikan.net/",
       "width": 960,
       "height": 504
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "中華そば（並）",
+          "price": 950
+        },
+        {
+          "name": "焼き飯",
+          "price": 600
+        },
+        {
+          "name": "中華そば（小）",
+          "price": 800
+        }
+      ],
+      "sourceLabel": "新福菜館 秋葉原店 公式サイト",
+      "sourceUrl": "https://shinpukusaikan.net/menu.html",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -15180,7 +16296,35 @@
       "width": 1200,
       "height": 630
     },
-    "access": "JR秋葉原駅 昭和通り口 徒歩1分（ヨドバシAkiba 1F）"
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分（ヨドバシAkiba 1F）",
+    "menu": {
+      "items": [
+        {
+          "name": "おいしいラーメン",
+          "price": 760
+        },
+        {
+          "name": "煮玉子ラーメン",
+          "price": 910
+        },
+        {
+          "name": "小チャーシュー煮玉子ラーメン",
+          "price": 1160
+        },
+        {
+          "name": "野菜いっぱいラーメン",
+          "price": 1010
+        },
+        {
+          "name": "ネギキムチラーメン",
+          "price": 1060
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "どうとんぼり神座 ヨドバシAkiba店 公式サイト",
+      "sourceUrl": "https://kamukura.co.jp/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 616,
@@ -15294,7 +16438,37 @@
     "lastVerified": "2026-12-03",
     "osmId": "node/5371455198",
     "closed": "無休",
-    "access": "JR秋葉原駅 中央改札口 徒歩3分"
+    "access": "JR秋葉原駅 中央改札口 徒歩3分",
+    "menu": {
+      "items": [
+        {
+          "name": "中華そば",
+          "price": 420
+        },
+        {
+          "name": "野菜たっぷりタンメン",
+          "price": 620
+        },
+        {
+          "name": "チゲ味噌ラーメン",
+          "price": 790,
+          "note": "期間限定"
+        },
+        {
+          "name": "天津飯",
+          "price": 690
+        },
+        {
+          "name": "もつ煮",
+          "price": 680,
+          "note": "期間限定"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "日高屋 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://hidakaya.hiday.co.jp/hits/ja/menu/1/index.html",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 620,
@@ -15326,7 +16500,26 @@
       "height": 1701
     },
     "osmId": "node/3263272304",
-    "closed": "不定休"
+    "closed": "不定休",
+    "menu": {
+      "items": [
+        {
+          "name": "濃厚つけ麺"
+        },
+        {
+          "name": "濃厚味玉つけ麺"
+        },
+        {
+          "name": "濃厚特製つけ麺"
+        },
+        {
+          "name": "濃厚らーめん"
+        }
+      ],
+      "sourceLabel": "つじ田 秋葉原店 公式サイト",
+      "sourceUrl": "https://tsukemen-tsujita.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 621,
@@ -15379,7 +16572,31 @@
     "aliases": [
       "ラーメン パ郎",
       "パ郎"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "ラーメンパ郎",
+          "price": 990
+        },
+        {
+          "name": "汁なしパ郎",
+          "price": 990
+        },
+        {
+          "name": "2倍ラーメンパ郎",
+          "price": 1800
+        },
+        {
+          "name": "3倍ラーメン鍋パ郎/汁なし鍋パ郎",
+          "price": 2700
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ラーメン パ郎 秋葉原昭和通り本店 公式サイト",
+      "sourceUrl": "https://www.ramen-paro.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 623,
@@ -15441,6 +16658,47 @@
       "width": 72,
       "height": 72,
       "sourceUrl": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/mgdc2bpt/31222541/fu13.jpg"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "若鳥のジューシー唐揚げ",
+          "price": 768
+        },
+        {
+          "name": "シーザーサラダ",
+          "price": 878
+        },
+        {
+          "name": "エイヒレの炙り",
+          "price": 658
+        },
+        {
+          "name": "あっさり鶏皮ポン酢",
+          "price": 328
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "個室と和食 和ノ音 秋葉原店 公式サイト",
+      "sourceUrl": "https://wanone.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 52,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "個室と和食 和ノ音 秋葉原店 公式サイト",
+      "sourceUrl": "https://wanone.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -15495,6 +16753,26 @@
       "width": 1200,
       "height": 630,
       "sourceUrl": "https://tofuro-shop.com/prd/wordpress/wp-content/uploads/2023/07/OGP_%E3%81%99%E3%81%97%E5%9C%9F%E9%A2%A8%E7%82%89.jpg"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "鉄火巻",
+          "price": 470
+        },
+        {
+          "name": "こはだがり巻",
+          "price": 470
+        },
+        {
+          "name": "穴子きゅうり巻",
+          "price": 560
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "すし土風炉 秋葉原店 公式サイト",
+      "sourceUrl": "https://tofuro-shop.com/akihabara/menu/food",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -15627,6 +16905,53 @@
       "width": 72,
       "height": 72,
       "sourceUrl": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/pdzwjpkg/67096895/lg2b.jpg"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "もも肉の炭火網焼き（名古屋コーチン）",
+          "price": 2178
+        },
+        {
+          "name": "むね肉のたたき（名古屋コーチン）",
+          "price": 2178
+        },
+        {
+          "name": "手羽先の唐揚げ（名古屋コーチン）",
+          "price": 968
+        },
+        {
+          "name": "親子丼（名古屋コーチン）",
+          "price": 2178
+        },
+        {
+          "name": "鍋膳（名古屋コーチン／水炊き鍋・味噌鍋）",
+          "price": 5478
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "完全個室 名古屋コーチン 本格鳥料理 秋月 秋葉原店 公式サイト",
+      "sourceUrl": "https://akitsuki.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 170,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "完全個室 名古屋コーチン 本格鳥料理 秋月 秋葉原店 公式サイト",
+      "sourceUrl": "https://akitsuki.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -15699,6 +17024,40 @@
       "height": 600,
       "sourceLabel": "I Love Gyoza アキバの竜王 公式サイト",
       "sourceUrl": "https://ilovegyoza.owst.jp/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "竜王餃子",
+          "price": 420
+        },
+        {
+          "name": "王道麻婆豆腐",
+          "price": 740
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "I Love Gyoza アキバの竜王 秋葉原総本店 公式サイト",
+      "sourceUrl": "https://ilovegyoza.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 43,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "I Love Gyoza アキバの竜王 秋葉原総本店 公式サイト",
+      "sourceUrl": "https://ilovegyoza.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -16292,6 +17651,50 @@
       "width": 72,
       "height": 72,
       "sourceUrl": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/ar6k40j9/61352828/vr0p.jpg"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "皿ナンコツ",
+          "price": 484
+        },
+        {
+          "name": "元気玉",
+          "price": 484
+        },
+        {
+          "name": "串盛り合わせ6本",
+          "price": 1375
+        },
+        {
+          "name": "串盛り合わせ12本",
+          "price": 2750
+        },
+        {
+          "name": "とりもも",
+          "price": 242
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "やきとん 元気 公式サイト",
+      "sourceUrl": "https://yakitonngennki.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 52,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "やきとん 元気 公式サイト",
+      "sourceUrl": "https://yakitonngennki.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -16332,6 +17735,33 @@
       "height": 867,
       "sourceLabel": "うお炭 秋葉原店 公式サイト",
       "sourceUrl": "https://uozumi-akihabara.com/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "本鮪の断面刺し（腹側）",
+          "price": 4488
+        },
+        {
+          "name": "タンユッケと生雲丹の饗宴（1個）",
+          "price": 979
+        },
+        {
+          "name": "うお炭のなめろう",
+          "price": 869
+        },
+        {
+          "name": "牛タン土手煮込",
+          "price": 979
+        },
+        {
+          "name": "本鮪 皮ぽんねぎまみれ",
+          "price": 638
+        }
+      ],
+      "sourceLabel": "鮪と炭火焼き 俺の割烹 うお炭 秋葉原店 公式サイト",
+      "sourceUrl": "https://uozumi-akihabara.com/food/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -16431,7 +17861,35 @@
     "website": "https://budouyahanare-nikai-akihabara.com/",
     "access": "JR秋葉原駅 昭和通り口 徒歩2分 / 東京メトロ日比谷線 秋葉原駅1番出口 徒歩1分",
     "hours": "17:30〜23:00（L.O.22:00）",
-    "closed": "日曜・祝日"
+    "closed": "日曜・祝日",
+    "menu": {
+      "items": [
+        {
+          "name": "名物やみやみロール",
+          "price": 1078
+        },
+        {
+          "name": "若鶏の竜田揚げ",
+          "price": 1045
+        },
+        {
+          "name": "たらば蟹のカニクリームコロッケ",
+          "price": 1078
+        },
+        {
+          "name": "久慈蛸",
+          "price": 1320
+        },
+        {
+          "name": "からすみ茶漬け",
+          "price": 1100
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "葡萄屋はなれ にかい 公式サイト",
+      "sourceUrl": "https://budouyahanare-nikai-akihabara.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 659,
@@ -16616,7 +18074,39 @@
     "aliases": [
       "お肉の店 やまの"
     ],
-    "access": "JR秋葉原駅 昭和通り口 徒歩1分"
+    "access": "JR秋葉原駅 昭和通り口 徒歩1分",
+    "menu": {
+      "items": [
+        {
+          "name": "ハラミ丼御膳",
+          "price": 990,
+          "note": "ランチ"
+        },
+        {
+          "name": "上ハラミ丼御膳",
+          "price": 1190,
+          "note": "ランチ"
+        },
+        {
+          "name": "ランプ丼御膳",
+          "price": 1790,
+          "note": "ランチ"
+        },
+        {
+          "name": "イチボ丼御膳",
+          "price": 2190,
+          "note": "ランチ"
+        },
+        {
+          "name": "牛すじ煮込み定食",
+          "price": 1290,
+          "note": "ランチ"
+        }
+      ],
+      "sourceLabel": "美味しいお肉の店 やまの 公式サイト",
+      "sourceUrl": "http://www.yamano29.com/lunch.html",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 665,
@@ -16646,6 +18136,47 @@
       "width": 100,
       "height": 100,
       "sourceUrl": "https://cdn.r-corona.jp/prd.rb.r-corona.jp/assets/site_files/mc2wr371/64849272/46c4.jpg"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "若鳥のジューシー唐揚げ",
+          "price": 769
+        },
+        {
+          "name": "シーザーサラダ",
+          "price": 879
+        },
+        {
+          "name": "エイヒレの炙り",
+          "price": 659
+        },
+        {
+          "name": "アーリオオーリオポテトサラダ",
+          "price": 659
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "縁や 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://enya-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 52,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "縁や 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://enya-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -16792,7 +18323,26 @@
       "sourceUrl": "https://sankouen.owst.jp/"
     },
     "access": "JR神田駅 北口 徒歩3分 / 都営新宿線 岩本町駅 徒歩4分",
-    "closed": "不定休（日曜休みの場合あり）"
+    "closed": "不定休（日曜休みの場合あり）",
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 36,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "鳥取和牛オレイン55一頭買い専門店 炭火焼肉 さんこう苑 公式サイト",
+      "sourceUrl": "https://sankouen.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 671,
@@ -16833,6 +18383,51 @@
       "height": 800,
       "sourceLabel": "黒潮 秋葉原店 公式サイト",
       "sourceUrl": "https://kuroshio-akihabara.owst.jp/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "名物！浜焼きサバ",
+          "price": 2178
+        },
+        {
+          "name": "炙り秋刀魚と高菜の土鍋ご飯",
+          "price": 1628
+        },
+        {
+          "name": "北海縞ほっけ",
+          "price": 1408
+        },
+        {
+          "name": "厚切り牛タン焼き",
+          "price": 1375
+        },
+        {
+          "name": "大山鳥もも塩焼き",
+          "price": 968
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "黒潮 秋葉原店 公式サイト",
+      "sourceUrl": "https://kuroshio-akihabara.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 50,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "黒潮 秋葉原店 公式サイト",
+      "sourceUrl": "https://kuroshio-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -16884,7 +18479,24 @@
     "tags": [
       "飲み放題",
       "昭和通り"
-    ]
+    ],
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 30,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "炭火焼鳥 居酒屋 お鳥なりさん 秋葉原店 公式サイト",
+      "sourceUrl": "https://yakitori-otonarisan-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 674,
@@ -16978,7 +18590,31 @@
       "昭和通り"
     ],
     "access": "東京メトロ日比谷線 秋葉原駅1番出口 徒歩2分 / JR秋葉原駅 昭和通り口 徒歩3分",
-    "closed": "無休"
+    "closed": "無休",
+    "menu": {
+      "items": [
+        {
+          "name": "かね子の刺身盛り",
+          "price": 1098
+        },
+        {
+          "name": "おでん5種盛り",
+          "price": 759
+        },
+        {
+          "name": "牛ハラミ",
+          "price": 352
+        },
+        {
+          "name": "ハツ",
+          "price": 132
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "大衆酒場 かね子 秋葉原店 公式サイト",
+      "sourceUrl": "https://kaneko-akihabara.foodre.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 677,
@@ -17068,7 +18704,55 @@
     "tags": [
       "飲み放題",
       "電気街"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "極上レバー 1本（信玄どり）",
+          "price": 220
+        },
+        {
+          "name": "絶品！和牛モツ鍋",
+          "price": 1680,
+          "note": "6〜10月は要事前予約"
+        },
+        {
+          "name": "堺港直送！アジフライ 1枚",
+          "price": 385
+        },
+        {
+          "name": "和豚豚しゃぶ",
+          "price": 1680,
+          "note": "6〜10月は要事前予約"
+        },
+        {
+          "name": "自家製レバーパテ",
+          "price": 418
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "秋葉原 串吟 3号店 公式サイト",
+      "sourceUrl": "https://kushigin3.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 51,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "秋葉原 串吟 3号店 公式サイト",
+      "sourceUrl": "https://kushigin3.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 680,
@@ -17136,7 +18820,55 @@
       "昭和通り"
     ],
     "access": "JR秋葉原駅 昭和通り口 徒歩5分",
-    "closed": "年末年始"
+    "closed": "年末年始",
+    "menu": {
+      "items": [
+        {
+          "name": "極上レバー 1本",
+          "price": 280
+        },
+        {
+          "name": "月見つくね 1本",
+          "price": 400
+        },
+        {
+          "name": "ねぎま 1本",
+          "price": 240
+        },
+        {
+          "name": "特製ポテサラ",
+          "price": 700,
+          "note": "大葉香る一品"
+        },
+        {
+          "name": "盛り合わせ（5本）",
+          "price": 1080
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "焼鳥居酒屋 代表鳥締役 かいかぶり 秋葉原店 公式サイト",
+      "sourceUrl": "https://kaburi.owst.jp/menu",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 37,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "焼鳥居酒屋 代表鳥締役 かいかぶり 秋葉原店 公式サイト",
+      "sourceUrl": "https://kaburi.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 682,
@@ -17269,7 +19001,34 @@
     "aliases": [
       "サンイチマル",
       "310 サンイチマル 秋葉原本店"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "牛もつ鍋",
+          "price": 1518
+        },
+        {
+          "name": "大山地鶏と生姜のポカポカ鍋",
+          "price": 1528
+        },
+        {
+          "name": "牛ハラミの鉄板ステーキ",
+          "price": 1408
+        },
+        {
+          "name": "桜ユッケ",
+          "price": 858
+        },
+        {
+          "name": "カニクリームコロッケ",
+          "price": 638
+        }
+      ],
+      "sourceLabel": "ぐるなび",
+      "sourceUrl": "https://r.gnavi.co.jp/1cyh8d9h0000/menu7/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 687,
@@ -17311,6 +19070,52 @@
       "sourceLabel": "ホットペッパーグルメ 店舗提供写真",
       "sourceUrl": "https://www.hotpepper.jp/strJ001286033/",
       "copyrightRisk": true
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "おじーのイカ墨リゾット",
+          "price": 1380
+        },
+        {
+          "name": "手作りトロトロ三枚肉 ラフテー",
+          "price": 1380
+        },
+        {
+          "name": "石焼タコライス",
+          "price": 1180
+        },
+        {
+          "name": "ゴーヤーちゃんぷるー",
+          "price": 1080
+        },
+        {
+          "name": "手作り！ジーマミー豆腐",
+          "price": 650,
+          "note": "1日8食限定"
+        }
+      ],
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001286033/",
+      "sourceUpdated": "2026-03-03",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "5001〜6000円"
+      },
+      "seats": 55,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001286033/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -17633,7 +19438,53 @@
     "aliases": [
       "SATOMI fooding",
       "trattoria SATOMI fooding"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "牛サーロインのステーキ200g",
+          "price": 2280
+        },
+        {
+          "name": "地中海のアクアパッツァ",
+          "price": 2680
+        },
+        {
+          "name": "マルゲリータ",
+          "price": 1380
+        },
+        {
+          "name": "ウニと渡りがにのクリームパスタ",
+          "price": 2068
+        },
+        {
+          "name": "ラクレットチーズの石焼きリゾット",
+          "price": 1023
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "trattoria イタリアン SATOMI fooding 秋葉原1号店 公式サイト",
+      "sourceUrl": "https://satomifooding.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 45,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "trattoria イタリアン SATOMI fooding 秋葉原1号店 公式サイト",
+      "sourceUrl": "https://satomifooding.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 698,
@@ -17690,7 +19541,38 @@
       "個室",
       "電気街"
     ],
-    "access": "東京メトロ丸ノ内線 淡路町駅 徒歩3分 / JR秋葉原駅 電気街口 徒歩6分"
+    "access": "東京メトロ丸ノ内線 淡路町駅 徒歩3分 / JR秋葉原駅 電気街口 徒歩6分",
+    "menu": {
+      "items": [
+        {
+          "name": "担々麺",
+          "price": 1200,
+          "note": "ランチ"
+        },
+        {
+          "name": "チーズ担々麺",
+          "price": 1300,
+          "note": "ランチ"
+        },
+        {
+          "name": "麻婆豆腐飯",
+          "price": 1050,
+          "note": "ランチ"
+        },
+        {
+          "name": "油淋鶏",
+          "price": 1200
+        },
+        {
+          "name": "大海老のチリソース",
+          "price": 1880
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "FURON SAIKAN（福龍菜館） 公式サイト",
+      "sourceUrl": "https://furonsaikan-chinese.com/lunch/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 700,
@@ -17860,7 +19742,51 @@
     "tags": [
       "昭和通り",
       "深夜営業"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "伝串ピラミッド 小ピラミッド",
+          "price": 330
+        },
+        {
+          "name": "伝串ピラミッド 中ピラミッド",
+          "price": 550
+        },
+        {
+          "name": "鶏刺し",
+          "price": 658
+        },
+        {
+          "name": "鶏のピリ辛ゴリゴリ炙り",
+          "price": 548
+        },
+        {
+          "name": "どて煮",
+          "price": 328
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "新時代44 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://shinjidai44-akiba2.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 224,
+      "smoking": "分煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "sourceLabel": "新時代44 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://shinjidai44-akiba2.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 705,
@@ -17933,7 +19859,51 @@
       "電気街"
     ],
     "access": "JR秋葉原駅 電気街口 目の前",
-    "closed": "無休"
+    "closed": "無休",
+    "menu": {
+      "items": [
+        {
+          "name": "伝串ピラミッド 小ピラミッド",
+          "price": 330
+        },
+        {
+          "name": "伝串ピラミッド 中ピラミッド",
+          "price": 550
+        },
+        {
+          "name": "とり刺しユッケ",
+          "price": 528
+        },
+        {
+          "name": "つくね串",
+          "price": 198
+        },
+        {
+          "name": "生ごぼう天",
+          "price": 418
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "新時代 秋葉原電気街口店 公式サイト",
+      "sourceUrl": "https://shinjidai-akihabaradenkigai.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 110,
+      "smoking": "分煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "sourceLabel": "新時代 秋葉原電気街口店 公式サイト",
+      "sourceUrl": "https://shinjidai-akihabaradenkigai.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 707,
@@ -17964,7 +19934,35 @@
     },
     "tags": [
       "岩本町"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "あさりとイカのトマトバジル スープパスタ",
+          "price": 1078,
+          "priceFrom": true
+        },
+        {
+          "name": "海老とアボカドのバジルソース 生パスタ",
+          "price": 968,
+          "priceFrom": true
+        },
+        {
+          "name": "たっぷり野菜のボロネーゼ",
+          "price": 935,
+          "priceFrom": true
+        },
+        {
+          "name": "ナスとベーコンのトマトソース",
+          "price": 935,
+          "priceFrom": true
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "プロント 秋葉原駅北口店 公式サイト",
+      "sourceUrl": "https://www.pronto.co.jp/cafe/cafefood/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 708,
@@ -18228,7 +20226,34 @@
     },
     "tags": [
       "昭和通り"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "富倉そば（十割）",
+          "price": 1300
+        },
+        {
+          "name": "もり（九割）",
+          "price": 880
+        },
+        {
+          "name": "鴨せいろ",
+          "price": 1600
+        },
+        {
+          "name": "天然海老天せいろ",
+          "price": 2000
+        },
+        {
+          "name": "辛味大根そば",
+          "price": 1100
+        }
+      ],
+      "sourceLabel": "つなぎ庵 秋葉原店 公式サイト",
+      "sourceUrl": "https://tsunagian.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 718,
@@ -18382,7 +20407,20 @@
       "電気街"
     ],
     "access": "東京メトロ銀座線 末広町駅1番出口 徒歩3分 / JR秋葉原駅 電気街口 徒歩9分",
-    "closed": "無休"
+    "closed": "無休",
+    "menu": {
+      "items": [
+        {
+          "name": "名物ビフテキ",
+          "price": 319,
+          "priceFrom": true
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "BEEF KITCHEN STAND 秋葉原電気街口店 公式サイト",
+      "sourceUrl": "https://beef-kitchen-stand-akihabaraeki-denkigaiguchi.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 723,
@@ -18511,7 +20549,26 @@
       "岩本町"
     ],
     "access": "JR秋葉原駅 昭和通り口 徒歩1分",
-    "closed": "無休"
+    "closed": "無休",
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 149,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "24時間 餃子酒場 秋葉原店 公式サイト",
+      "sourceUrl": "https://gyozasakaba-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 727,
@@ -18578,7 +20635,30 @@
       "つけ蕎麦",
       "ランチ",
       "日本酒"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "もり蕎麦 220g",
+          "price": 510
+        },
+        {
+          "name": "鶏玉つけ蕎麦 330g たぬき（冷）",
+          "price": 680
+        },
+        {
+          "name": "とろろつけ蕎麦 330g（温・冷）",
+          "price": 700
+        },
+        {
+          "name": "極み出汁 咖喱南蛮蕎麦 辛口 220g（温汁）",
+          "price": 850
+        }
+      ],
+      "sourceLabel": "神田 つけ蕎麦 わびすけ 公式サイト",
+      "sourceUrl": "https://kandawabisuke.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 729,
@@ -18788,7 +20868,43 @@
       "大衆酒場",
       "昭和通り"
     ],
-    "access": "JR秋葉原駅 昭和通り口 徒歩5〜6分"
+    "access": "JR秋葉原駅 昭和通り口 徒歩5〜6分",
+    "menu": {
+      "items": [
+        {
+          "name": "黄金のチキン南蛮",
+          "price": 638
+        },
+        {
+          "name": "殻ごと食べるうずら串",
+          "price": 220
+        },
+        {
+          "name": "和牛ホルモン鉄板焼き",
+          "price": 968
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "大衆串酒場 陽葵 公式サイト",
+      "sourceUrl": "https://himari-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 24,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": false,
+      "wifi": true,
+      "sourceLabel": "大衆串酒場 陽葵 公式サイト",
+      "sourceUrl": "https://himari-akihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 736,
@@ -19037,7 +21153,19 @@
     },
     "tags": [
       "昭和通り"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "名物「ビフテキ」50g",
+          "price": 319
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ビーフキッチンスタンド アパホテル秋葉原店 公式サイト",
+      "sourceUrl": "https://beef-kitchen-stand-apahotel-akihabara.com/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 745,
@@ -19106,7 +21234,25 @@
     "closed": "無休",
     "aliases": [
       "三蔵 秋葉原店"
-    ]
+    ],
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 220,
+      "smoking": "分煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "個室居酒屋 炭火焼き鳥＆漁港直送鮮魚 三蔵 秋葉原店 公式サイト",
+      "sourceUrl": "https://sanzoakihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 747,
@@ -19282,6 +21428,29 @@
       "width": 1,
       "height": 1,
       "sourceUrl": "https://journeyxjourney.world/wp-content/uploads/2025/08/2025%E5%B9%B4%E6%9C%AC%E5%BA%97%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-1024x724.jpg"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "世界のおつまみ3種盛り合わせ",
+          "price": 980
+        },
+        {
+          "name": "サボテンのピクルス＆チチャロン",
+          "price": 880
+        },
+        {
+          "name": "自家製燻製ジャム＆スナック",
+          "price": 780
+        },
+        {
+          "name": "サムライポテトフライ",
+          "price": 680
+        }
+      ],
+      "sourceLabel": "秋葉原旅食ダイニングJourney×Journey 公式サイト",
+      "sourceUrl": "https://journeyxjourney.world/menu/food/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -19487,7 +21656,52 @@
       "炭火焼き 炎蔵 秋葉原店",
       "炎蔵",
       "炎蔵 秋葉原店"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "黒豚角煮",
+          "price": 748
+        },
+        {
+          "name": "明太玉子焼き",
+          "price": 858
+        },
+        {
+          "name": "炙り明太子",
+          "price": 748
+        },
+        {
+          "name": "玉子焼き",
+          "price": 638
+        },
+        {
+          "name": "梅水晶",
+          "price": 638
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004661049/food/",
+      "sourceUpdated": "2026-10-30",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 150,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004661049/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 765,
@@ -19523,7 +21737,53 @@
     "closed": "日曜",
     "aliases": [
       "楽酒屋 ごえん"
-    ]
+    ],
+    "menu": {
+      "items": [
+        {
+          "name": "もも黒焼き",
+          "price": 990
+        },
+        {
+          "name": "むねタタキ",
+          "price": 968
+        },
+        {
+          "name": "知覧鶏のタタキ2種盛り",
+          "price": 990
+        },
+        {
+          "name": "いぶりがっこポテサラ",
+          "price": 660
+        },
+        {
+          "name": "イカわたルイベ",
+          "price": 682
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "楽酒屋 ごえん 秋葉原店 公式サイト",
+      "sourceUrl": "https://goenakihabara.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 16,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "楽酒屋 ごえん 秋葉原店 公式サイト",
+      "sourceUrl": "https://goenakihabara.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 766,
@@ -19828,6 +22088,54 @@
       "height": 600,
       "sourceLabel": "全国銘酒 しゃかりき 秋葉原店 公式サイト",
       "sourceUrl": "https://shakariki-akb.owst.jp/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "おでん5種盛り合わせ",
+          "price": 1000
+        },
+        {
+          "name": "大根",
+          "price": 280,
+          "note": "人気No.1のおでん種"
+        },
+        {
+          "name": "牛すじ",
+          "price": 350,
+          "note": "人気No.3のおでん種"
+        },
+        {
+          "name": "本日のお刺身3点盛り合わせ",
+          "price": 1580
+        },
+        {
+          "name": "おまかせ寿司6貫盛り合わせ",
+          "price": 1260
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "全国銘酒 しゃかりき 秋葉原店 公式サイト",
+      "sourceUrl": "https://shakariki-akb.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 42,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "全国銘酒 しゃかりき 秋葉原店 公式サイト",
+      "sourceUrl": "https://shakariki-akb.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -21729,6 +24037,51 @@
       "sourceLabel": "楽天ぐるなび 店舗提供写真",
       "sourceUrl": "https://r.gnavi.co.jp/ggjs513/",
       "copyrightRisk": true
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "【名物】キンカンつくね",
+          "price": 328
+        },
+        {
+          "name": "骨ぬき手羽",
+          "price": 328
+        },
+        {
+          "name": "超ホロホロの骨付き茹でトン 1本",
+          "price": 328
+        },
+        {
+          "name": "肉刺し4種ユッケ",
+          "price": 1089
+        },
+        {
+          "name": "とろたくおはぎ",
+          "price": 988
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004723900/",
+      "sourceUpdated": "2026-12-20",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 90,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004723900/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -22657,6 +25010,33 @@
       "height": 520,
       "sourceLabel": "順順餃子房 公式サイト",
       "sourceUrl": "http://junjungyouza.com/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "四川坦々麺",
+          "price": 935
+        },
+        {
+          "name": "四川マーボー豆腐",
+          "price": 880
+        },
+        {
+          "name": "揚げ鶏もも肉の油淋ソースがけ",
+          "price": 880
+        },
+        {
+          "name": "黒酢酢豚",
+          "price": 990
+        },
+        {
+          "name": "五目チャーハン",
+          "price": 880
+        }
+      ],
+      "sourceLabel": "順順餃子房 秋葉原2号店 公式サイト",
+      "sourceUrl": "http://junjungyouza.com/alacarte/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -22697,6 +25077,33 @@
       "height": 520,
       "sourceLabel": "順順餃子房 公式サイト",
       "sourceUrl": "http://junjungyouza.com/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "四川坦々麺",
+          "price": 935
+        },
+        {
+          "name": "四川マーボー豆腐",
+          "price": 880
+        },
+        {
+          "name": "揚げ鶏もも肉の油淋ソースがけ",
+          "price": 880
+        },
+        {
+          "name": "黒酢酢豚",
+          "price": 990
+        },
+        {
+          "name": "五目チャーハン",
+          "price": 880
+        }
+      ],
+      "sourceLabel": "順順餃子房 秋葉原本店 公式サイト",
+      "sourceUrl": "http://junjungyouza.com/alacarte/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -22776,6 +25183,40 @@
       "height": 600,
       "sourceLabel": "SATOMI 秋葉原2号店 公式サイト",
       "sourceUrl": "https://meatbar-satomi.owst.jp/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "ブラータチーズの生ハムトマト",
+          "price": 1738
+        },
+        {
+          "name": "生ハムビスマルク",
+          "price": 1848
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "スパニッシュ＆イタリアン SATOMI 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://meatbar-satomi.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 45,
+      "smoking": "全席禁煙",
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "スパニッシュ＆イタリアン SATOMI 秋葉原2号店 公式サイト",
+      "sourceUrl": "https://meatbar-satomi.owst.jp/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -23044,6 +25485,23 @@
       "sourceLabel": "ホットペッパーグルメ",
       "sourceUrl": "https://www.hotpepper.jp/strJ001264711/",
       "copyrightRisk": true
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 50,
+      "smoking": "分煙",
+      "privateRoom": false,
+      "payment": [
+        "現金のみ"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001264711/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -23170,6 +25628,55 @@
       "sourceLabel": "楽天ぐるなび 店舗提供写真",
       "sourceUrl": "https://r.gnavi.co.jp/rswfeabx0000/",
       "copyrightRisk": true
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "牛肉麺",
+          "price": 1320,
+          "note": "牛すじ煮込み120g入り"
+        },
+        {
+          "name": "魯肉和え麺",
+          "price": 1210
+        },
+        {
+          "name": "四川担々麺",
+          "price": 880
+        },
+        {
+          "name": "汁無し四川担々麺",
+          "price": 880
+        },
+        {
+          "name": "油淋鶏丼",
+          "price": 850
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004026670/food/",
+      "sourceUpdated": "2026-07-26",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "1501〜2000円"
+      },
+      "seats": 42,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004026670/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -23211,6 +25718,53 @@
       "sourceLabel": "楽天ぐるなび 店舗提供写真",
       "sourceUrl": "https://r.gnavi.co.jp/ggjs512/",
       "copyrightRisk": true
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "超ホロホロの茹でタン（1枚）",
+          "price": 638
+        },
+        {
+          "name": "国産鶏の肉汁焼き",
+          "price": 1408,
+          "note": "焼き上がりまで20分以上"
+        },
+        {
+          "name": "呑める餃子（6個）",
+          "price": 528
+        },
+        {
+          "name": "鮭といくらのわっぱ飯",
+          "price": 1980
+        },
+        {
+          "name": "つむぎ堂のポテサラ",
+          "price": 605
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004723899/",
+      "sourceUpdated": "2026-12-21",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "3001〜4000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 70,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004723899/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -23294,6 +25848,33 @@
       "height": 480,
       "sourceLabel": "肉アバンギャルド 公式サイト",
       "sourceUrl": "https://meat-avantgarde.com/info"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "前菜盛り合わせ",
+          "price": 1848
+        },
+        {
+          "name": "肉屋のスモーキーポテサラ",
+          "price": 539
+        },
+        {
+          "name": "やまと豚ソーセージ3種盛り",
+          "price": 935
+        },
+        {
+          "name": "生ハム特盛り",
+          "price": 1408
+        },
+        {
+          "name": "肉詰めマッシュルームのアヒージョ",
+          "price": 858
+        }
+      ],
+      "sourceLabel": "暴走熟成肉庫 肉アバンギャルド 公式サイト",
+      "sourceUrl": "https://meat-avantgarde.com/menu",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -24472,7 +27053,26 @@
       "但馬屋 ヨドバシアキバ店"
     ],
     "lat": 35.698339,
-    "lng": 139.774762
+    "lng": 139.774762,
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 66,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000051697/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 914,
@@ -24503,7 +27103,50 @@
       "魚河岸 おに平"
     ],
     "lat": 35.703136,
-    "lng": 139.770145
+    "lng": 139.770145,
+    "menu": {
+      "items": [
+        {
+          "name": "天ぷら盛合せ",
+          "price": 1680
+        },
+        {
+          "name": "刺身三点盛り",
+          "price": 1480
+        },
+        {
+          "name": "おまかせにぎり（5貫）",
+          "price": 980
+        },
+        {
+          "name": "縞ほっけ焼き半身",
+          "price": 980
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000115784/food/",
+      "sourceUpdated": "2026-12-07",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 86,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000115784/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 915,
@@ -24534,7 +27177,56 @@
       "リンハウス"
     ],
     "lat": 35.703724,
-    "lng": 139.771359
+    "lng": 139.771359,
+    "menu": {
+      "items": [
+        {
+          "name": "有頭海老の辛味香り炒め",
+          "price": 1078
+        },
+        {
+          "name": "牛肉の芽のスパイシー炒め",
+          "price": 1298
+        },
+        {
+          "name": "麻婆豆腐",
+          "price": 825,
+          "note": "ランチ"
+        },
+        {
+          "name": "四川担担麺+半ライス",
+          "price": 858,
+          "note": "ランチ"
+        },
+        {
+          "name": "豚ヒレ肉の黒胡椒炒め",
+          "price": 935,
+          "note": "ランチ"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "本格中華居酒屋 リンハウス 秋葉原店 公式サイト",
+      "sourceUrl": "https://rinhouse.owst.jp/lunches",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 45,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "本格中華居酒屋 リンハウス 秋葉原店 公式サイト",
+      "sourceUrl": "https://rinhouse.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 916,
@@ -24563,7 +27255,56 @@
       "銀蔵 秋葉原別館"
     ],
     "lat": 35.697983,
-    "lng": 139.777608
+    "lng": 139.777608,
+    "menu": {
+      "items": [
+        {
+          "name": "サバの太巻き",
+          "price": 1580
+        },
+        {
+          "name": "自家製イカメンチカツ",
+          "price": 680
+        },
+        {
+          "name": "五点盛り",
+          "price": 2980,
+          "note": "2〜3名向け"
+        },
+        {
+          "name": "海鮮ロール 1本",
+          "price": 1880
+        },
+        {
+          "name": "厚揚げのねぎ味噌焼き",
+          "price": 430
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000631857/",
+      "sourceUpdated": "2026-12-09",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 80,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000631857/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 917,
@@ -24761,7 +27502,34 @@
       "Darts UP"
     ],
     "lat": 35.697649,
-    "lng": 139.774502
+    "lng": 139.774502,
+    "menu": {
+      "items": [
+        {
+          "name": "UP名物タコライス",
+          "price": 900
+        },
+        {
+          "name": "UPオリジナルピッツァ",
+          "price": 900
+        },
+        {
+          "name": "マルゲリータ",
+          "price": 800
+        },
+        {
+          "name": "スパイシードライカレー",
+          "price": 900
+        },
+        {
+          "name": "オムライス",
+          "price": 900
+        }
+      ],
+      "sourceLabel": "Darts UP 秋葉原 公式サイト",
+      "sourceUrl": "https://dartsup.co.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 923,
@@ -24793,7 +27561,55 @@
       "Laffine"
     ],
     "lat": 35.698562,
-    "lng": 139.776263
+    "lng": 139.776263,
+    "menu": {
+      "items": [
+        {
+          "name": "茄子とほうれん草のボロネーゼ",
+          "price": 1650
+        },
+        {
+          "name": "アボガドディップ",
+          "price": 770
+        },
+        {
+          "name": "マルゲリータ",
+          "price": 2090
+        },
+        {
+          "name": "ローストビーフ丼",
+          "price": 1380,
+          "note": "ランチ"
+        },
+        {
+          "name": "アボカドチーズタコライス",
+          "price": 980,
+          "note": "ランチ"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001051306/",
+      "sourceUpdated": "2026-10-03",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 80,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001051306/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 924,
@@ -24818,7 +27634,53 @@
       "昭和通り"
     ],
     "lat": 35.697331,
-    "lng": 139.77681
+    "lng": 139.77681,
+    "menu": {
+      "items": [
+        {
+          "name": "和牛イチボ",
+          "price": 2530
+        },
+        {
+          "name": "上タン塩",
+          "price": 2178
+        },
+        {
+          "name": "和牛カルビ",
+          "price": 1485
+        },
+        {
+          "name": "和牛上ハラミ",
+          "price": 1738
+        },
+        {
+          "name": "ハラミ",
+          "price": 1430
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001145310/food/",
+      "sourceUpdated": "2025-07-08",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 24,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001145310/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 925,
@@ -24849,7 +27711,56 @@
       "CRAFT BEER TAP"
     ],
     "lat": 35.698879,
-    "lng": 139.774731
+    "lng": 139.774731,
+    "menu": {
+      "items": [
+        {
+          "name": "オリジナル フライドチキン",
+          "price": 880
+        },
+        {
+          "name": "フィッシュ＆チップス Sサイズ",
+          "price": 1680
+        },
+        {
+          "name": "グリルソーセージ3種盛り合わせ",
+          "price": 2980
+        },
+        {
+          "name": "スペアリブのオーブン焼き",
+          "price": 1980
+        },
+        {
+          "name": "名物！ローストビーフ丼",
+          "price": 1408,
+          "note": "ランチ"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001161849/",
+      "sourceUpdated": "2025-12-04",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1501〜2000円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 58,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001161849/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 926,
@@ -24879,7 +27790,24 @@
       "凛や"
     ],
     "lat": 35.699013,
-    "lng": 139.774765
+    "lng": 139.774765,
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "1001〜1500円"
+      },
+      "seats": 44,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001164074/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 927,
@@ -24907,7 +27835,27 @@
       "ミスター焼肉"
     ],
     "lat": 35.703835,
-    "lng": 139.772374
+    "lng": 139.772374,
+    "menu": {
+      "items": [
+        {
+          "name": "ぶ厚いタン",
+          "price": 3608
+        },
+        {
+          "name": "ぶ厚いハラミ",
+          "price": 3608
+        },
+        {
+          "name": "ぶ厚いヒレ",
+          "price": 3938
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ミスター焼肉 秋葉原 公式サイト",
+      "sourceUrl": "https://misteryakiniku.com/english-menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 928,
@@ -24937,7 +27885,25 @@
       "ミートガーデン"
     ],
     "lat": 35.698606,
-    "lng": 139.778418
+    "lng": 139.778418,
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 65,
+      "smoking": "全席禁煙",
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001224790/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 929,
@@ -24966,7 +27932,47 @@
       "さけぶた"
     ],
     "lat": 35.697752,
-    "lng": 139.775069
+    "lng": 139.775069,
+    "menu": {
+      "items": [
+        {
+          "name": "炙りチャーシュー",
+          "price": 605
+        },
+        {
+          "name": "絶品もつ煮込み",
+          "price": 473
+        },
+        {
+          "name": "本日のネギまみれ刺し",
+          "price": 583
+        },
+        {
+          "name": "おまかせ串盛り（3本）",
+          "price": 550
+        },
+        {
+          "name": "ネギレバ",
+          "price": 220
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "立ち呑み 串焼き さけときどきぶた 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://tatinomisaketokidokibuta.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 25,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "kids": false,
+      "sourceLabel": "立ち呑み 串焼き さけときどきぶた 秋葉原駅前店 公式サイト",
+      "sourceUrl": "https://tatinomisaketokidokibuta.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 930,
@@ -25028,7 +28034,53 @@
       "肉寿司"
     ],
     "lat": 35.700306,
-    "lng": 139.774074
+    "lng": 139.774074,
+    "menu": {
+      "items": [
+        {
+          "name": "名物！！さしとろ",
+          "price": 1089
+        },
+        {
+          "name": "肉おでん盛り合わせ（1人前）",
+          "price": 1380
+        },
+        {
+          "name": "和牛トロかるび",
+          "price": 319
+        },
+        {
+          "name": "赤身四種盛り合わせ",
+          "price": 850
+        },
+        {
+          "name": "塩ユッケ握り",
+          "price": 380
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "秋葉原 肉寿司 公式サイト",
+      "sourceUrl": "https://akihabara-nikuzushi.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 78,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "秋葉原 肉寿司 公式サイト",
+      "sourceUrl": "https://akihabara-nikuzushi.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 932,
@@ -25059,7 +28111,35 @@
       "PROOST TOKYO"
     ],
     "lat": 35.701137,
-    "lng": 139.771802
+    "lng": 139.771802,
+    "menu": {
+      "items": [
+        {
+          "name": "ソーセージ2種盛合わせ",
+          "price": 1628
+        },
+        {
+          "name": "本日の燻製3種盛り合わせ",
+          "price": 1188
+        },
+        {
+          "name": "ラクレットグリル",
+          "price": 1628
+        },
+        {
+          "name": "本日のパスタ",
+          "price": 1650
+        },
+        {
+          "name": "本日のリゾット",
+          "price": 1650
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "プロースト東京 ソーセージ&燻製バル 秋葉原店 公式サイト",
+      "sourceUrl": "https://proost-tokyo-akihabara.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 933,
@@ -25090,7 +28170,36 @@
       "チョキチョキ"
     ],
     "lat": 35.698363,
-    "lng": 139.77661
+    "lng": 139.77661,
+    "menu": {
+      "items": [
+        {
+          "name": "極上 白レバー",
+          "price": 242
+        },
+        {
+          "name": "自慢のもも",
+          "price": 275
+        },
+        {
+          "name": "自慢のねぎま",
+          "price": 275
+        },
+        {
+          "name": "つくね",
+          "price": 275,
+          "note": "数量限定"
+        },
+        {
+          "name": "ふりそで",
+          "price": 352
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "鶏喜鶏喜 公式サイト",
+      "sourceUrl": "https://chokichoki-akihabara.com/menu/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 934,
@@ -25121,7 +28230,26 @@
       "Armonica"
     ],
     "lat": 35.698632,
-    "lng": 139.775781
+    "lng": 139.775781,
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 20,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ001280224/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 935,
@@ -25160,6 +28288,30 @@
       "height": 311,
       "sourceLabel": "とりいちず 公式サイト",
       "sourceUrl": "https://toriichizu.net/shoplist/1201/"
+    },
+    "menu": {
+      "items": [
+        {
+          "name": "名物 秘伝かわ串 1本",
+          "price": 109
+        },
+        {
+          "name": "秘伝の骨付鳥（なし／基本／辛）",
+          "price": 1089
+        },
+        {
+          "name": "秘伝のでか鶏唐揚げ 1個",
+          "price": 197
+        },
+        {
+          "name": "秘伝のでか鶏唐揚げチキン南蛮風",
+          "price": 219
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "大衆居酒屋 とりいちず 秋葉原昭和通り店 公式サイト",
+      "sourceUrl": "https://toriichizu.net/food/",
+      "checkedAt": "2026-12-31"
     }
   },
   {
@@ -25189,7 +28341,25 @@
       "カフェメニュー"
     ],
     "lat": 35.70173,
-    "lng": 139.771338
+    "lng": 139.771338,
+    "facilities": {
+      "budget": {
+        "lunch": "1501〜2000円",
+        "dinner": "1501〜2000円"
+      },
+      "seats": 12,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "cafe MENU 公式サイト",
+      "sourceUrl": "https://cafeandbar-menu.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 937,
@@ -25218,7 +28388,53 @@
       "串治郎"
     ],
     "lat": 35.698361,
-    "lng": 139.775172
+    "lng": 139.775172,
+    "menu": {
+      "items": [
+        {
+          "name": "ネギトロなめろう",
+          "price": 748
+        },
+        {
+          "name": "サーモンアボカド",
+          "price": 748
+        },
+        {
+          "name": "鶏皮ポン酢",
+          "price": 638
+        },
+        {
+          "name": "玉子焼き",
+          "price": 638
+        },
+        {
+          "name": "ボイル甘海老",
+          "price": 748
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003451180/food/",
+      "sourceUpdated": "2026-10-29",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 140,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003451180/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 938,
@@ -25279,7 +28495,35 @@
       "R.C.ARMS"
     ],
     "lat": 35.69876,
-    "lng": 139.772277
+    "lng": 139.772277,
+    "menu": {
+      "items": [
+        {
+          "name": "フィッシュ＆チップス R.C.スタイル",
+          "price": 1580
+        },
+        {
+          "name": "シェパーズパイ",
+          "price": 880
+        },
+        {
+          "name": "スプリングチキン トリュフとキノコのソース",
+          "price": 1680
+        },
+        {
+          "name": "ブラータチーズとトマトのカプレーゼ",
+          "price": 1680
+        },
+        {
+          "name": "キャロットケーキ クリームフロスティング",
+          "price": 900
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "THE R.C.ARMS 秋葉原店 公式サイト",
+      "sourceUrl": "https://www.dynacjapan.com/brands/the-rc-arms/shops/akihabara/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 940,
@@ -25349,7 +28593,51 @@
       "タン治郎"
     ],
     "lat": 35.697844,
-    "lng": 139.774473
+    "lng": 139.774473,
+    "menu": {
+      "items": [
+        {
+          "name": "【名物】大蛤の出汁しゃぶしゃぶ",
+          "price": 1860
+        },
+        {
+          "name": "出汁たっぷり だし巻き玉子",
+          "price": 979
+        },
+        {
+          "name": "藁香る 具材入りだし巻き玉子",
+          "price": 1089
+        },
+        {
+          "name": "牛タン串",
+          "price": 2178
+        },
+        {
+          "name": "とろける和牛の贅沢月見ユッケ",
+          "price": 2178
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003533168/food/",
+      "sourceUpdated": "2026-11-21",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "2001〜3000円"
+      },
+      "seats": 120,
+      "smoking": "全席喫煙可",
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003533168/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 942,
@@ -25378,7 +28666,55 @@
       "火の玉"
     ],
     "lat": 35.698975,
-    "lng": 139.774692
+    "lng": 139.774692,
+    "menu": {
+      "items": [
+        {
+          "name": "海鮮スンドゥブ定食",
+          "price": 1749
+        },
+        {
+          "name": "牛ハラミ＆牛カルビ丼",
+          "price": 1859
+        },
+        {
+          "name": "ビビンバ",
+          "price": 1309
+        },
+        {
+          "name": "牛カルビ丼",
+          "price": 1529
+        },
+        {
+          "name": "豚カルビサムギョプサル定食",
+          "price": 1859
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003559638/",
+      "sourceUpdated": "2026-07-27",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "1501〜2000円"
+      },
+      "seats": 38,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003559638/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 943,
@@ -25409,7 +28745,53 @@
       "もんじゃ おしかつ"
     ],
     "lat": 35.699351,
-    "lng": 139.769598
+    "lng": 139.769598,
+    "menu": {
+      "items": [
+        {
+          "name": "皿なんこつもんじゃ",
+          "price": 1430
+        },
+        {
+          "name": "おしかつ特製メガもんじゃ",
+          "price": 2980,
+          "note": "大人数向けのメガサイズ"
+        },
+        {
+          "name": "手仕込みカレーもんじゃ",
+          "price": 1630
+        },
+        {
+          "name": "ミックス玉",
+          "price": 1850
+        },
+        {
+          "name": "あんこ巻き",
+          "price": 860
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003624816/food/",
+      "sourceUpdated": "2026-10-01",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 52,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": false,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003624816/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 944,
@@ -25439,7 +28821,26 @@
       "ワールドエンド"
     ],
     "lat": 35.700819,
-    "lng": 139.771598
+    "lng": 139.771598,
+    "facilities": {
+      "budget": {
+        "lunch": "3001〜4000円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 18,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003693537/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 945,
@@ -25468,7 +28869,56 @@
       "もとやま"
     ],
     "lat": 35.698523,
-    "lng": 139.777705
+    "lng": 139.777705,
+    "menu": {
+      "items": [
+        {
+          "name": "弁慶～べんけい～",
+          "price": 4928,
+          "note": "人気の肉7種の盛り合わせ"
+        },
+        {
+          "name": "神龍 ～神戸牛のドラゴンカルビ～",
+          "price": 4378,
+          "note": "数量限定"
+        },
+        {
+          "name": "シャトーミスジ",
+          "price": 3608,
+          "note": "秋葉原店限定"
+        },
+        {
+          "name": "特上タン",
+          "price": 3278
+        },
+        {
+          "name": "厚切りタン",
+          "price": 2948
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003916598/food/",
+      "sourceUpdated": "2026-09-17",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "5001〜6000円"
+      },
+      "seats": 56,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003916598/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 946,
@@ -25527,7 +28977,31 @@
       "牛兵衛 ヨドバシAkiba店"
     ],
     "lat": 35.698971,
-    "lng": 139.774683
+    "lng": 139.774683,
+    "menu": {
+      "items": [
+        {
+          "name": "お昼の焼肉会席 信濃",
+          "price": 4180
+        },
+        {
+          "name": "お昼の焼肉会席 富士",
+          "price": 5280
+        },
+        {
+          "name": "石焼ビビンバ＆チヂミランチ",
+          "price": 1540
+        },
+        {
+          "name": "焼肉石焼ビビンバ＆チヂミランチ",
+          "price": 1680
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "牛兵衛 寿庵 ヨドバシAkiba店 公式サイト",
+      "sourceUrl": "https://gyubei-jyuan-akiba.com/lunch/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 948,
@@ -25556,7 +29030,55 @@
       "なんくるないさー"
     ],
     "lat": 35.698971,
-    "lng": 139.774683
+    "lng": 139.774683,
+    "menu": {
+      "items": [
+        {
+          "name": "ゴーヤチャンプルー",
+          "price": 935
+        },
+        {
+          "name": "プチプチ海ぶどう",
+          "price": 968
+        },
+        {
+          "name": "沖縄前菜5種盛プレート",
+          "price": 1320
+        },
+        {
+          "name": "なんくるラッキー定食",
+          "price": 1848,
+          "note": "ランチ"
+        },
+        {
+          "name": "揚げたて！サーターアンダギー",
+          "price": 308
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003943002/food/",
+      "sourceUpdated": "2026-12-16",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 60,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003943002/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 949,
@@ -25585,7 +29107,55 @@
       "すしわさび"
     ],
     "lat": 35.698971,
-    "lng": 139.774683
+    "lng": 139.774683,
+    "menu": {
+      "items": [
+        {
+          "name": "寿司屋が本気で作るツナサンド（フルサイズ）",
+          "price": 880
+        },
+        {
+          "name": "伝統のびっくりネギトロ",
+          "price": 880
+        },
+        {
+          "name": "びっくりサーモン",
+          "price": 880
+        },
+        {
+          "name": "すしわさびのバラちらし",
+          "price": 1848,
+          "note": "ランチ"
+        },
+        {
+          "name": "海鮮ユッケ",
+          "price": 1100
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003943003/",
+      "sourceUpdated": "2026-11-17",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 34,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003943003/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 950,
@@ -25614,7 +29184,25 @@
       "葵"
     ],
     "lat": 35.700369,
-    "lng": 139.77676
+    "lng": 139.77676,
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 27,
+      "smoking": "全席禁煙",
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003958498/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 951,
@@ -25674,7 +29262,55 @@
       "木村屋本店"
     ],
     "lat": 35.696408,
-    "lng": 139.775132
+    "lng": 139.775132,
+    "menu": {
+      "items": [
+        {
+          "name": "博多もつ鍋 こだわりの塩",
+          "price": 1780
+        },
+        {
+          "name": "博多もつ鍋 濃厚味噌",
+          "price": 1780
+        },
+        {
+          "name": "名物！熊本直送 馬刺し",
+          "price": 2068
+        },
+        {
+          "name": "揚げ焼き餃子 6個 かぼす胡椒",
+          "price": 638
+        },
+        {
+          "name": "特製ちゃんぽん麺",
+          "price": 528
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004005024/food/",
+      "sourceUpdated": "2026-11-19",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 40,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004005024/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 953,
@@ -25700,7 +29336,55 @@
       "昭和通り"
     ],
     "lat": 35.697961,
-    "lng": 139.779947
+    "lng": 139.779947,
+    "menu": {
+      "items": [
+        {
+          "name": "角煮（毛沢東が愛した角煮）",
+          "price": 1480
+        },
+        {
+          "name": "湖南風燻製鴨和え（辛）",
+          "price": 1080
+        },
+        {
+          "name": "牛肉の湖南風炒め（辛）",
+          "price": 1680
+        },
+        {
+          "name": "白身魚の四川風煮込み",
+          "price": 1580
+        },
+        {
+          "name": "エビマヨネーズ",
+          "price": 1280
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004026196/",
+      "sourceUpdated": "2025-03-19",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "1501〜2000円"
+      },
+      "seats": 50,
+      "smoking": "分煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004026196/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 954,
@@ -25731,7 +29415,55 @@
       "FRESCA"
     ],
     "lat": 35.697773,
-    "lng": 139.771473
+    "lng": 139.771473,
+    "menu": {
+      "items": [
+        {
+          "name": "オリジナルオムライス",
+          "price": 1450,
+          "note": "ふわとろ卵と濃厚デミグラスソース"
+        },
+        {
+          "name": "生ハムとキノコのスパゲッティ",
+          "price": 1470
+        },
+        {
+          "name": "フレスカ弁当（スープ付）",
+          "price": 1770
+        },
+        {
+          "name": "豚の生姜焼き丼（スープ付）",
+          "price": 1550
+        },
+        {
+          "name": "シーフードドリア",
+          "price": 1520
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "東京カフェレストラン フレスカ 公式サイト",
+      "sourceUrl": "https://fresca.owst.jp/",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 50,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "東京カフェレストラン フレスカ 公式サイト",
+      "sourceUrl": "https://fresca.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 955,
@@ -25761,7 +29493,54 @@
       "かぶと"
     ],
     "lat": 35.697742,
-    "lng": 139.774613
+    "lng": 139.774613,
+    "menu": {
+      "items": [
+        {
+          "name": "本鮪の断面刺し（腹）",
+          "price": 4378
+        },
+        {
+          "name": "本鮪の骨付き中落ち",
+          "price": 2178
+        },
+        {
+          "name": "本鮪大トロ陶板焼き",
+          "price": 1738
+        },
+        {
+          "name": "本鮪のネギトロだし巻き玉子",
+          "price": 1078
+        },
+        {
+          "name": "本鮪のレアカツ",
+          "price": 1078
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004090561/food/",
+      "sourceUpdated": "2026-11-01",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 100,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004090561/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 956,
@@ -25790,7 +29569,26 @@
       "JELLY JELLY CAFE"
     ],
     "lat": 35.698157,
-    "lng": 139.777262
+    "lng": 139.777262,
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 70,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004633693/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 957,
@@ -25819,7 +29617,54 @@
       "囲炉裏"
     ],
     "lat": 35.697905,
-    "lng": 139.774214
+    "lng": 139.774214,
+    "menu": {
+      "items": [
+        {
+          "name": "至高の宝石稲荷",
+          "price": 1980,
+          "note": "雲丹・いくら・海老・鰻をのせた創作稲荷寿司"
+        },
+        {
+          "name": "北陸鮮魚五種盛り",
+          "price": 2780
+        },
+        {
+          "name": "京風天ぷら盛り合わせ",
+          "price": 1580
+        },
+        {
+          "name": "京のおばんざい盛り合わせ",
+          "price": 780
+        },
+        {
+          "name": "あゆ一本",
+          "price": 858
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004634463/",
+      "sourceUpdated": "2026-10-27",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 40,
+      "smoking": "全席喫煙可",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004634463/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 958,
@@ -25848,7 +29693,45 @@
       "焼肉横丁 あきば"
     ],
     "lat": 35.69772,
-    "lng": 139.774513
+    "lng": 139.774513,
+    "menu": {
+      "items": [
+        {
+          "name": "お得五点盛り合わせ",
+          "price": 3278
+        },
+        {
+          "name": "キムチ三点盛り合わせ",
+          "price": 858
+        },
+        {
+          "name": "チョレギサラダ",
+          "price": 1012
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004634464/",
+      "sourceUpdated": "2026-08-05",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "2001〜3000円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 120,
+      "smoking": "全席喫煙可",
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004634464/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 959,
@@ -25878,7 +29761,56 @@
       "たかちほ"
     ],
     "lat": 35.698906,
-    "lng": 139.777056
+    "lng": 139.777056,
+    "menu": {
+      "items": [
+        {
+          "name": "チキン南蛮（三種の選べるソース）",
+          "price": 858
+        },
+        {
+          "name": "赤鶏のたたき",
+          "price": 1210
+        },
+        {
+          "name": "炭火焼の親子丼",
+          "price": 1078
+        },
+        {
+          "name": "冷や汁",
+          "price": 528
+        },
+        {
+          "name": "宮崎名物・チキン南蛮定食 もも",
+          "price": 1210,
+          "note": "ランチ"
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004678635/",
+      "sourceUpdated": "2026-10-23",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 18,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004678635/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 960,
@@ -25940,7 +29872,54 @@
       "バルデエスパーニャ"
     ],
     "lat": 35.698852,
-    "lng": 139.780162
+    "lng": 139.780162,
+    "menu": {
+      "items": [
+        {
+          "name": "フィッシュ・アンド・チップス",
+          "price": 800
+        },
+        {
+          "name": "ローストビーフ",
+          "price": 900
+        },
+        {
+          "name": "鴨寿司",
+          "price": 700
+        },
+        {
+          "name": "海老アヒージョ",
+          "price": 900
+        },
+        {
+          "name": "ポークステーキ",
+          "price": 800
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004699061/",
+      "sourceUpdated": "2026-09-17",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "3001〜4000円"
+      },
+      "seats": 50,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004699061/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 962,
@@ -25969,7 +29948,54 @@
       "グリルハウス"
     ],
     "lat": 35.698872,
-    "lng": 139.780054
+    "lng": 139.780054,
+    "menu": {
+      "items": [
+        {
+          "name": "フィッシュ・アンド・チップス",
+          "price": 800
+        },
+        {
+          "name": "ローストビーフ",
+          "price": 900
+        },
+        {
+          "name": "鴨寿司",
+          "price": 700
+        },
+        {
+          "name": "海老アヒージョ",
+          "price": 900
+        },
+        {
+          "name": "ポークステーキ",
+          "price": 800
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004699062/",
+      "sourceUpdated": "2026-09-17",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 50,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004699062/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 963,
@@ -25999,7 +30025,51 @@
       "肉まる"
     ],
     "lat": 35.70323,
-    "lng": 139.772379
+    "lng": 139.772379,
+    "menu": {
+      "items": [
+        {
+          "name": "自家製柔らか本格ローストビーフ",
+          "price": 1309
+        },
+        {
+          "name": "ワイキキ特製ローストチキン",
+          "price": 1210
+        },
+        {
+          "name": "エビとアボカドのブルスケッタ",
+          "price": 880
+        },
+        {
+          "name": "ソーセージの盛り合わせ",
+          "price": 1089
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004744876/",
+      "sourceUpdated": "2026-11-12",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 64,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004744876/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 964,
@@ -26028,7 +30098,52 @@
       "秋葉原 なおじん"
     ],
     "lat": 35.697489,
-    "lng": 139.776651
+    "lng": 139.776651,
+    "menu": {
+      "items": [
+        {
+          "name": "くじら刺し",
+          "price": 1180
+        },
+        {
+          "name": "牛すじ煮込み",
+          "price": 880
+        },
+        {
+          "name": "本マグロ 頬肉炙り",
+          "price": 1500
+        },
+        {
+          "name": "ギンダラ焼き",
+          "price": 1300
+        },
+        {
+          "name": "自家製つくねタレ焼き",
+          "price": 880
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "なおじん 公式サイト",
+      "sourceUrl": "https://akihabara-naojin.owst.jp/foods",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 35,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "なおじん 公式サイト",
+      "sourceUrl": "https://akihabara-naojin.owst.jp/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 965,
@@ -26088,7 +30203,31 @@
       "ビアポンバー GROVE"
     ],
     "lat": 35.701149,
-    "lng": 139.771826
+    "lng": 139.771826,
+    "menu": {
+      "items": [
+        {
+          "name": "マルゲリータ",
+          "price": 880
+        },
+        {
+          "name": "ナポリタン",
+          "price": 880
+        },
+        {
+          "name": "ロシアンたこ焼き",
+          "price": 660
+        },
+        {
+          "name": "揚げパスタ",
+          "price": 550
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ビアポンバー GROVE squad 秋葉原中央通店 公式サイト",
+      "sourceUrl": "https://www.global-grove.com/menu.html",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 967,
@@ -26119,7 +30258,53 @@
       "いろは 肉蕎麦"
     ],
     "lat": 35.698558,
-    "lng": 139.777119
+    "lng": 139.777119,
+    "menu": {
+      "items": [
+        {
+          "name": "角煮カツ",
+          "price": 1000
+        },
+        {
+          "name": "肉豆腐",
+          "price": 830
+        },
+        {
+          "name": "海老と野菜の天ぷら盛り合わせ",
+          "price": 980
+        },
+        {
+          "name": "まぐろ問屋厳選の中トロ",
+          "price": 950
+        },
+        {
+          "name": "いぶりがっこ",
+          "price": 650
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003560102/",
+      "sourceUpdated": "2026-12-09",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "4001〜5000円"
+      },
+      "seats": 24,
+      "smoking": "全席喫煙可",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003560102/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 968,
@@ -26148,7 +30333,52 @@
       "円らく"
     ],
     "lat": 35.697672,
-    "lng": 139.776823
+    "lng": 139.776823,
+    "menu": {
+      "items": [
+        {
+          "name": "十勝牧場直送 極上 牛トロ飯",
+          "price": 1200
+        },
+        {
+          "name": "京湯葉の春巻き",
+          "price": 860
+        },
+        {
+          "name": "自家製塩辛盛合せ",
+          "price": 660
+        },
+        {
+          "name": "国産牛カイノミ",
+          "price": 825
+        },
+        {
+          "name": "円らくサラダ",
+          "price": 760
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004402822/",
+      "sourceUpdated": "2025-07-08",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "dinner": "4001〜5000円"
+      },
+      "seats": 60,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004402822/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 969,
@@ -26178,7 +30408,54 @@
       "チャイナ厨房 玉楼"
     ],
     "lat": 35.694527,
-    "lng": 139.775755
+    "lng": 139.775755,
+    "menu": {
+      "items": [
+        {
+          "name": "北京ダック（6枚）",
+          "price": 1980
+        },
+        {
+          "name": "エビチリ",
+          "price": 1180
+        },
+        {
+          "name": "豆苗の炒め",
+          "price": 980
+        },
+        {
+          "name": "よだれ鶏",
+          "price": 750
+        },
+        {
+          "name": "中華風牛肉の醤油煮込み",
+          "price": 880
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004744239/",
+      "sourceUpdated": "2026-12-04",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "501〜1000円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 50,
+      "smoking": "全席禁煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004744239/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 970,
@@ -26209,7 +30486,27 @@
       "BISTRO ZEXAL"
     ],
     "lat": 35.694786,
-    "lng": 139.770749
+    "lng": 139.770749,
+    "menu": {
+      "items": [
+        {
+          "name": "シャルキュトリー盛り合わせ",
+          "note": "生ハムやパテなどの前菜盛り"
+        },
+        {
+          "name": "牛タンのやわらかコンフィ"
+        },
+        {
+          "name": "肉４種の盛り合わせ"
+        },
+        {
+          "name": "肉屋のミートソース"
+        }
+      ],
+      "sourceLabel": "BISTRO ZEXAL 神田 公式サイト",
+      "sourceUrl": "https://zexal.tokyo/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 971,
@@ -26300,7 +30597,23 @@
       "鳥つね"
     ],
     "lat": 35.70398,
-    "lng": 139.772663
+    "lng": 139.772663,
+    "facilities": {
+      "budget": {
+        "dinner": "10001〜12000円"
+      },
+      "seats": 35,
+      "smoking": "分煙",
+      "privateRoom": false,
+      "payment": [
+        "クレジットカード"
+      ],
+      "kids": true,
+      "wifi": false,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ000243570/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 974,
@@ -26741,7 +31054,55 @@
       "LAVINO ラビーノ 秋葉原"
     ],
     "lat": 35.702861,
-    "lng": 139.775282
+    "lng": 139.775282,
+    "menu": {
+      "items": [
+        {
+          "name": "ローストビーフチーズフォンデュセット",
+          "price": 1400
+        },
+        {
+          "name": "牛赤身ステーキ",
+          "price": 1500
+        },
+        {
+          "name": "肉寿司盛り合わせ",
+          "price": 1400
+        },
+        {
+          "name": "ローストビーフ肉寿司",
+          "price": 780
+        },
+        {
+          "name": "エビとブロッコリーのアヒージョ",
+          "price": 1100
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003762773/",
+      "sourceUpdated": "2025-02-03",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "3001〜4000円"
+      },
+      "seats": 68,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ003762773/",
+      "checkedAt": "2026-12-31"
+    }
   },
   {
     "id": 986,
@@ -26774,6 +31135,56 @@
       "アミーゴ"
     ],
     "lat": 35.702861,
-    "lng": 139.775277
+    "lng": 139.775277,
+    "menu": {
+      "items": [
+        {
+          "name": "ビリヤニ",
+          "price": 1300,
+          "note": "ランチ"
+        },
+        {
+          "name": "チーズナンセット",
+          "price": 1250,
+          "note": "ランチ"
+        },
+        {
+          "name": "ローストビーフチーズフォンデュセット",
+          "price": 1400
+        },
+        {
+          "name": "牛赤身ステーキ",
+          "price": 1500
+        },
+        {
+          "name": "肉寿司盛り合わせ",
+          "price": 1400
+        }
+      ],
+      "tax": "included",
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004766621/lunch/",
+      "sourceUpdated": "2026-12-24",
+      "checkedAt": "2026-12-31"
+    },
+    "facilities": {
+      "budget": {
+        "lunch": "1001〜1500円",
+        "dinner": "2001〜3000円"
+      },
+      "seats": 45,
+      "smoking": "全席禁煙",
+      "privateRoom": true,
+      "payment": [
+        "クレジットカード",
+        "電子マネー",
+        "QRコード決済"
+      ],
+      "kids": true,
+      "wifi": true,
+      "sourceLabel": "ホットペッパーグルメ",
+      "sourceUrl": "https://www.hotpepper.jp/strJ004766621/",
+      "checkedAt": "2026-12-31"
+    }
   }
 ]

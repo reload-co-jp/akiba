@@ -51,6 +51,13 @@ export const GourmetSpotList = ({ spots }: { spots: Spot[] }) => (
           spot.hours,
         ],
         ["定休日", spot.closed],
+        [
+          "メニュー",
+          spot.menu?.items
+            .slice(0, 3)
+            .map((item) => item.name)
+            .join("、"),
+        ],
       ].filter(([, value]) => value) as [string, string][]
       const tags = (spot.tags ?? [])
         .filter((t) => !HIDDEN_TAGS.has(t) && !cuisines.includes(t))

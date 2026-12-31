@@ -33,6 +33,7 @@ import { getGuidesForSpot } from "lib/spot-guides"
 import AdsenseFluidAd from "components/adsense-fluid-ad"
 import { ArticleVenueMap } from "components/article-venue-map"
 import { EditorCommentBlock } from "components/editor-comment"
+import { SpotFacilitiesBlock, SpotMenuBlock } from "components/spot-menu"
 
 type Props = {
   params: Promise<{ slug: string }>
@@ -170,6 +171,11 @@ const Page = async ({ params }: Props) => {
   const guides = getGuidesForSpot(spot)
   const overview = isEatery ? buildEateryOverview(spot) : undefined
 
+  const priceRange =
+    spot.priceRange ??
+    spot.facilities?.budget?.dinner ??
+    spot.facilities?.budget?.lunch
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": isEatery
@@ -204,7 +210,37 @@ const Page = async ({ params }: Props) => {
     ...(isEatery && spot.cuisine?.length
       ? { servesCuisine: spot.cuisine.map(getCuisineLabel) }
       : {}),
-    ...(spot.priceRange ? { priceRange: spot.priceRange } : {}),
+    ...(priceRange ? { priceRange } : {}),
+    ...(spot.facilities?.payment
+      ? { paymentAccepted: spot.facilities.payment.join(", ") }
+      : {}),
+    ...(spot.facilities?.smoking
+      ? { smokingAllowed: spot.facilities.smoking !== "全席禁煙" }
+      : {}),
+    ...(spot.menu
+      ? {
+          hasMenu: {
+            "@type": "Menu",
+            name: `${spot.name}のおすすめメニュー`,
+            url: spot.menu.sourceUrl,
+            hasMenuItem: spot.menu.items.map((item) => ({
+              "@type": "MenuItem",
+              name: item.name,
+              ...(item.note ? { description: item.note } : {}),
+              // "◯◯円〜" is a floor, not an offer price, so leave it out.
+              ...(item.price != null && !item.priceFrom
+                ? {
+                    offers: {
+                      "@type": "Offer",
+                      price: item.price,
+                      priceCurrency: "JPY",
+                    },
+                  }
+                : {}),
+            })),
+          },
+        }
+      : {}),
     publicAccess: true,
     isAccessibleForFree: spot.admission === "無料" || spot.admission == null,
     amenityFeature: [
@@ -494,6 +530,9 @@ const Page = async ({ params }: Props) => {
         <div className="article-content">
           <p>{spot.description}</p>
         </div>
+
+        {spot.menu && <SpotMenuBlock spotName={spot.name} menu={spot.menu} />}
+        {spot.facilities && <SpotFacilitiesBlock facilities={spot.facilities} />}
 
         {overview && (
           <section aria-labelledby="spot-overview-title">

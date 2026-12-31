@@ -100,6 +100,7 @@ Field rules:
 - `aliases`: other spellings people / articles use (short name, without branch, katakana/English). Needed so article venues (`event.venue`) link to the spot.
 - `image.alt`: factual (`○○の外観`, `○○の店内`, `○○の公式ビジュアル`). `sourceLabel` = `店名 公式サイト` / `公式X` etc. Add `"copyrightRisk": true` when the image is not from the shop itself (e.g. a media article or listing site photo).
 - `en`: optional. Add `{name, description, access, hours, closed}` only when the user asks or the spot is a major landmark/shop that tourists look up.
+- `menu` / `facilities`: add for `グルメ・カフェ` when a fetched page lists dishes, prices, budget, seats, payment etc. Format and rules are in README.md ("Menu and facilities"). Copy names and prices from the page, never from memory, and set `sourceUrl` and `checkedAt`.
 - `editorComment`: never add unless the user explicitly gives the comment.
 
 ## Area Tags
